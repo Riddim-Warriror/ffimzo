@@ -70,6 +70,10 @@ CARGO_FEATURE_NO_NEON=1 RUSTFLAGS="-C target-feature=+crt-static -C linker=rust-
 ./android/build_apk.sh
 ```
 
+### Agent Skill
+
+An agent skill for using the `ffimzo` Linux CLI is included at [`skills/ffimzo/SKILL.md`](skills/ffimzo/SKILL.md) (compatible with Antigravity, Hermes, Claude Code, Codex, and other `SKILL.md` harnesses).
+
 ### Verification
 
 ```sh
