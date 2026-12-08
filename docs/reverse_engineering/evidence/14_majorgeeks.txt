@@ -1,0 +1,26 @@
+UTC 2026-11-03T22:37:01.360265+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/14_majorgeeks.headers', '-o', '<repo>/vendor/omziff/research/14_majorgeeks.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.majorgeeks.com/mg/search.php?search=omziff']
+exit_code=0
+
+http_code=200
+effective_url=https://www.majorgeeks.com/mg/search.php?search=omziff
+content_type=text/html; charset=UTF-8
+size_download=0
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+HEADERS:
+HTTP/2 200 
+server: nginx
+date: Tue, 03 Nov 2026 22:37:01 GMT
+content-type: text/html; charset=UTF-8
+content-length: 0
+strict-transport-security: max-age=31536000;
+
+
+sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+BODY (text only; binary preserved at vendor/omziff/research/14_majorgeeks.body):

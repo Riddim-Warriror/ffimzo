@@ -1,0 +1,65 @@
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling syn v2.0.119
+   Compiling getrandom v0.4.3
+   Compiling crypto-common v0.2.2
+   Compiling cipher v0.5.2
+   Compiling universal-hash v0.6.1
+   Compiling cpufeatures v0.3.1
+   Compiling digest v0.11.3
+   Compiling syn v3.0.9
+   Compiling phc v0.6.1
+   Compiling zeroize_derive v1.5.0
+   Compiling thiserror-impl v2.0.21
+   Compiling zeroize v1.9.1
+   Compiling polyval v0.7.3
+   Compiling aead v0.6.1
+   Compiling getrandom v0.2.17
+   Compiling rustix v1.1.6
+   Compiling rand_core v0.6.4
+   Compiling ghash v0.6.0
+   Compiling aes v0.9.4
+   Compiling thiserror v2.0.21
+   Compiling chacha20 v0.10.2
+   Compiling password-hash v0.6.1
+   Compiling blake2 v0.11.0
+   Compiling poly1305 v0.9.1
+   Compiling ctr v0.10.1
+   Compiling linux-raw-sys v0.12.1
+   Compiling aes-gcm v0.11.1
+   Compiling chacha20poly1305 v0.11.0
+   Compiling argon2 v0.6.0
+   Compiling omziff-core v0.1.0 (<repo>/crates/omziff-core)
+   Compiling rand v0.8.8
+   Compiling once_cell v1.21.4
+   Compiling quickcheck v1.0.3
+   Compiling tempfile v3.27.0
+   Compiling omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+   Compiling sha2 v0.11.1
+   Compiling omziff-files v0.1.0 (<repo>/crates/omziff-files)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 54.86s
+     Running unittests src/lib.rs (target/debug/deps/omziff_files-0f992c79cc490164)
+
+running 2 tests
+
+thread 'randbytes::tests::no_force_commit_preserves_competing_creator' (803789) panicked at crates/omziff-files/src/randbytes.rs:441:9:
+assertion `left == right` failed
+  left: [110, 101, 119, 32, 111, 117, 116, 112, 117, 116]
+ right: [99, 111, 109, 112, 101, 116, 105, 110, 103, 32, 99, 114, 101, 97, 116, 111, 114, 32, 99, 97, 110, 97, 114, 121]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test randbytes::tests::no_force_commit_preserves_competing_creator ... FAILED
+
+thread 'randbytes::tests::no_force_preserves_dangling_symlink' (803790) panicked at crates/omziff-files/src/randbytes.rs:454:9:
+assertion failed: target.symlink_metadata().unwrap().file_type().is_symlink()
+test randbytes::tests::no_force_preserves_dangling_symlink ... FAILED
+
+failures:
+
+failures:
+    randbytes::tests::no_force_commit_preserves_competing_creator
+    randbytes::tests::no_force_preserves_dangling_symlink
+
+test result: FAILED. 0 passed; 2 failed; 0 ignored; 0 measured; 40 filtered out; finished in 0.04s
+
+error: test failed, to rerun pass `-p omziff-files --lib`

@@ -1,0 +1,67 @@
+{
+  "time_utc": "2026-11-04T19:00:42.821370+00:00",
+  "platform": "Linux aarch64 only; Windows unbuilt/untested",
+  "results": [
+    {
+      "name": "rustc",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo",
+      "exit_code": 0
+    },
+    {
+      "name": "clippy-version",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-test",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-test-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-fmt",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-clippy",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-build",
+      "exit_code": 0
+    },
+    {
+      "name": "cli-acceptance",
+      "exit_code": 0
+    },
+    {
+      "name": "encrypt-aes256gcm",
+      "exit_code": 0
+    },
+    {
+      "name": "interop-aes256gcm",
+      "exit_code": 0
+    },
+    {
+      "name": "encrypt-xchacha20poly1305",
+      "exit_code": 0
+    },
+    {
+      "name": "interop-xchacha20poly1305",
+      "exit_code": 0
+    }
+  ],
+  "test_totals": {
+    "passed": 172,
+    "failed": 0,
+    "ignored": 3
+  },
+  "binary_sha256": {
+    "omziff": "35228ef93b92d67ec4d0b60b7d4ccffdd1d7f7db944b8f918cff31f4ca2e6190",
+    "omziff-gui": "3ae3f6f1ca55d1a6dc065021a5b196c0503fb481346b034e824615c63b23a220"
+  }
+}

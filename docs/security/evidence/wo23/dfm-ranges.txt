@@ -1,0 +1,34 @@
+$ env -u PYTHONPATH .venv/bin/python scripts/dfm_ranges.py
+source: vendor/omziff/analysis/Omziff.unpacked.mem
+sha256: bfaae4811cb1056a96a5ec60f62a35c340ba6e718844db7661e052a467b16354
+resource 10/TFORM1/0: offset 0x11bc78; parsed 48197/48197 bytes
+{
+  "class": "TSpinEdit",
+  "name": "SpinEdit1",
+  "props": {
+    "Left": 224,
+    "Top": 94,
+    "Width": 41,
+    "Height": 22,
+    "MaxLength": 20,
+    "MaxValue": 20,
+    "MinValue": 3,
+    "TabOrder": 4,
+    "Value": 10
+  }
+}
+{
+  "class": "TSpinEdit",
+  "name": "SpinEdit2",
+  "props": {
+    "Left": 104,
+    "Top": 8,
+    "Width": 65,
+    "Height": 22,
+    "MaxLength": 20,
+    "MaxValue": 25,
+    "MinValue": 2,
+    "TabOrder": 1,
+    "Value": 2
+  }
+}

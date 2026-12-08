@@ -1,0 +1,30 @@
+# omziff-modern performance — measured on this host by scripts/measure_perf.py
+# binary: <repo>/target/release/omziff (2108032 bytes)
+
+# hash a 256 MiB file
+hash sha256: 1.76 s   145.26 MiB/s  peak RSS 10.1 MiB  exit 0
+hash sha512: 1.17 s   219.33 MiB/s  peak RSS 10.5 MiB  exit 0
+hash blake3: 0.74 s   347.87 MiB/s  peak RSS 10.5 MiB  exit 0
+
+# encrypt/decrypt a 64 MiB file (AES-256-GCM, 1 MiB chunks, default Argon2id 64 MiB/t=3/p=4)
+encrypt: 13.94 s     4.59 MiB/s  peak RSS 66.6 MiB  exit 0
+decrypt: 6.76 s     9.47 MiB/s  peak RSS 66.7 MiB  exit 0
+
+# split/merge a 256 MiB file (8 MiB parts; SHA-256 per part + whole)
+split: 20.02 s    12.78 MiB/s  peak RSS 10.5 MiB  exit 0
+merge: 20.08 s    12.75 MiB/s  peak RSS 10.6 MiB  exit 0
+
+# --- WO23 correction (review finding F2) -------------------------------------
+# The `peak RSS` column above is WITHDRAWN: it came from os.wait4().ru_maxrss
+# after a Linux posix_spawn, which reports the *harness interpreter's* resident
+# set, not the tool's (a harness floor of ~10 MiB that also absorbed the parent's
+# 256 MiB buffer in some runs). The wall-clock/MiB-per-second figures are
+# unaffected (time.monotonic was correct). Do not quote the RSS column.
+# Superseded by a fresh measurement with the fixed sampler (fork+exec +
+# /proc/<pid>/status VmHWM after exec) on the WO28 build:
+# docs/security/evidence/wo28/perf-final.txt — the perf-wo23.txt this note used
+# to promise was never produced; the WO28 file is the real supersession and is
+# what COMPARISON.md rows 14/16 now cite. (The wall-clock column here is also
+# from the pre-WO23 binary and is superseded there.) The sampler's
+# docs/security/evidence/wo23/rss-self-check.txt proves the metric ignores the
+# harness's own footprint.

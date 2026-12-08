@@ -1,0 +1,2 @@
+vendor/omziff/liberkey/Omziff/App/Omziff/Omziff.exe: PE32 executable for MS Windows 4.00 (GUI), Intel i386, 10 sections
+objdump: vendor/omziff/liberkey/Omziff/App/Omziff/Omziff.exe: file format not recognized

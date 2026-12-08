@@ -1,0 +1,44 @@
+$ target/release/omziff randbytes --help
+Generate arbitrary random bytes from the OS CSPRNG (a byte generator, not a key-derivation function)
+
+Usage: omziff randbytes [OPTIONS] --bytes <N>
+
+Options:
+      --bytes <N>      Number of random bytes per output (K/M/G suffixes accepted; 1..=16M)
+  -o, --output <PATH>  Output file (default: stdout). With --count > 1 an index is inserted before the extension
+      --hex            Encode the output as lowercase hex (two characters per byte)
+      --base64         Encode the output as standard Base64 with padding
+      --count <K>      Number of independent outputs to produce [default: 1]
+      --force          Overwrite an existing output file
+  -h, --help           Print help
+
+This is a BYTE GENERATOR, not a key-derivation function and not a password generator.
+
+It writes N random bytes drawn only from the operating-system CSPRNG (getrandom(2) /
+BCryptGenRandom behind the `getrandom` crate). It is the modern replacement for the
+original's Utilities-tab "Maximum No. of Bytes" / SecureRandomBtn control, which the
+feature matrix classified C - replace with a safer implementation.
+
+The bytes are raw entropy. They are NOT automatically a key: if you need a key, pass
+the bytes (or a passphrase) to the right primitive - for this tool's container that is
+Argon2id (`omziff encrypt` does this for you). Use `omziff genpass` for a printable
+password.
+
+Output:
+* default is stdout, so it pipes: `omziff randbytes --bytes 32 --hex | ...`
+* `--output FILE` writes a file ATOMICALLY (private temp in the destination
+directory + fsync + no-replace commit). Existing entries, including dangling
+symlinks and concurrent creations, are refused unless `--force`. Force renames
+over the final entry, never through its symlink. Temp cleanup is best effort;
+a hard kill can leave a temp. Parent directories must be trusted.
+* with `--count K` on a file target, K files are written with a zero-padded index
+inserted before the extension: `--output out.bin --count 3` -> out.001.bin,
+out.002.bin, out.003.bin. Each file is atomic; the batch is not transactional.
+On stdout the K outputs are concatenated (hex/base64
+records are newline-separated).
+
+Encodings: raw (default), `--hex` (lowercase, 2 chars/byte), `--base64` (standard,
+with `=` padding).
+
+Caps: --bytes 1..=16M per output, --count 1..=256, and 1 GiB in total per run.
+EXIT_CODE=0

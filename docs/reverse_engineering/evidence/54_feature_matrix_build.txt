@@ -1,0 +1,4 @@
+Command: .venv/bin/python scripts/build_feature_matrix.py
+feature_rows=33
+column_count=10
+unique feature rows and explicit deferred classifications: PASS

@@ -1,0 +1,21 @@
+{
+  "omziff-cli-x86_64-msvc.exe": {
+    "size": 1662464,
+    "sha256": "70c5f7aa2a75ecec503f93599156026f7fd2876c88b8e1879db068e95e9c1f0d",
+    "randbytes_offset": 1306523
+  },
+  "omziff-gui-x86_64-msvc.exe": {
+    "size": 6227968,
+    "sha256": "a2641eb97a8bb050b34101e51bd0c3273797212a66c0679e5f7bfd6a68f0ee00",
+    "randbytes_offset": 3595443
+  },
+  "omziff-cli-x86_64-gnu.exe": {
+    "size": 3455585,
+    "sha256": "d98a63c92444e5eb1b29e29f4f580f7b8ee441ea6c242dd536a021831cd78348",
+    "randbytes_offset": 1992291
+  },
+  "omziff-0.1.0-x86_64-msvc-portable.zip": {
+    "size": 3394007,
+    "sha256": "178e3c04fab6e2faa27d65a72e52f294caf246a2dca6353e691af9f73046d254"
+  }
+}

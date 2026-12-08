@@ -1,0 +1,100 @@
+[
+  {
+    "path": "vendor/omziff/Omziff_3.3.lks",
+    "bytes": 444924,
+    "sha256": "5e40af705c1eb95774b8ad4369fdd0322506c74c7fc5b23948fe0b625f4d9965",
+    "sha1": "081415ac3fb28a3450b64526a6ae19cc5e337d11",
+    "md5": "c919146805a394a011b5393438bcbd7c"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff/App/Omziff/Omziff.exe",
+    "bytes": 424960,
+    "sha256": "780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7",
+    "sha1": "1cf7763386e4ce9d452b8b665d310f78608eef78",
+    "md5": "917543beafa46bdc9aa79d3b4efaa905"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff/App/Omziff/Omziff.ini",
+    "bytes": 63,
+    "sha256": "9d9335ad983d9293c60ea78075e832ae8680677a889d31271a9e351002994ad0",
+    "sha1": "602172e06f5d0d9e74fb932379af098f3d0c7fbb",
+    "md5": "07cc05e0e8c27a8ab41042b84fd6eec5"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff/App/Omziff/readme.txt",
+    "bytes": 6657,
+    "sha256": "4e4aa53d1e961c73e46495f6d2e40489612cb9e764d9355bca9ea8a1931bb624",
+    "sha1": "8ee0a4b2af336c4414a6a0041a4dce167c964601",
+    "md5": "6e90c22fa52299e756a1f0ab50deb527"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff/Omziff - license.txt",
+    "bytes": 66,
+    "sha256": "629c9a404d542eba98fa47bbe4109e9571f9d8ef866d0626c04bc9c7639e7a6e",
+    "sha1": "308ac35b1ecf3cb9a0963a11dd740964e6737095",
+    "md5": "2dd0fe24e860226661b5c87b1a29a38d"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff/OmziffLKL.dat",
+    "bytes": 256,
+    "sha256": "76c7939982d6afb36d939900f3c1771e073bd1c31ce2b6468b2bc2994450b194",
+    "sha1": "4441897c2b9c150e103c4ef9e6e0b6e217f0cb08",
+    "md5": "3a72cb8401e310d5a1ccdff83947524d"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff/OmziffLKL.exe",
+    "bytes": 36579,
+    "sha256": "3ca8c588103643604dc0cdd7f2beb8463bec883057d89b94a1f0607cbc9ad636",
+    "sha1": "0efdeb0f59150e835b7337873662673e217f41af",
+    "md5": "09b5e06f406176fa57b97ea681e31e08"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff_FR/App/Omziff/Omziff.ini",
+    "bytes": 63,
+    "sha256": "4d3bd247c621333a5f3d32fc1489088b24cc1a3933b2f1f4ab530924ae056fb0",
+    "sha1": "54e364c00b9d4e76962362ea15943de23bf6679c",
+    "md5": "530797dadf6dd60881f12bdbe9a99d1b"
+  },
+  {
+    "path": "vendor/omziff/liberkey/Omziff_FR/Omziff - license.txt",
+    "bytes": 77,
+    "sha256": "919a6d8f14d790ca6c2bbf2e43aa402205088aad5d76d4f4c03fbf9fede56cb9",
+    "sha1": "21f7e002e0b587eb9b167b6951250bab246b4ba7",
+    "md5": "c264b9b4675bb1dcf99e051c5deffb49"
+  },
+  {
+    "path": "vendor/omziff/liberkey/app_logo.bmp",
+    "bytes": 3130,
+    "sha256": "5e199d6ef2d14e3ddce83b118f31533c8af86a2ace14757c89b0401edfd842ba",
+    "sha1": "e4248bfaa15a3041625c74cb6188fd3d7f1f74e2",
+    "md5": "7187e7a3d923d8797689b34da6a787c8"
+  },
+  {
+    "path": "vendor/omziff/liberkey/package.lbk",
+    "bytes": 4584,
+    "sha256": "0480f5591deff4eaa1cf2da5eeeb870f5d4a4c003a7e6a1d42eae1d921177d1f",
+    "sha1": "55e62f345fecffd5a9a343af9a4f2984c4af02ff",
+    "md5": "8c61d6551f7c879229bfa135d3429a34"
+  },
+  {
+    "path": "vendor/omziff/omziff.zip",
+    "bytes": 417130,
+    "sha256": "f46bd6234cf96c11fe24e0d5d89408a717ca84ba266dfc7d3bf3202ffdfea640",
+    "sha1": "4f84bf9ccc02019a8adcb8a70af44b3ecd7523c4",
+    "md5": "03b91db6f0b32cd9b54b3930c2dbf7e7"
+  },
+  {
+    "path": "vendor/omziff/original/Omziff.exe",
+    "bytes": 424960,
+    "sha256": "780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7",
+    "sha1": "1cf7763386e4ce9d452b8b665d310f78608eef78",
+    "md5": "917543beafa46bdc9aa79d3b4efaa905"
+  },
+  {
+    "path": "vendor/omziff/original/readme.txt",
+    "bytes": 6657,
+    "sha256": "4e4aa53d1e961c73e46495f6d2e40489612cb9e764d9355bca9ea8a1931bb624",
+    "sha1": "8ee0a4b2af336c4414a6a0041a4dce167c964601",
+    "md5": "6e90c22fa52299e756a1f0ab50deb527"
+  }
+]

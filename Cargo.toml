@@ -1,0 +1,94 @@
+# ffimzo — Cargo workspace root
+#
+# Modern Rust reimplementation of the Omziff feature set (clean-room; see
+# docs/security/01_legal_and_clean_room.md). Phase 5 delivers the crypto core,
+# the versioned file container, CLI and desktop GUI.
+
+[workspace]
+# resolver "3" is the MSRV-aware resolver: it prefers dependency versions whose
+# `rust-version` is <= this workspace's. This is a preference, not a guarantee;
+# retain Cargo.lock and re-check dependency MSRVs after updates.
+resolver = "3"
+members = [
+    "crates/ffimzo-core",
+    "crates/ffimzo-crypto",
+    "crates/ffimzo-files",
+    "crates/ffimzo-cli",
+    "crates/ffimzo-legacy",
+    "crates/ffimzo-gui",
+    "crates/ffimzo-pgp",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT OR Apache-2.0"
+authors = ["ffimzo contributors"]
+description = "Clean-room modern reimplementation of the Omziff file utility"
+publish = false
+
+# Dependency versions are pinned with `=` (exact) so builds are reproducible and
+# an unrelated `cargo update` cannot silently move a cryptographic dependency.
+# Rationale for each choice is recorded in docs/security/02_dependency_decisions.md.
+[workspace.dependencies]
+# --- AEAD ciphers (RustCrypto) ---
+aes-gcm = { version = "=0.11.1", features = ["zeroize"] }
+chacha20poly1305 = { version = "=0.11.0", features = ["zeroize"] }
+aead = "=0.6.1"
+# --- password-based KDF (RustCrypto) ---
+argon2 = { version = "=0.6.0", features = ["zeroize"] }
+# --- OS CSPRNG ---
+getrandom = "=0.4.3"
+# --- OS interfaces. `rustix` wraps the syscalls the container layer needs for
+# O_TMPFILE + linkat(AT_EMPTY_PATH) (review finding F3) behind a safe API, and is
+# already in the dependency graph as a dependency of `tempfile` — pinning it here
+# adds no new third-party code. `libc` is used by the CLI only, for the signal
+# handler that removes a fallback temp file on SIGINT/SIGTERM/SIGHUP.
+rustix = { version = "=1.1.6", features = ["fs"] }
+libc = "=0.2.191"
+# --- secret/zeroisation/constant-time ---
+zeroize = { version = "=1.9.1", features = ["zeroize_derive"] }
+subtle = "=2.6.1"
+secrecy = "=0.10.3"
+# --- hashes ---
+sha2 = "=0.11.1"
+blake3 = "=1.8.7"
+# --- errors / CLI / IO helpers ---
+anyhow = "=1.0.104"
+thiserror = "=2.0.21"
+clap = { version = "=4.6.7", features = ["derive"] }
+rpassword = "=7.5.4"
+tempfile = "=3.27.0"
+hex = "=0.4.3"
+
+# --- OpenPGP (WO40, manual paste tool). `rpgp` (crate name `pgp`) is pure Rust
+# and dual MIT OR Apache-2.0, so it fits the workspace licence without a
+# copyleft or C-toolchain dependency. `default-features = false` drops its only
+# default feature, the optional `bzip2` C library — this tool does not offer
+# bzip2 compressed messages, and flate2 (zlib, pure-Rust `miniz_oxide`) stays in
+# the graph, so gpg's default compression still decrypts. rpgp contains no
+# network code and no feature here enables any. See
+# docs/security/02_dependency_decisions.md and docs/security/evidence/wo40/.
+pgp = { version = "=0.21.1", default-features = false }
+# rpgp 0.21 takes an `impl Rng + CryptoRng` (rand 0.8 API); this pins the same
+# rand 0.8 line rpgp itself resolves, so only one rand major is in the graph.
+rand = "=0.8.8"
+
+# --- GUI (Phase 9). eframe/egui on the glow (OpenGL ES) backend (eframe's
+# default feature set: glow + wayland + x11 + default_fonts); exact-pinned to the
+# tested toolkit release, so an unrelated `cargo update` cannot move it. See
+# docs/evidence/gui/README.md for the backend rationale.
+eframe = "=0.32.3"
+egui = "=0.32.3"
+
+# --- internal crates ---
+ffimzo-core = { path = "crates/ffimzo-core" }
+ffimzo-crypto = { path = "crates/ffimzo-crypto" }
+ffimzo-files = { path = "crates/ffimzo-files" }
+ffimzo-legacy = { path = "crates/ffimzo-legacy" }
+ffimzo-pgp = { path = "crates/ffimzo-pgp" }
+
+[profile.release]
+# Keep it conservative for the aarch64 host; no LTO/panic-abort surprises.
+opt-level = 3

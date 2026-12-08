@@ -1,0 +1,124 @@
+{
+  "time_utc": "2026-11-04T20:53:05.925108+00:00",
+  "platform": "Linux aarch64 build host; any Windows PE is cross-compiled and never executed",
+  "cargo_home": "target/wo24-cargo",
+  "results": [
+    {
+      "name": "rustc",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo",
+      "exit_code": 0
+    },
+    {
+      "name": "clippy-version",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-test",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-test-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-fmt",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-clippy",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-build",
+      "exit_code": 0
+    },
+    {
+      "name": "cli-acceptance",
+      "exit_code": 0
+    },
+    {
+      "name": "encrypt-aes256gcm",
+      "exit_code": 0
+    },
+    {
+      "name": "interop-aes256gcm",
+      "exit_code": 0
+    },
+    {
+      "name": "encrypt-xchacha20poly1305",
+      "exit_code": 0
+    },
+    {
+      "name": "interop-xchacha20poly1305",
+      "exit_code": 0
+    },
+    {
+      "name": "pe-check-omziff-cli-x86_64-gnu.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "pe-check-omziff-cli-x86_64-msvc.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "pe-check-omziff-gui-x86_64-msvc.exe",
+      "exit_code": 0
+    }
+  ],
+  "test_totals": {
+    "passed": 206,
+    "failed": 0,
+    "ignored": 3
+  },
+  "windows_artifacts": {
+    "omziff-cli-x86_64-gnu.exe": {
+      "size_bytes": 3397150,
+      "sha256": "2a5bd38060f4e241bd7aaa0605ac1ed2e08a9ee3e806ee160c590513758317c9",
+      "pe_kind": "PE32+",
+      "machine": "0x8664",
+      "subsystem": 3,
+      "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+      "is_console_subsystem": true,
+      "security_directory_index": 4,
+      "security_directory_offset": 0,
+      "security_directory_size": 0,
+      "embedded_authenticode_present": false,
+      "pe_check_json": "docs/security/evidence/wo25b/pe-check-omziff-cli-x86_64-gnu.exe.json"
+    },
+    "omziff-cli-x86_64-msvc.exe": {
+      "size_bytes": 1624576,
+      "sha256": "56e8b59a0ef79586b21ff7aa1b88aed65c630a636217b22f24c6dd8852a9b876",
+      "pe_kind": "PE32+",
+      "machine": "0x8664",
+      "subsystem": 3,
+      "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+      "is_console_subsystem": true,
+      "security_directory_index": 4,
+      "security_directory_offset": 0,
+      "security_directory_size": 0,
+      "embedded_authenticode_present": false,
+      "pe_check_json": "docs/security/evidence/wo25b/pe-check-omziff-cli-x86_64-msvc.exe.json"
+    },
+    "omziff-gui-x86_64-msvc.exe": {
+      "size_bytes": 6184960,
+      "sha256": "b4158df316894be536be76f7b7709e6b812bcee901415b9c0a2d719cbaa34f3a",
+      "pe_kind": "PE32+",
+      "machine": "0x8664",
+      "subsystem": 3,
+      "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+      "is_console_subsystem": true,
+      "security_directory_index": 4,
+      "security_directory_offset": 0,
+      "security_directory_size": 0,
+      "embedded_authenticode_present": false,
+      "pe_check_json": "docs/security/evidence/wo25b/pe-check-omziff-gui-x86_64-msvc.exe.json"
+    }
+  },
+  "binary_sha256": {
+    "omziff": "9089da589ba9f58484d930370450b5c74e1732877f8b7de49cd34c0a7116a328",
+    "omziff-gui": "f5eaf882d5905dc10a6ab1b0c96398c8254191a90ad34f2f01db9fb9a4a31a2d"
+  }
+}

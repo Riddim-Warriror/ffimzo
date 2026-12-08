@@ -1,0 +1,98 @@
+{
+  "path": "omziff-cli-x86_64-msvc.exe",
+  "size_bytes": 1624576,
+  "sha256": "56e8b59a0ef79586b21ff7aa1b88aed65c630a636217b22f24c6dd8852a9b876",
+  "file_output": "PE32+ executable for MS Windows 6.00 (console), x86-64, 6 sections",
+  "pe": {
+    "machine": "0x8664",
+    "optional_header_magic": "0x20b",
+    "pe_kind": "PE32+",
+    "subsystem": 3,
+    "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+    "is_console_subsystem": true,
+    "dll_characteristics": "0x8160",
+    "number_of_sections": 6,
+    "size_of_optional_header": 240,
+    "characteristics": "0x22",
+    "characteristics_IMAGE_FILE_DLL": false,
+    "timestamp": 1793824580,
+    "number_of_rva_and_sizes": 16,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 1276982,
+        "virtual_address": 4096,
+        "raw_size": 1277440,
+        "raw_pointer": 1024
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 294368,
+        "virtual_address": 1282048,
+        "raw_size": 294400,
+        "raw_pointer": 1278464
+      },
+      {
+        "name": ".data",
+        "virtual_size": 1288,
+        "virtual_address": 1576960,
+        "raw_size": 1024,
+        "raw_pointer": 1572864
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 45288,
+        "virtual_address": 1581056,
+        "raw_size": 45568,
+        "raw_pointer": 1573888
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 114,
+        "virtual_address": 1630208,
+        "raw_size": 512,
+        "raw_pointer": 1619456
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 4156,
+        "virtual_address": 1634304,
+        "raw_size": 4608,
+        "raw_pointer": 1619968
+      }
+    ]
+  },
+  "security": {
+    "security_directory_index": 4,
+    "win_certificate_file_offset": 0,
+    "certificate_table_size": 0,
+    "embedded_authenticode_present": false,
+    "note": "Zero security directory: the image embeds NO Authenticode certificate table. This is not a statement about trustworthiness and says nothing about any external catalog/overlay signing."
+  },
+  "imports_parsed_from_bytes": [
+    "bcryptprimitives.dll",
+    "KERNEL32.dll",
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "ntdll.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ],
+  "imports_objdump_DLL_Names": [
+    "bcryptprimitives.dll",
+    "KERNEL32.dll",
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "ntdll.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ]
+}

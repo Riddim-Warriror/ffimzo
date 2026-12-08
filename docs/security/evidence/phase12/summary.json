@@ -1,0 +1,69 @@
+{
+  "phase": 12,
+  "work_order": 20,
+  "description": "split/merge core (omsf v1) + GUI Split/Merge pane + Phase 12 comparison doc + README",
+  "time_utc": "2026-11-04T06:11:53.785910+00:00",
+  "toolchain": {
+    "rustc": "1.85.1 (/usr/bin)",
+    "cargo": "1.85.1 (/usr/bin)",
+    "clippy_driver": "/usr/bin/clippy-driver (0.1.85)",
+    "clippy_invocation": "RUSTC_WORKSPACE_WRAPPER=/usr/bin/clippy-driver RUSTFLAGS=\"-D warnings\" cargo check --workspace --all-targets",
+    "note": "the Debian `cargo clippy` shim resolves the rustup 1.99 driver against the 1.85 rustc (E0514); the wrapper pins the 1.85 driver"
+  },
+  "gates": {
+    "cargo_test_workspace": {
+      "passed": 171,
+      "failed": 0,
+      "ignored": 3,
+      "exit_code": 0
+    },
+    "cargo_fmt_all_check": {
+      "exit_code": 0
+    },
+    "cargo_clippy_deny_warnings": {
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0
+    },
+    "cli_acceptance": {
+      "passed": 14,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "interop_aes256gcm": {
+      "verdict": "INTEROP PASS",
+      "exit_code": 0
+    },
+    "interop_xchacha20poly1305": {
+      "verdict": "INTEROP PASS",
+      "exit_code": 0
+    }
+  },
+  "format": {
+    "name": "omsf",
+    "version": 1,
+    "manifest_magic": "omziff-modern split manifest v1",
+    "part_size_floor_bytes": 64,
+    "default_part_size_bytes": 1048576,
+    "integrity": "SHA-256 per part + SHA-256 whole file; verified before the output is named",
+    "compatible_with_legacy_oss_omf": false
+  },
+  "artifacts": {
+    "release_cli_bytes": 2108032,
+    "release_cli_sha256": "a0e7c8ecbc22070c3217fe0d594b54b49ceea60ced0be35969a53cff1f402a7e"
+  },
+  "new_files": [
+    "crates/omziff-files/src/split.rs",
+    "crates/omziff-files/tests/split.rs",
+    "docs/security/10_split_merge_format.md",
+    "docs/COMPARISON.md",
+    "README.md",
+    "scripts/measure_perf.py"
+  ],
+  "not_reproduced": [
+    "decoy generation",
+    "file appending",
+    "legacy decryption (Phase 4, blocked)",
+    "Windows execution/packaging (Phase 11)"
+  ]
+}

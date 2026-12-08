@@ -1,0 +1,5 @@
+$ bash -c cd dist && sha256sum -c SHA256SUMS
+omziff-cli-x86_64-msvc.exe: OK
+omziff-gui-x86_64-msvc.exe: OK
+omziff-cli-x86_64-gnu.exe: OK
+EXIT_CODE=0

@@ -1,0 +1,23 @@
+vendor/omziff/
+*.exe
+*.zip
+*.7z
+
+# The cross-compiled Windows artifacts and the portable ZIP under dist/ ARE
+# tracked deliberately (labelled in dist/README.md); the blanket *.exe/*.zip
+# patterns above are for stray build output elsewhere. Each negation must follow
+# the pattern it undoes.
+!dist/*.exe
+!dist/*.zip
+.venv/
+__pycache__/
+*.pyc
+target/
+
+# The large derived dumps (Omziff.unpacked.mem/.pe) and strings.txt stay ignored
+# under vendor/. The small Phase 2 analysis JSONs (crypto_hits.json, imports.json,
+# resources.json, rt_strings.json, dfm_main.json, dfm_props.json, findings.json,
+# analysis_summary.json, unpack_report.json) and the small code/text extracts are
+# tracked deliberately, via `git add -f`, so the evidence and tests are reproducible.
+
+/android/build/

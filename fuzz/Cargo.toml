@@ -1,0 +1,61 @@
+[package]
+name = "ffimzo-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+# cargo-fuzz metadata marker.
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+
+[dependencies.ffimzo-core]
+path = "../crates/ffimzo-core"
+
+[dependencies.ffimzo-files]
+path = "../crates/ffimzo-files"
+
+[dependencies.ffimzo-legacy]
+path = "../crates/ffimzo-legacy"
+
+# Target 1 — the container header / reader (the highest-value input surface:
+# these bytes are consumed before any authentication).
+[[bin]]
+name = "fuzz_header"
+path = "fuzz_targets/fuzz_header.rs"
+test = false
+doc = false
+bench = false
+
+# Target 2 — the `omsf` v1 split manifest parser, via the real `merge_file`
+# entry point (the parser itself is private).
+[[bin]]
+name = "fuzz_manifest"
+path = "fuzz_targets/fuzz_manifest.rs"
+test = false
+doc = false
+bench = false
+
+# Target 3 — the `oapx` v1 append-log (chain) parser from WO24.
+[[bin]]
+name = "fuzz_append"
+path = "fuzz_targets/fuzz_append.rs"
+test = false
+doc = false
+bench = false
+
+# Target 4 — the `ffimzo-legacy` boundary. There is **no** legacy parser to
+# fuzz (the crate is a stub), so this only establishes that the stub cannot be
+# driven to panic. It is not evidence about any legacy format.
+[[bin]]
+name = "fuzz_legacy_stub"
+path = "fuzz_targets/fuzz_legacy_stub.rs"
+test = false
+doc = false
+bench = false
+
+# The fuzz crate is its own workspace so the stable-only gates
+# (`cargo test/fmt/clippy --workspace`) never try to build nightly code.
+[workspace]

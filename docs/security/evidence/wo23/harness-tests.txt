@@ -1,0 +1,19 @@
+test_expected_theme_and_wrong_theme (__main__.HarnessTests.test_expected_theme_and_wrong_theme) ... PASS surface-check <repo>/target/wo23-tmp/tmp4q25kqds/fixture.ppm: theme=dark modal=(27, 27, 27) frac=1.000 bottom-right=(27, 27, 27) (want (27, 27, 27) +/-2, frac>=0.80); 16x16
+FAIL surface-check <repo>/target/wo23-tmp/tmp4q25kqds/fixture.ppm: theme=light modal=(27, 27, 27) frac=1.000 bottom-right=(27, 27, 27) (want (248, 248, 248) +/-2, frac>=0.80); 16x16
+ok
+test_failed_child_is_not_a_successful_benchmark (__main__.HarnessTests.test_failed_child_is_not_a_successful_benchmark) ... failed fixture: 1.00 s     0.00 MiB/s  sampled peak RSS(VmHWM) 0.1 MiB  exit 1
+ok
+test_png_conversion (__main__.HarnessTests.test_png_conversion) ... wrote <repo>/target/wo23-tmp/tmp68iwqhpi/fixture.png (16x16)
+ok
+test_truncated_grab_is_rejected (__main__.HarnessTests.test_truncated_grab_is_rejected) ... ok
+test_unsampled_child_is_not_reported_as_zero_memory (__main__.HarnessTests.test_unsampled_child_is_not_reported_as_zero_memory) ... unsampled fixture: 1.00 s     0.00 MiB/s  sampled peak RSS(VmHWM) 0.0 MiB  exit 0
+ok
+test_wrong_surface_colour_is_rejected (__main__.HarnessTests.test_wrong_surface_colour_is_rejected) ... FAIL surface-check <repo>/target/wo23-tmp/tmpl92vg6v0/fixture.ppm: theme=dark modal=(38, 38, 38) frac=1.000 bottom-right=(38, 38, 38) (want (27, 27, 27) +/-2, frac>=0.80); 16x16
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.016s
+
+OK
+
+EXIT_CODE=0

@@ -1,0 +1,45 @@
+{
+  "phase": 9,
+  "work_order": 19,
+  "description": "desktop GUI (eframe/egui, glow backend) over the existing cores, plus the Phase 7 items that map to them",
+  "toolchain": {
+    "rustc": "1.85.1 (/usr/bin)",
+    "cargo": "1.85.1 (/usr/bin)",
+    "clippy_driver": "/usr/bin/clippy-driver (1.85)"
+  },
+  "gui": {
+    "crate": "crates/omziff-gui",
+    "eframe": "=0.32.3",
+    "egui": "=0.32.3",
+    "backend": "glow (OpenGL ES)"
+  },
+  "gates": {
+    "cargo_test_workspace": {
+      "passed": 146,
+      "failed": 0,
+      "ignored": 3,
+      "exit_code": 0,
+      "note": "GUI adds 17 headless tests; ignored tests are the slow/large ones and all pass with --ignored"
+    },
+    "cargo_fmt_all_check": { "exit_code": 0 },
+    "cargo_clippy_workspace_all_targets_deny_warnings": {
+      "exit_code": 0,
+      "warnings": 0,
+      "errors": 0,
+      "note": "run as `RUSTC_WORKSPACE_WRAPPER=/usr/bin/clippy-driver cargo check --workspace --all-targets` because the Debian cargo-clippy shim resolves the rustup 1.99 driver; driver path proven in clippy-driver-path.txt"
+    },
+    "cli_acceptance": { "passed": 13, "failed": 0, "exit_code": 0 },
+    "interop_aes256gcm": { "verdict": "INTEROP PASS", "exit_code": 0 },
+    "interop_xchacha20poly1305": { "verdict": "INTEROP PASS", "exit_code": 0 }
+  },
+  "screenshots": {
+    "dir": "docs/evidence/gui",
+    "count": 13,
+    "readme": "docs/evidence/gui/README.md",
+    "reproduce": "scripts/gui_capture.sh"
+  },
+  "fixed": [
+    "SECURITY.md stale test count (Phase 6 review finding F1): 95 -> 146",
+    "Cancellation sentinel used ErrorKind::Interrupted, which Read::read_exact retries -> infinite spin; now ErrorKind::Other"
+  ]
+}

@@ -1,0 +1,39 @@
+OEP proof.
+
+(a) static: the stub's epilogue at VA 0x52839A loads the OEP RVA and hands it to its own
+    `push imm32; ret` at VA 0x5283BA, whose imm32 operand (VA 0x5283BB) the stub patches
+    with ImageBase+0xE8ABC; the `ret` then transfers control there. In the packed file the
+    imm32 is still the 0x00000000 placeholder; the static proof is the `mov eax, 0xe8abc`.
+    Disassembly is taken at file offset 0x65F9A (VA 0x52839A).
+
+    0052839a  b8bc8a0e00             mov eax, 0xe8abc
+    0052839f  50                     push eax
+    005283a0  038522040000           add eax, dword ptr [ebp + 0x422]
+    005283a6  59                     pop ecx
+    005283a7  0bc9                   or ecx, ecx
+    005283a9  8985a8030000           mov dword ptr [ebp + 0x3a8], eax
+    005283af  61                     popal 
+    005283b0  7508                   jne 0x5283ba
+    005283b2  b801000000             mov eax, 1
+    005283b7  c20c00                 ret 0xc
+    005283ba  6800000000             push 0
+    005283bf  c3                     ret 
+    005283c0  8b8526040000           mov eax, dword ptr [ebp + 0x426]
+
+(b) dynamic: emulation stopped at exactly this transfer; the hook fired when control
+    reached VA 0x4E8ABC, i.e. ImageBase+0xE8ABC, matching (a).
+
+(c) the stub's aPLib block table at VA 0x52857C (dest RVA, uncompressed size):
+    0: dest_rva=0x00001000 size=0x000e7c00
+    1: dest_rva=0x000e9000 size=0x0000b800
+    2: dest_rva=0x000f9000 size=0x00002c00
+    3: dest_rva=0x0010f9d4 size=0x0001822c
+    4: dest_rva=0x00000000 size=0x00000000
+
+(d) proof the dump is the real image:
+    - section entropy collapses (CODE 7.9994 -> 6.5643, DATA 7.9804 -> 6.5750,
+      .rsrc 7.3592 -> 4.7053; see 60)
+    - the packer's own 3-name stub IAT disappears and a 10-module / 473-name
+      dynamically referenced API name-string inventory appears in .idata (see 61)
+    - the 48197-byte Delphi TFORM1 DFM resource parses to its exact declared length (see 64)
+    - full published cipher tables appear (see 62)

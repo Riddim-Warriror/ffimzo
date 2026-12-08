@@ -1,0 +1,4 @@
+$ cargo build --locked --workspace
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.66s
+
+EXIT_CODE=0

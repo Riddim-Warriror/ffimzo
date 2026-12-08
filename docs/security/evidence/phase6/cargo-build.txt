@@ -1,0 +1,4 @@
+$ cargo build -p omziff-cli
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.33s
+
+EXIT_CODE=0

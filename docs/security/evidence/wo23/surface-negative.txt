@@ -1,0 +1,2 @@
+FAIL surface-check target/wo23-tmp/desktop.ppm: theme=dark modal=(38, 38, 38) frac=0.265 bottom-right=(30, 17, 9) (want (27, 27, 27) +/-2, frac>=0.80); 1920x1080
+EXIT_CODE=1 (expected 1)

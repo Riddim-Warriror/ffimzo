@@ -1,0 +1,39 @@
+{
+  "results": {
+    "rustc-version": 0,
+    "cargo-test": 0,
+    "cargo-test-ignored": 0,
+    "cargo-fmt": 0,
+    "cargo-clippy": 0,
+    "cargo-build-release": 0,
+    "cli-acceptance": 0,
+    "randbytes-help": 0,
+    "encrypt-aes256gcm": 0,
+    "interop-aes256gcm": 0,
+    "encrypt-xchacha20poly1305": 0,
+    "interop-xchacha20poly1305": 0,
+    "unzip-list": 0,
+    "unzip-test": 0,
+    "dist-hashes": 0,
+    "zip-hash": 0,
+    "pe-omziff-cli-x86_64-gnu.exe": 0,
+    "pe-omziff-cli-x86_64-msvc.exe": 0,
+    "pe-omziff-gui-x86_64-msvc.exe": 0,
+    "unzip-extract": 0,
+    "extracted-hashes": 0,
+    "pe-extracted-omziff-cli-x86_64-msvc.exe": 0,
+    "pe-extracted-omziff-gui-x86_64-msvc.exe": 0
+  },
+  "tests": {
+    "passed": 228,
+    "failed": 0,
+    "ignored": 3,
+    "targets": 25
+  },
+  "release": {
+    "size": 2165304,
+    "sha256": "4ce749e6f2aa6653a87e263a6ab550e5966ec9dd8a5a7e7c686d472ab2021d34"
+  },
+  "helper_count": 42,
+  "zip_extract_identity": "PASS"
+}

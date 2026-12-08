@@ -1,0 +1,23 @@
+
+7-Zip 25.01 (arm64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03
+ 64-bit arm_v:8-A locale=en_US.UTF-8 Threads:4 OPEN_MAX:4096, ASM
+
+Scanning the drive for archives:
+1 file, 444924 bytes (435 KiB)
+
+Extracting archive: vendor/omziff/Omziff_3.3.lks
+--
+Path = vendor/omziff/Omziff_3.3.lks
+Type = 7z
+Physical Size = 444924
+Headers Size = 473
+Method = LZMA:19 BCJ2
+Solid = +
+Blocks = 5
+
+Everything is Ok
+
+Folders: 6
+Files: 10
+Size:       476435
+Compressed: 444924

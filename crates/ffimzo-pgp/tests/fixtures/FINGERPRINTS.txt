@@ -1,0 +1,5 @@
+recipient   8375AB6EAFC04A2B5090296427A92A4B08168AC5   ffimzo WO40 interop fixture (TEST KEY - recipient) <wo40-recipient@example.invalid>
+other       E11A7B73E6D322F2970FD8AC9C0ABEAE809A40F5   ffimzo WO40 interop fixture (TEST KEY - other) <wo40-other@example.invalid>
+protected   92762D2057D0FF259F2990624F9C117FEA915063   ffimzo WO40 interop fixture (TEST KEY - protected) <wo40-protected@example.invalid>
+signonly    66137727399EAEB6D3223951AC465C45C3A21472   ffimzo WO40 interop fixture (TEST KEY - signing only) <wo40-signonly@example.invalid>
+protected-passphrase  ffimzo-test-passphrase

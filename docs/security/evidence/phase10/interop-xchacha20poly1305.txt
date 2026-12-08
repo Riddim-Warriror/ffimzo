@@ -1,0 +1,10 @@
+$ env -u PYTHONPATH .venv/bin/python scripts/interop_check_python.py <repo>/target/phase10-interop/xchacha20poly1305.omziff <repo>/target/phase10-interop/plain.bin <repo>/target/phase10-interop/pw.txt
+container: v1 cipher_id=2 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=24 chunk=65536 plaintext_len=300030 header_len=76
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: XChaCha20-Poly1305 (HChaCha20 inline, AEAD = OpenSSL ChaCha20Poly1305)
+chunks decrypted: 5
+bytes consumed: 300202 of 300202 -> exact
+plaintext match: True (300030 bytes)
+
+VERDICT: INTEROP PASS
+EXIT_CODE=0

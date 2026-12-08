@@ -1,0 +1,66 @@
+Web-search tool query log (not raw HTTP response bodies)
+Queries run during Phase 1; results below are selected verbatim returned fields/excerpts, not independent verification. Direct HTTP evidence is saved separately with full headers/body. Primary search backend failed due to missing Nous identity; fallback backends returned results (keenable/exa/parallel/firecrawl). No agent/profile settings changed.
+
+Query: Omziff 3.3 download source code xtort
+Returned URLs included:
+http://download.cnet.com/Omziff/3000-2092_4-68398.html
+https://download3k.com/Install-Omziff.html
+http://xtort.net/xtort-software
+https://softpedia.com/get/Security/Encrypting/Omziff.shtml
+https://liberkey.com/en/catalog/security/encryption/omziff.html
+https://appdb.winehq.org/objectManager.php?iId=13428&sClass=application
+
+Query: Omziff source code licence xtort author
+https://www.portablefreeware.com/forums/viewtopic.php?t=771
+Returned excerpt: "[2021-02-13 Mod Note2: xtort.net website gone -- last Omziff location was http://xtort.net/xtort-software/omziff/; entry redirected to Softpedia; Archive.org snapshot at https://web.archive.org/web/20190408170932/http://xtort.net/xtort-software/omziff/]"
+https://fileforum.com/detail/Omziff/1116380153/1
+https://vetusware.com/download/omziff%203.3/?id=17396
+https://www.winpenpack.com/en/download.php?view.283=
+No Omziff source repository surfaced in these results.
+
+Query: Omziff download majorgeeks snapfiles
+https://www.snapfiles.com/get/omziff.html
+Returned excerpt: "Omziff is currently not available."
+Other results were Softonic/Softpas descriptions, not author source. No MajorGeeks artifact surfaced.
+
+Query: "Omziff" "source" "code"
+https://www.portablefreeware.com/index.php?LcUjd8pSz7P0Be=njYDx1AGfmj&p=58&q=%5B%23%5D&s=25&so=p
+Returned excerpt: "Cazotte on 2018-03-19 08:00 3.3 https://www.mediafire.com/file/m0ln0jma3iq/omziff.zip"
+https://www.sac.sk/files.php?d=9&l=
+Returned excerpt: "omziff.zip Omziff v3.0.9 - File encryption tool supporting several algorithms 417745 2007-05-27 21:46:46"
+Other hits: Red Ferret freeware blog, password recovery manual, Kanxue forum index, bookmarks and software blog. No Omziff source recovered.
+
+Query: "Omziff" site:github.com
+Returned web array: []
+Independent GitHub repository API query recorded in 23_github_search.txt (total_count=0).
+
+Query: "Omziff" "license" "copyright"
+Returned hits: VETUSWARE Windows XP index, scanwith.com/Encrytion_Tools3.htm (Freeware), unrelated dirbuster wordlists. No permissive Omziff licence surfaced.
+
+Query: "DCPcrypt" "David Barton" license source
+https://github.com/CHERTS/DCPcrypt
+Title: "GitHub - cherts/DCPcrypt: DCPcrypt Cryptographic Component Library v2 · GitHub"
+https://github.com/ziceptor/DCPcrypt
+Returned excerpt: "DCPcrypt is open source software (released under the MIT license)"
+https://sources.debian.org/data/main/d/doublecmd/0.9.1-1/components/dcpcrypt/Docs/Index.html
+https://github.com/SnakeDoctor/DCPcrypt
+https://github.com/nickelsworth/dcpcrypt
+https://github.com/StephenGenusa/DCPCrypt
+CHERTS mirror fetched and licence independently examined (41-43, 49, 51 evidence). Related component source, NOT Omziff application source.
+
+Query: "Omziff" "Kenny Heimbuch" source
+https://gitlab.com/coati-00/ninjaos/-/commit/0c0bca21576f7e399511f3d17bef4dfeb35afd67
+https://stackoverflow.com/questions/17662246/gpg-decrypt-blowfish-encrypted-file
+https://download.cnet.com/Omziff/3000-2092_4-68398.html
+https://techrepublic.com/blog/five-apps/five-apps-for-your-portable-security-kit
+Returned TechRepublic excerpt: "even includes a few utilities (random number generator, file append, and a command prompt)"
+Also an unrelated obituary result (not identity evidence). No author source release or permission statement recovered. Command-prompt feature remains a third-party lead, not verified in packed binary.
+
+Query: "780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7"
+Returned web array: []
+This is not a clean verdict and not proof the hash is unknown to multi-engine services. Direct public VirusTotal and MetaDefender web pages fetched in 39/40; HTML application shells do not yield a scan report.
+
+Tool failures recorded for reproducibility:
+- execute_code refused all execution in unattended single-query mode; 0 tool calls made. Replaced with regular tools and project-local scripts.
+- terminal Python -c decode helper blocked as dangerous by unattended policy; it did not run. Replaced with saved project-local Python scripts.
+- first inspect_static.py run failed: LookupError: unknown encoding: utf16le. Corrected to utf-16le, reran successfully; final raw outputs 25,27-35,47-49 are from successful run.

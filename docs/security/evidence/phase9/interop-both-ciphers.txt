@@ -1,0 +1,20 @@
+=== AES-256-GCM ===
+container: v1 cipher_id=1 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=12 chunk=65536 plaintext_len=300000 header_len=64
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: AES-256-GCM (OpenSSL AESGCM)
+chunks decrypted: 5
+bytes consumed: 300160 of 300160 -> exact
+plaintext match: True (300000 bytes)
+
+VERDICT: INTEROP PASS
+aes_exit=0
+=== XChaCha20-Poly1305 ===
+container: v1 cipher_id=2 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=24 chunk=65536 plaintext_len=300000 header_len=76
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: XChaCha20-Poly1305 (HChaCha20 inline, AEAD = OpenSSL ChaCha20Poly1305)
+chunks decrypted: 5
+bytes consumed: 300172 of 300172 -> exact
+plaintext match: True (300000 bytes)
+
+VERDICT: INTEROP PASS
+x_exit=0

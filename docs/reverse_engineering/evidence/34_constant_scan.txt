@@ -1,0 +1,12 @@
+Command: .venv/bin/python scripts/inspect_static.py vendor/omziff/original/Omziff.exe
+Exact constant scans only. No match does not exclude an implementation; packing, code immediates, endian/layout differences defeat these scans. MD5 IV prefix is shared with other hashes.
+AES forward S-box first 16 bytes; bytes=637c777bf26b6fc53001672bfed7ab76; hits=[]
+AES inverse S-box first 16 bytes; bytes=52096ad53036a538bf40a39e81f3d7fb; hits=[]
+Blowfish Pi P-array first 4 words LE; bytes=886a3f24d308a3852e8a191344737003; hits=[]
+SHA1 initial state 5 words LE; bytes=0123456789abcdeffedcba9876543210f0e1d2c3; hits=[]
+MD5 initial state 4 words LE; bytes=0123456789abcdeffedcba9876543210; hits=[]
+MD5 sine first 4 words LE; bytes=78a46ad756b7c7e8db702024eecebdc1; hits=[]
+SHA256 K first 4 words LE; bytes=982f8a4291443771cffbc0b5a5dbb5e9; hits=[]
+Twofish q0 first 16 bytes; bytes=a967b3e804fda3769a928078e4ddd138; hits=[]
+UPX magic; bytes=55505821; hits=[]
+Delphi binary form marker; bytes=54504630; hits=[]

@@ -1,0 +1,94 @@
+Command: .venv/bin/python scripts/list_fetches.py
+02_softpedia.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/02_softpedia.headers', '-o', '<repo>/vendor/omziff/research/02_softpedia.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.softpedia.com/get/Security/Encrypting/Omziff.shtml']
+curl_exit=0 HTTP=403 effective_url=https://www.softpedia.com/get/Security/Encrypting/Omziff.shtml
+03_portablefreeware.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/03_portablefreeware.headers', '-o', '<repo>/vendor/omziff/research/03_portablefreeware.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.portablefreeware.com/?id=312']
+curl_exit=0 HTTP=403 effective_url=https://www.portablefreeware.com/?id=312
+04_xtort.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/04_xtort.headers', '-o', '<repo>/vendor/omziff/research/04_xtort.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://xtort.net/xtort-software/omziff/']
+curl_exit=6 HTTP=000 effective_url=https://xtort.net/xtort-software/omziff/
+05_wayback.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/05_wayback.headers', '-o', '<repo>/vendor/omziff/research/05_wayback.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/web/20190408170932id_/http://xtort.net/xtort-software/omziff/']
+curl_exit=0 HTTP=200 effective_url=https://web.archive.org/web/20190408170932id_/http://xtort.net/xtort-software/omziff/
+06_snapfiles.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/06_snapfiles.headers', '-o', '<repo>/vendor/omziff/research/06_snapfiles.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.snapfiles.com/get/omziff.html']
+curl_exit=0 HTTP=200 effective_url=https://www.snapfiles.com/get/omziff.html
+07_download3k.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/07_download3k.headers', '-o', '<repo>/vendor/omziff/research/07_download3k.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.download3k.com/Install-Omziff.html']
+curl_exit=0 HTTP=200 effective_url=https://www.download3k.com/Install-Omziff.html
+08_liberkey.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/08_liberkey.headers', '-o', '<repo>/vendor/omziff/research/08_liberkey.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.liberkey.com/en/catalog/security/encryption/omziff.html']
+curl_exit=0 HTTP=200 effective_url=https://www.liberkey.com/en/catalog/security/encryption/omziff.html
+09_original_zip.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/09_original_zip.headers', '-o', '<repo>/vendor/omziff/research/09_original_zip.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'http://www.xtort.net/apps/omziff.zip']
+curl_exit=6 HTTP=000 effective_url=http://www.xtort.net/apps/omziff.zip
+10_archive_zip.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/10_archive_zip.headers', '-o', '<repo>/vendor/omziff/research/10_archive_zip.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/web/20190408170932id_/http://www.xtort.net/apps/omziff.zip']
+curl_exit=0 HTTP=404 effective_url=https://web.archive.org/web/20161205062849id_/http://xtort.net/apps/omziff.zip
+11_cdx.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/11_cdx.headers', '-o', '<repo>/vendor/omziff/research/11_cdx.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/cdx/search/cdx?url=xtort.net/apps/omziff.zip&output=json&filter=statuscode:200&collapse=digest']
+curl_exit=0 HTTP=200 effective_url=https://web.archive.org/cdx/search/cdx?url=xtort.net/apps/omziff.zip&output=json&filter=statuscode:200&collapse=digest
+12_liberkey_package.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/12_liberkey_package.headers', '-o', '<repo>/vendor/omziff/research/12_liberkey_package.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://update.liberkey.com/packages/Omziff_3.3.lks']
+curl_exit=0 HTTP=200 effective_url=https://update.liberkey.com/packages/data/Omziff_3.3.lks
+13_forum.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/13_forum.headers', '-o', '<repo>/vendor/omziff/research/13_forum.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.portablefreeware.com/forums/viewtopic.php?t=771']
+curl_exit=0 HTTP=403 effective_url=https://www.portablefreeware.com/forums/viewtopic.php?t=771
+14_majorgeeks.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/14_majorgeeks.headers', '-o', '<repo>/vendor/omziff/research/14_majorgeeks.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.majorgeeks.com/mg/search.php?search=omziff']
+curl_exit=0 HTTP=200 effective_url=https://www.majorgeeks.com/mg/search.php?search=omziff
+15_vetusware.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/15_vetusware.headers', '-o', '<repo>/vendor/omziff/research/15_vetusware.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://vetusware.com/download/omziff%203.3/?id=17396']
+curl_exit=60 HTTP=000 effective_url=https://vetusware.com/download/omziff%203.3/?id=17396
+17_cdx_www.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/17_cdx_www.headers', '-o', '<repo>/vendor/omziff/research/17_cdx_www.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/cdx/search/cdx?url=www.xtort.net/apps/omziff.zip&output=json&filter=statuscode:200&collapse=digest']
+curl_exit=0 HTTP=200 effective_url=https://web.archive.org/cdx/search/cdx?url=www.xtort.net/apps/omziff.zip&output=json&filter=statuscode:200&collapse=digest
+18_cdx_wildcard.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/18_cdx_wildcard.headers', '-o', '<repo>/vendor/omziff/research/18_cdx_wildcard.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/cdx/search/cdx?url=xtort.net/*omziff*.zip&output=json&filter=statuscode:200&collapse=digest']
+curl_exit=0 HTTP=200 effective_url=https://web.archive.org/cdx/search/cdx?url=xtort.net/*omziff*.zip&output=json&filter=statuscode:200&collapse=digest
+22_mediafire.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/22_mediafire.headers', '-o', '<repo>/vendor/omziff/research/22_mediafire.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.mediafire.com/file/m0ln0jma3iq/omziff.zip']
+curl_exit=0 HTTP=200 effective_url=https://www.mediafire.com/file/m0ln0jma3iq/omziff.zip
+23_github_search.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/23_github_search.headers', '-o', '<repo>/vendor/omziff/research/23_github_search.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://api.github.com/search/repositories?q=omziff']
+curl_exit=0 HTTP=200 effective_url=https://api.github.com/search/repositories?q=omziff
+24_sourceforge.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/24_sourceforge.headers', '-o', '<repo>/vendor/omziff/research/24_sourceforge.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://sourceforge.net/directory/?q=omziff']
+curl_exit=0 HTTP=403 effective_url=https://sourceforge.net/directory/?q=omziff
+26_mediafire_zip.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/26_mediafire_zip.headers', '-o', '<repo>/vendor/omziff/research/26_mediafire_zip.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://download1348.mediafire.com/om88jke6q5vgw6d1pUYzr5pNu7ZKJjL9521toy8yD0kCrbJkhbD6cbyDkZAj4cV62PQr7s74DnWGtMDCBYmhBdVVCqkbW4to8pD6qbLOV9PHKT8yEx5FhNDxMqlG0WIa4maFzHF0gxiH1lAYu4TttzV9TzMd6LbJsMKAmSfdEMhk/m0ln0jma3iq/omziff.zip']
+curl_exit=0 HTTP=200 effective_url=https://download1348.mediafire.com/om88jke6q5vgw6d1pUYzr5pNu7ZKJjL9521toy8yD0kCrbJkhbD6cbyDkZAj4cV62PQr7s74DnWGtMDCBYmhBdVVCqkbW4to8pD6qbLOV9PHKT8yEx5FhNDxMqlG0WIa4maFzHF0gxiH1lAYu4TttzV9TzMd6LbJsMKAmSfdEMhk/m0ln0jma3iq/omziff.zip
+39_vt.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/39_vt.headers', '-o', '<repo>/vendor/omziff/research/39_vt.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.virustotal.com/gui/file/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7']
+curl_exit=0 HTTP=200 effective_url=https://www.virustotal.com/gui/file/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7
+40_metadefender.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/40_metadefender.headers', '-o', '<repo>/vendor/omziff/research/40_metadefender.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://metadefender.opswat.com/results/file/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7/hash/overview']
+curl_exit=0 HTTP=200 effective_url=https://metadefender.com/results/hash/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7
+41_dcp_tree.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/41_dcp_tree.headers', '-o', '<repo>/vendor/omziff/research/41_dcp_tree.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://api.github.com/repos/CHERTS/DCPcrypt/git/trees/master?recursive=1']
+curl_exit=0 HTTP=200 effective_url=https://api.github.com/repos/CHERTS/DCPcrypt/git/trees/master?recursive=1
+42_dcp_readme.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/42_dcp_readme.headers', '-o', '<repo>/vendor/omziff/research/42_dcp_readme.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://raw.githubusercontent.com/CHERTS/DCPcrypt/master/Readme.txt']
+curl_exit=0 HTTP=200 effective_url=https://raw.githubusercontent.com/CHERTS/DCPcrypt/master/Readme.txt
+43_dcp_core.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/43_dcp_core.headers', '-o', '<repo>/vendor/omziff/research/43_dcp_core.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://raw.githubusercontent.com/CHERTS/DCPcrypt/master/DCPcrypt2.pas']
+curl_exit=0 HTTP=200 effective_url=https://raw.githubusercontent.com/CHERTS/DCPcrypt/master/DCPcrypt2.pas
+44_portable_alt.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/44_portable_alt.headers', '-o', '<repo>/vendor/omziff/research/44_portable_alt.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.portablefreeware.com/index.php?id=312']
+curl_exit=0 HTTP=403 effective_url=https://www.portablefreeware.com/index.php?id=312
+45_wayback_software.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/45_wayback_software.headers', '-o', '<repo>/vendor/omziff/research/45_wayback_software.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/web/20190408170932id_/http://xtort.net/xtort-software/']
+curl_exit=0 HTTP=200 effective_url=https://web.archive.org/web/20190411173422id_/http://xtort.net/xtort-software/
+46_debian_dcp.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/46_debian_dcp.headers', '-o', '<repo>/vendor/omziff/research/46_debian_dcp.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://sources.debian.org/data/main/d/doublecmd/0.9.1-1/components/dcpcrypt/Docs/Index.html']
+curl_exit=0 HTTP=200 effective_url=https://sources.debian.org/.internal/challenge.html?original=%2fdata%2fmain%2fd%2fdoublecmd%2f0.9.1-1%2fcomponents%2fdcpcrypt%2fDocs%2fIndex.html&referer=
+51_dcp_mit.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/51_dcp_mit.headers', '-o', '<repo>/vendor/omziff/research/51_dcp_mit.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://raw.githubusercontent.com/CHERTS/DCPcrypt/d0d893a334da860beb01141df6126ce8f369b4ff/Docs/MIT_license.txt']
+curl_exit=0 HTTP=200 effective_url=https://raw.githubusercontent.com/CHERTS/DCPcrypt/d0d893a334da860beb01141df6126ce8f369b4ff/Docs/MIT_license.txt
+52_wayback_source.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/52_wayback_source.headers', '-o', '<repo>/vendor/omziff/research/52_wayback_source.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/cdx/search/cdx?url=xtort.net/*omziff*&output=json&filter=statuscode:200&collapse=urlkey']
+curl_exit=0 HTTP=503 effective_url=https://web.archive.org/cdx/search/cdx?url=xtort.net/*omziff*&output=json&filter=statuscode:200&collapse=urlkey
+53_techrepublic.txt
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/53_techrepublic.headers', '-o', '<repo>/vendor/omziff/research/53_techrepublic.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.techrepublic.com/article/five-apps-for-your-portable-security-kit/']
+curl_exit=0 HTTP=403 effective_url=https://www.techrepublic.com/article/five-apps-for-your-portable-security-kit/

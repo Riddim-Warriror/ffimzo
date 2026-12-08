@@ -1,0 +1,102 @@
+# omziff info on frozen containers (no password needed) — the header fields a
+# renamed build must still read. Recorded before the rename (WO32a).
+
+$ target/release/omziff info docs/security/evidence/wo32a/fixtures/containers/aes256gcm/empty.omziff
+file:             docs/security/evidence/wo32a/fixtures/containers/aes256gcm/empty.omziff
+magic:            OMZIFF
+format version:   1
+cipher:           AES-256-GCM (id 1)
+kdf:              Argon2id (id 1)
+argon2id:         m=65536 KiB, t=3, p=4
+salt (16 B):      22d5e0befb163c7316a837651ea0da0a
+base nonce (12 B): 49da6770e59101b5bd74061c
+chunk size:       65536 bytes
+chunks:           0
+plaintext length: 0 bytes
+file size:        80 bytes
+declared len fits: yes
+expected size:    80 bytes
+framing overhead: 80 bytes
+size consistent:  true
+kdf cost policy:  within the default limits
+EXIT_CODE=0
+
+$ target/release/omziff info docs/security/evidence/wo32a/fixtures/containers/aes256gcm/multi-chunk.omziff
+file:             docs/security/evidence/wo32a/fixtures/containers/aes256gcm/multi-chunk.omziff
+magic:            OMZIFF
+format version:   1
+cipher:           AES-256-GCM (id 1)
+kdf:              Argon2id (id 1)
+argon2id:         m=65536 KiB, t=3, p=4
+salt (16 B):      62a1cfaebb07202b34c520effdac1f2f
+base nonce (12 B): 048f49c37001a6d51349ff8a
+chunk size:       65536 bytes
+chunks:           5
+plaintext length: 262151 bytes
+file size:        262311 bytes
+declared len fits: yes
+expected size:    262311 bytes
+framing overhead: 160 bytes
+size consistent:  true
+kdf cost policy:  within the default limits
+EXIT_CODE=0
+
+$ target/release/omziff info docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/empty.omziff
+file:             docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/empty.omziff
+magic:            OMZIFF
+format version:   1
+cipher:           XChaCha20-Poly1305 (id 2)
+kdf:              Argon2id (id 1)
+argon2id:         m=65536 KiB, t=3, p=4
+salt (16 B):      63bc3240ff02f5bd6f84ab8d3679e209
+base nonce (24 B): 9b420073bf6a0b679b155da858a32378cce5dea4f891d2d9
+chunk size:       65536 bytes
+chunks:           0
+plaintext length: 0 bytes
+file size:        92 bytes
+declared len fits: yes
+expected size:    92 bytes
+framing overhead: 92 bytes
+size consistent:  true
+kdf cost policy:  within the default limits
+EXIT_CODE=0
+
+$ target/release/omziff info docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/multi-chunk.omziff
+file:             docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/multi-chunk.omziff
+magic:            OMZIFF
+format version:   1
+cipher:           XChaCha20-Poly1305 (id 2)
+kdf:              Argon2id (id 1)
+argon2id:         m=65536 KiB, t=3, p=4
+salt (16 B):      69d2f27b4a5fd5a203ca233b68a4cced
+base nonce (24 B): 7bdbde76707fedb8126d5b36cc98f40e5638f12013c36bd5
+chunk size:       65536 bytes
+chunks:           5
+plaintext length: 262151 bytes
+file size:        262323 bytes
+declared len fits: yes
+expected size:    262323 bytes
+framing overhead: 172 bytes
+size consistent:  true
+kdf cost policy:  within the default limits
+EXIT_CODE=0
+
+$ target/release/omziff info docs/security/evidence/wo32a/fixtures/negatives/aes256gcm-multi-chunk.tampered.omziff   # header is cleartext, so this still parses
+file:             docs/security/evidence/wo32a/fixtures/negatives/aes256gcm-multi-chunk.tampered.omziff
+magic:            OMZIFF
+format version:   1
+cipher:           AES-256-GCM (id 1)
+kdf:              Argon2id (id 1)
+argon2id:         m=65536 KiB, t=3, p=4
+salt (16 B):      62a1cfaebb07202b34c520effdac1f2f
+base nonce (12 B): 048f49c37001a6d51349ff8a
+chunk size:       65536 bytes
+chunks:           5
+plaintext length: 262151 bytes
+file size:        262311 bytes
+declared len fits: yes
+expected size:    262311 bytes
+framing overhead: 160 bytes
+size consistent:  true
+kdf cost policy:  within the default limits
+EXIT_CODE=0

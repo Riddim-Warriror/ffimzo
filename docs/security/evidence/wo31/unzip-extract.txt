@@ -1,0 +1,2 @@
+$ unzip -q <repo>/dist/omziff-0.1.0-x86_64-msvc-portable.zip -d <repo>/target/wo31-tmp/extract-i60n0otr
+EXIT_CODE=0

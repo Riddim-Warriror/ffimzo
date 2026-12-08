@@ -1,0 +1,10 @@
+# harness self-check — the peak-RSS number below must be the child's, not this harness's
+#   interpreter own RSS: 11092 KiB (pid 439547)
+#   child `sleep` idle:            VmHWM     1.82 MiB  (fork+exec + VmHWM; exit 0)
+#   child `sleep` idle:            ru_maxrss    10.93 MiB  (legacy posix_spawn+wait4)
+#   parent now holds 128 MiB; same child: VmHWM     1.83 MiB  (exit 0)
+#   parent now holds 128 MiB; same child: ru_maxrss   138.93 MiB  (legacy)
+#   => VmHWM is stable as the parent grows; the legacy metric is not. OK.
+
+
+EXIT_CODE=0

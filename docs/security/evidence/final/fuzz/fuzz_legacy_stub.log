@@ -1,0 +1,26 @@
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.11s
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.11s
+     Running `fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_legacy_stub -artifact_prefix=<repo>/fuzz/artifacts/fuzz_legacy_stub/ -max_total_time=60 -print_final_stats=1 -rss_limit_mb=1536 <repo>/fuzz/corpus/fuzz_legacy_stub`
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 2930456828
+INFO: Loaded 1 modules   (177 inline 8-bit counters): 177 [0x55785d0c10, 0x55785d0cc1), 
+INFO: Loaded 1 PC tables (177 PCs): 177 [0x55785d0cc8,0x55785d17d8), 
+INFO:        4 files found in <repo>/fuzz/corpus/fuzz_legacy_stub
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4096 bytes
+INFO: seed corpus: files: 4 min: 1b max: 15b total: 21b rss: 29Mb
+#5	INITED cov: 6 ft: 7 corp: 1/1b exec/s: 0 rss: 29Mb
+#2097152	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 699050 rss: 29Mb
+#4194304	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 699050 rss: 29Mb
+#8388608	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 645277 rss: 29Mb
+#16777216	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 621378 rss: 29Mb
+#33554432	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 610080 rss: 29Mb
+#36619110	DONE   cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 600313 rss: 29Mb
+Done 36619110 runs in 61 second(s)
+stat::number_of_executed_units: 36619110
+stat::average_exec_per_sec:     600313
+stat::new_units_added:          0
+stat::slowest_unit_time_sec:    0
+stat::peak_rss_mb:              29

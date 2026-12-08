@@ -1,0 +1,207 @@
+$ cargo tree --locked --offline -i quick-xml@0.38.4
+quick-xml v0.38.4
+└── zbus_xml v5.1.0
+    ├── zbus-lockstep v0.5.2
+    │   ├── atspi-common v0.9.0
+    │   │   ├── accesskit_atspi_common v0.12.0
+    │   │   │   └── accesskit_unix v0.15.0
+    │   │   │       └── accesskit_winit v0.27.0
+    │   │   │           └── egui-winit v0.32.3
+    │   │   │               └── eframe v0.32.3
+    │   │   │                   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    │   │   ├── atspi v0.25.0
+    │   │   │   └── accesskit_unix v0.15.0 (*)
+    │   │   ├── atspi-connection v0.9.0
+    │   │   │   └── atspi v0.25.0 (*)
+    │   │   └── atspi-proxies v0.9.0
+    │   │       ├── atspi v0.25.0 (*)
+    │   │       └── atspi-connection v0.9.0 (*)
+    │   └── zbus-lockstep-macros v0.5.2 (proc-macro)
+    │       └── atspi-common v0.9.0 (*)
+    └── zbus-lockstep-macros v0.5.2 (proc-macro) (*)
+
+$ cargo tree --locked --offline -i quick-xml@0.41.0
+quick-xml v0.41.0
+└── wayland-scanner v0.31.11 (proc-macro)
+    ├── smithay-client-toolkit v0.19.2
+    │   ├── sctk-adwaita v0.10.1
+    │   │   └── winit v0.30.13
+    │   │       ├── accesskit_winit v0.27.0
+    │   │       │   └── egui-winit v0.32.3
+    │   │       │       └── eframe v0.32.3
+    │   │       │           └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    │   │       ├── eframe v0.32.3 (*)
+    │   │       ├── egui-winit v0.32.3 (*)
+    │   │       └── glutin-winit v0.5.0
+    │   │           └── eframe v0.32.3 (*)
+    │   └── winit v0.30.13 (*)
+    ├── smithay-client-toolkit v0.20.0
+    │   └── smithay-clipboard v0.7.3
+    │       └── egui-winit v0.32.3 (*)
+    ├── wayland-client v0.31.15
+    │   ├── calloop-wayland-source v0.3.0
+    │   │   └── smithay-client-toolkit v0.19.2 (*)
+    │   ├── calloop-wayland-source v0.4.1
+    │   │   └── smithay-client-toolkit v0.20.0 (*)
+    │   ├── smithay-client-toolkit v0.19.2 (*)
+    │   ├── smithay-client-toolkit v0.20.0 (*)
+    │   ├── wayland-cursor v0.31.14
+    │   │   ├── smithay-client-toolkit v0.19.2 (*)
+    │   │   └── smithay-client-toolkit v0.20.0 (*)
+    │   ├── wayland-protocols v0.32.12
+    │   │   ├── smithay-client-toolkit v0.19.2 (*)
+    │   │   ├── smithay-client-toolkit v0.20.0 (*)
+    │   │   ├── wayland-protocols-experimental v20250721.0.1
+    │   │   │   └── smithay-client-toolkit v0.20.0 (*)
+    │   │   ├── wayland-protocols-misc v0.3.12
+    │   │   │   └── smithay-client-toolkit v0.20.0 (*)
+    │   │   ├── wayland-protocols-plasma v0.3.12
+    │   │   │   └── winit v0.30.13 (*)
+    │   │   ├── wayland-protocols-wlr v0.3.12
+    │   │   │   ├── smithay-client-toolkit v0.19.2 (*)
+    │   │   │   └── smithay-client-toolkit v0.20.0 (*)
+    │   │   └── winit v0.30.13 (*)
+    │   ├── wayland-protocols-experimental v20250721.0.1 (*)
+    │   ├── wayland-protocols-misc v0.3.12 (*)
+    │   ├── wayland-protocols-plasma v0.3.12 (*)
+    │   ├── wayland-protocols-wlr v0.3.12 (*)
+    │   └── winit v0.30.13 (*)
+    ├── wayland-protocols v0.32.12 (*)
+    ├── wayland-protocols-experimental v20250721.0.1 (*)
+    ├── wayland-protocols-misc v0.3.12 (*)
+    ├── wayland-protocols-plasma v0.3.12 (*)
+    └── wayland-protocols-wlr v0.3.12 (*)
+
+$ cargo tree --locked --offline -i paste
+warning: nothing to print.
+
+To find dependencies that require specific target platforms, try to use option `--target all` first, and then narrow your search scope accordingly.
+
+$ cargo tree --locked --offline -i ttf-parser
+ttf-parser v0.25.1
+└── owned_ttf_parser v0.25.1
+    └── ab_glyph v0.2.32
+        ├── epaint v0.32.3
+        │   └── egui v0.32.3
+        │       ├── eframe v0.32.3
+        │       │   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+        │       ├── egui-winit v0.32.3
+        │       │   └── eframe v0.32.3 (*)
+        │       ├── egui_glow v0.32.3
+        │       │   └── eframe v0.32.3 (*)
+        │       └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+        └── sctk-adwaita v0.10.1
+            └── winit v0.30.13
+                ├── accesskit_winit v0.27.0
+                │   └── egui-winit v0.32.3 (*)
+                ├── eframe v0.32.3 (*)
+                ├── egui-winit v0.32.3 (*)
+                └── glutin-winit v0.5.0
+                    └── eframe v0.32.3 (*)
+
+$ cargo tree --locked --offline -i zbus_names
+zbus_names v4.3.1
+├── atspi-common v0.9.0
+│   ├── accesskit_atspi_common v0.12.0
+│   │   └── accesskit_unix v0.15.0
+│   │       └── accesskit_winit v0.27.0
+│   │           └── egui-winit v0.32.3
+│   │               └── eframe v0.32.3
+│   │                   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+│   ├── atspi v0.25.0
+│   │   └── accesskit_unix v0.15.0 (*)
+│   ├── atspi-connection v0.9.0
+│   │   └── atspi v0.25.0 (*)
+│   └── atspi-proxies v0.9.0
+│       ├── atspi v0.25.0 (*)
+│       └── atspi-connection v0.9.0 (*)
+├── zbus v5.13.2
+│   ├── accesskit_unix v0.15.0 (*)
+│   ├── atspi-common v0.9.0 (*)
+│   ├── atspi-connection v0.9.0 (*)
+│   └── atspi-proxies v0.9.0 (*)
+├── zbus_macros v5.13.2 (proc-macro)
+│   └── zbus v5.13.2 (*)
+└── zbus_xml v5.1.0
+    ├── zbus-lockstep v0.5.2
+    │   ├── atspi-common v0.9.0 (*)
+    │   └── zbus-lockstep-macros v0.5.2 (proc-macro)
+    │       └── atspi-common v0.9.0 (*)
+    └── zbus-lockstep-macros v0.5.2 (proc-macro) (*)
+
+$ cargo tree --locked --offline -i zvariant
+zvariant v5.9.2
+├── accesskit_atspi_common v0.12.0
+│   └── accesskit_unix v0.15.0
+│       └── accesskit_winit v0.27.0
+│           └── egui-winit v0.32.3
+│               └── eframe v0.32.3
+│                   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+├── atspi-common v0.9.0
+│   ├── accesskit_atspi_common v0.12.0 (*)
+│   ├── atspi v0.25.0
+│   │   └── accesskit_unix v0.15.0 (*)
+│   ├── atspi-connection v0.9.0
+│   │   └── atspi v0.25.0 (*)
+│   └── atspi-proxies v0.9.0
+│       ├── atspi v0.25.0 (*)
+│       └── atspi-connection v0.9.0 (*)
+├── zbus v5.13.2
+│   ├── accesskit_unix v0.15.0 (*)
+│   ├── atspi-common v0.9.0 (*)
+│   ├── atspi-connection v0.9.0 (*)
+│   └── atspi-proxies v0.9.0 (*)
+├── zbus-lockstep v0.5.2
+│   ├── atspi-common v0.9.0 (*)
+│   └── zbus-lockstep-macros v0.5.2 (proc-macro)
+│       └── atspi-common v0.9.0 (*)
+├── zbus-lockstep-macros v0.5.2 (proc-macro) (*)
+├── zbus_macros v5.13.2 (proc-macro)
+│   └── zbus v5.13.2 (*)
+├── zbus_names v4.3.1
+│   ├── atspi-common v0.9.0 (*)
+│   ├── zbus v5.13.2 (*)
+│   ├── zbus_macros v5.13.2 (proc-macro) (*)
+│   └── zbus_xml v5.1.0
+│       ├── zbus-lockstep v0.5.2 (*)
+│       └── zbus-lockstep-macros v0.5.2 (proc-macro) (*)
+└── zbus_xml v5.1.0 (*)
+
+$ cargo tree --locked --offline -i zvariant_derive
+zvariant_derive v5.9.2 (proc-macro)
+└── zvariant v5.9.2
+    ├── accesskit_atspi_common v0.12.0
+    │   └── accesskit_unix v0.15.0
+    │       └── accesskit_winit v0.27.0
+    │           └── egui-winit v0.32.3
+    │               └── eframe v0.32.3
+    │                   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    ├── atspi-common v0.9.0
+    │   ├── accesskit_atspi_common v0.12.0 (*)
+    │   ├── atspi v0.25.0
+    │   │   └── accesskit_unix v0.15.0 (*)
+    │   ├── atspi-connection v0.9.0
+    │   │   └── atspi v0.25.0 (*)
+    │   └── atspi-proxies v0.9.0
+    │       ├── atspi v0.25.0 (*)
+    │       └── atspi-connection v0.9.0 (*)
+    ├── zbus v5.13.2
+    │   ├── accesskit_unix v0.15.0 (*)
+    │   ├── atspi-common v0.9.0 (*)
+    │   ├── atspi-connection v0.9.0 (*)
+    │   └── atspi-proxies v0.9.0 (*)
+    ├── zbus-lockstep v0.5.2
+    │   ├── atspi-common v0.9.0 (*)
+    │   └── zbus-lockstep-macros v0.5.2 (proc-macro)
+    │       └── atspi-common v0.9.0 (*)
+    ├── zbus-lockstep-macros v0.5.2 (proc-macro) (*)
+    ├── zbus_macros v5.13.2 (proc-macro)
+    │   └── zbus v5.13.2 (*)
+    ├── zbus_names v4.3.1
+    │   ├── atspi-common v0.9.0 (*)
+    │   ├── zbus v5.13.2 (*)
+    │   ├── zbus_macros v5.13.2 (proc-macro) (*)
+    │   └── zbus_xml v5.1.0
+    │       ├── zbus-lockstep v0.5.2 (*)
+    │       └── zbus-lockstep-macros v0.5.2 (proc-macro) (*)
+    └── zbus_xml v5.1.0 (*)

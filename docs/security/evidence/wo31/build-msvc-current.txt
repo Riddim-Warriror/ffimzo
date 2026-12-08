@@ -1,0 +1,247 @@
+$ <home>/.cargo/bin/cargo-xwin xwin build --frozen --release -p omziff-cli -p omziff-gui --target x86_64-pc-windows-msvc
+   Compiling cfg-if v1.0.5
+   Compiling syn v3.0.9
+   Compiling windows-link v0.2.1
+   Compiling getrandom v0.4.3
+   Compiling rand_core v0.10.1
+   Compiling typenum v1.20.1
+   Compiling hybrid-array v0.4.15
+   Compiling synstructure v0.14.0
+   Compiling zerofrom-derive v0.1.8
+   Compiling crypto-common v0.2.2
+   Compiling zerofrom v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling stable_deref_trait v1.2.1
+   Compiling cmov v0.5.4
+   Compiling ctutils v0.4.8
+   Compiling yoke v0.8.4
+   Compiling windows-sys v0.61.2
+   Compiling zerovec-derive v0.11.7
+   Compiling bitflags v2.13.2
+   Compiling zerovec v0.11.9
+   Compiling block-buffer v0.12.1
+   Compiling displaydoc v0.2.7
+   Compiling cpufeatures v0.3.1
+   Compiling windows_x86_64_msvc v0.52.6
+   Compiling khronos_api v3.1.0
+   Compiling cfg_aliases v0.2.2
+   Compiling windows-link v0.1.3
+   Compiling autocfg v1.5.1
+   Compiling smallvec v1.16.4
+   Compiling once_cell v1.21.4
+   Compiling zeroize v1.9.1
+   Compiling tinystr v0.8.5
+   Compiling inout v0.2.5
+   Compiling bytemuck_derive v1.12.1
+   Compiling log v0.4.35
+   Compiling writeable v0.6.4
+   Compiling litemap v0.8.3
+   Compiling xml-rs v0.8.29
+   Compiling bytemuck v1.25.2
+   Compiling gl_generator v0.14.0
+   Compiling icu_locale_core v2.1.1
+   Compiling windows-targets v0.52.6
+   Compiling windows-strings v0.4.2
+   Compiling windows-result v0.3.4
+   Compiling zerotrie v0.2.5
+   Compiling potential_utf v0.1.6
+   Compiling windows-interface v0.59.3
+   Compiling windows-implement v0.60.2
+   Compiling simd-adler32 v0.3.10
+   Compiling icu_normalizer_data v2.1.1
+   Compiling icu_properties_data v2.1.2
+   Compiling windows-core v0.61.2
+   Compiling icu_collections v2.1.1
+   Compiling icu_provider v2.1.1
+   Compiling cipher v0.5.2
+   Compiling universal-hash v0.6.1
+   Compiling parking_lot_core v0.9.12
+   Compiling adler2 v2.0.1
+   Compiling crc32fast v1.5.4
+   Compiling version_check v0.9.5
+   Compiling zerocopy v0.8.63
+   Compiling ahash v0.8.12
+   Compiling windows-sys v0.52.0
+   Compiling num-traits v0.2.19
+   Compiling const-oid v0.10.2
+   Compiling scopeguard v1.2.0
+   Compiling accesskit v0.19.0
+   Compiling unicode-segmentation v1.13.3
+   Compiling ttf-parser v0.25.1
+   Compiling cpubits v0.1.1
+   Compiling lock_api v0.4.14
+   Compiling owned_ttf_parser v0.25.1
+   Compiling digest v0.11.3
+   Compiling icu_properties v2.1.2
+   Compiling icu_normalizer v2.1.1
+   Compiling miniz_oxide v0.9.1
+   Compiling emath v0.32.3
+   Compiling windows-threading v0.1.0
+   Compiling winit v0.30.13
+   Compiling ab_glyph_rasterizer v0.1.10
+   Compiling base64ct v1.8.3
+   Compiling foldhash v0.1.5
+   Compiling raw-window-handle v0.6.2
+   Compiling tracing-core v0.1.36
+   Compiling utf_types v1.0.0
+   Compiling pin-project-lite v0.2.17
+   Compiling utf8_iter v1.1.0
+   Compiling tracing v0.1.44
+   Compiling thiserror v2.0.21
+   Compiling hashbrown v0.15.5
+   Compiling phc v0.6.1
+   Compiling ab_glyph v0.2.32
+   Compiling windows-future v0.2.1
+   Compiling ecolor v0.32.3
+   Compiling flate2 v1.1.10
+   Compiling parking_lot v0.12.5
+   Compiling idna_adapter v1.2.1
+   Compiling polyval v0.7.3
+   Compiling miniz_oxide v0.8.9
+   Compiling windows-collections v0.2.0
+   Compiling windows-numerics v0.2.0
+   Compiling fdeflate v0.3.7
+   Compiling glutin_egl_sys v0.7.1
+   Compiling glutin_wgl_sys v0.6.1
+   Compiling aead v0.6.1
+   Compiling thiserror-impl v2.0.21
+   Compiling cursor-icon v1.2.0
+   Compiling epaint_default_fonts v0.32.3
+   Compiling profiling v1.0.18
+   Compiling nohash-hasher v0.2.0
+   Compiling pxfm v0.1.30
+   Compiling percent-encoding v2.3.2
+   Compiling dpi v0.1.2
+   Compiling smol_str v0.2.2
+   Compiling moxcms v0.7.11
+   Compiling form_urlencoded v1.2.2
+   Compiling epaint v0.32.3
+   Compiling png v0.18.1
+   Compiling windows v0.61.3
+   Compiling ghash v0.6.0
+   Compiling idna v1.1.0
+   Compiling accesskit_consumer v0.28.0
+   Compiling password-hash v0.6.1
+   Compiling blake2 v0.11.0
+   Compiling aes v0.9.4
+   Compiling poly1305 v0.9.1
+   Compiling ctr v0.10.1
+   Compiling chacha20 v0.10.2
+   Compiling memoffset v0.9.1
+   Compiling glutin v0.32.3
+   Compiling static_assertions v1.1.0
+   Compiling error-code v3.4.0
+   Compiling byteorder-lite v0.1.0
+   Compiling anyhow v1.0.104
+   Compiling rustix v1.1.6
+   Compiling clipboard-win v5.4.3
+   Compiling image v0.25.9
+   Compiling accesskit_windows v0.27.0
+   Compiling chacha20poly1305 v0.11.0
+   Compiling aes-gcm v0.11.1
+   Compiling argon2 v0.6.0
+   Compiling blake3 v1.8.7
+   Compiling url v2.5.8
+   Compiling egui v0.32.3
+   Compiling omziff-core v0.1.0 (<repo>/crates/omziff-core)
+   Compiling glutin-winit v0.5.0
+   Compiling errno v0.3.14
+   Compiling libloading v0.8.9
+   Compiling arrayvec v0.7.8
+   Compiling fastrand v2.5.0
+   Compiling constant_time_eq v0.4.2
+   Compiling once_cell_polyfill v1.70.2
+   Compiling winapi v0.3.9
+   Compiling utf8parse v0.2.2
+   Compiling anstyle v1.0.14
+   Compiling anstyle-wincon v3.0.11
+   Compiling anstyle-parse v1.0.0
+   Compiling tempfile v3.27.0
+   Compiling omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+   Compiling webbrowser v1.2.6
+   Compiling arboard v3.7.0
+   Compiling accesskit_winit v0.27.0
+   Compiling sha2 v0.11.1
+   Compiling anstyle-query v1.1.5
+   Compiling litrs v1.0.1
+   Compiling web-time v1.1.0
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling colorchoice v1.0.5
+   Compiling glow v0.16.0
+   Compiling hex v0.4.3
+   Compiling omziff-files v0.1.0 (<repo>/crates/omziff-files)
+warning: unused import: `Permissions`
+  --> crates/omziff-files/src/decoy.rs:46:40
+   |
+46 | use std::fs::{self, File, OpenOptions, Permissions};
+   |                                        ^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `DirBuilder`
+  --> crates/omziff-files/src/tempout.rs:54:21
+   |
+54 | use std::fs::{self, DirBuilder, File, OpenOptions};
+   |                     ^^^^^^^^^^
+
+warning: unused variable: `file`
+   --> crates/omziff-files/src/decoy.rs:401:19
+    |
+401 | fn set_owner_only(file: &File) -> Result<(), FileError> {
+    |                   ^^^^ help: if this is intentional, prefix it with an underscore: `_file`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: fields `relative` and `identity` are never read
+  --> crates/omziff-files/src/shred.rs:63:5
+   |
+61 | struct Entry {
+   |        ----- fields in this struct
+62 |     path: PathBuf,
+63 |     relative: PathBuf,
+   |     ^^^^^^^^
+...
+66 |     identity: (u64, u64),
+   |     ^^^^^^^^
+   |
+   = note: `Entry` has derived impls for the traits `Debug` and `Clone`, but these are intentionally ignored during dead code analysis
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `overwrite` is never used
+   --> crates/omziff-files/src/shred.rs:329:4
+    |
+329 | fn overwrite(file: &mut File, size: u64, opts: &Options, progress: &mut Progress) -> Result<()> {
+    |    ^^^^^^^^^
+
+warning: function `verify` is never used
+   --> crates/omziff-files/src/shred.rs:361:4
+    |
+361 | fn verify(file: &mut File, size: u64, expected: blake3::Hash) -> Result<()> {
+    |    ^^^^^^
+
+warning: constant `STAGE_PREFIX` is never used
+  --> crates/omziff-files/src/tempout.rs:66:7
+   |
+66 | const STAGE_PREFIX: &str = ".omziff-new-";
+   |       ^^^^^^^^^^^^
+
+   Compiling egui_glow v0.32.3
+   Compiling anstream v1.0.0
+   Compiling egui-winit v0.32.3
+warning: `omziff-files` (lib) generated 7 warnings (run `cargo fix --lib -p omziff-files` to apply 3 suggestions)
+   Compiling document-features v0.2.12
+   Compiling windows-sys v0.59.0
+   Compiling clap_lex v1.1.1
+   Compiling strsim v0.11.1
+   Compiling libc v0.2.191
+   Compiling eframe v0.32.3
+   Compiling clap_builder v4.6.7
+   Compiling clap_derive v4.6.7
+   Compiling rtoolbox v0.0.6
+   Compiling rpassword v7.5.4
+   Compiling clap v4.6.7
+   Compiling omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+   Compiling subtle v2.6.1
+   Compiling omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    Finished `release` profile [optimized] target(s) in 9m 49s
+EXIT_CODE=0

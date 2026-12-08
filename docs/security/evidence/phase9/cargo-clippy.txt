@@ -1,0 +1,28 @@
+    Checking egui v0.32.3
+    Checking accesskit_unix v0.15.0
+   Compiling clap_derive v4.6.7
+    Checking accesskit_winit v0.27.0
+    Checking clap_builder v4.6.7
+    Checking glutin v0.32.3
+    Checking webbrowser v1.2.6
+    Checking smithay-clipboard v0.7.3
+    Checking memoffset v0.9.1
+    Checking arboard v3.7.0
+    Checking rtoolbox v0.0.6
+    Checking web-time v1.1.0
+    Checking glow v0.16.0
+    Checking egui-winit v0.32.3
+    Checking clap v4.6.7
+    Checking rpassword v7.5.4
+    Checking glutin-winit v0.5.0
+    Checking subtle v2.6.1
+    Checking omziff-files v0.1.0 (<repo>/crates/omziff-files)
+    Checking omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    Checking egui_glow v0.32.3
+    Checking eframe v0.32.3
+    Checking omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+    Checking omziff-core v0.1.0 (<repo>/crates/omziff-core)
+    Checking omziff-legacy v0.1.0 (<repo>/crates/omziff-legacy)
+    Checking omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 46.29s
+EXIT=0

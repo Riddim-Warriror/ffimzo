@@ -1,0 +1,3 @@
+$ bash -c cd dist && sha256sum -c SHA256SUMS.zip
+omziff-0.1.0-x86_64-msvc-portable.zip: OK
+EXIT_CODE=0

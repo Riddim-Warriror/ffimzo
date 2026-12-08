@@ -1,0 +1,50 @@
+# FAILING-BEFORE: ui::segmented keyboard-focus dead-end (defect 1)
+# Reproduced 2026-11-10 by temporarily reverting the fix in crates/ffimzo-gui/src/ui.rs
+# (the fixed form is in the committed tree; this file is the reverted-fix run).
+# Command: cargo test -p ffimzo-gui --lib app::tests -- --nocapture --test-threads=1
+
+warning: unused variable: `id_salt`
+   --> crates/ffimzo-gui/src/ui.rs:186:5
+    |
+186 |     id_salt: &str,
+    |     ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_id_salt`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: `ffimzo-gui` (lib test) generated 1 warning (run `cargo fix --lib -p ffimzo-gui --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.90s
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_gui-03d7a4e747054cae)
+
+running 7 tests
+test app::tests::ctrl_enter_does_not_run_the_destructive_action_while_the_confirmation_is_open ... ok
+test app::tests::ctrl_enter_while_the_picker_is_open_does_not_open_a_second_surface ... ok
+test app::tests::escape_closes_exactly_one_dismissable_surface ... ok
+test app::tests::focused_text_field_wins_its_keys_in_every_pane_that_has_one ... 
+thread 'app::tests::focused_text_field_wins_its_keys_in_every_pane_that_has_one' (604713) panicked at crates/ffimzo-gui/src/app.rs:3558:13:
+pane Encrypt: Tab must reach a text field
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+test app::tests::switching_panes_persists_safe_preferences_to_the_injected_store ... ok
+test app::tests::tab_order_walks_each_panes_text_fields_in_source_order ... 
+thread 'app::tests::tab_order_walks_each_panes_text_fields_in_source_order' (604723) panicked at crates/ffimzo-gui/src/app.rs:3531:13:
+assertion `left == right` failed: pane Encrypt: Tab must reach exactly the pane's text fields, in source order
+  left: []
+ right: ["enc_in", "enc_out", "enc_pw"]
+FAILED
+test app::tests::tab_traverses_instead_of_inserting_into_a_single_line_field ... 
+thread 'app::tests::tab_traverses_instead_of_inserting_into_a_single_line_field' (604736) panicked at crates/ffimzo-gui/src/app.rs:3602:9:
+Tab must reach the Encrypt pane's input field
+FAILED
+
+failures:
+
+failures:
+    app::tests::focused_text_field_wins_its_keys_in_every_pane_that_has_one
+    app::tests::tab_order_walks_each_panes_text_fields_in_source_order
+    app::tests::tab_traverses_instead_of_inserting_into_a_single_line_field
+
+test result: FAILED. 4 passed; 3 failed; 0 ignored; 0 measured; 51 filtered out; finished in 5.00s
+
+error: test failed, to rerun pass `-p ffimzo-gui --lib`
+
+EXIT=101

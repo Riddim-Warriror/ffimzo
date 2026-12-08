@@ -1,0 +1,1149 @@
+UTC 2026-11-03T22:36:39.743673+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/06_snapfiles.headers', '-o', '<repo>/vendor/omziff/research/06_snapfiles.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.snapfiles.com/get/omziff.html']
+exit_code=0
+
+http_code=200
+effective_url=https://www.snapfiles.com/get/omziff.html
+content_type=text/html
+size_download=26471
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+ 61 26471   61 16158    0     0  35470      0 --:--:-- --:--:-- --:--:-- 35434
+100 26471  100 26471    0     0  58045      0 --:--:-- --:--:-- --:--:-- 58050
+
+HEADERS:
+HTTP/1.1 200 OK
+Content-Type: text/html
+Last-Modified: Tue, 03 Nov 2026 06:05:01 GMT
+Accept-Ranges: bytes
+ETag: "e5d16043596bdd1:0"
+Server: Microsoft-IIS/8.5
+Date: Tue, 03 Nov 2026 22:36:10 GMT
+Content-Length: 26471
+
+
+sha256=e95ad4cdba65955b0806955f7442c89b3620cb487611942ccd25868d981556fb
+BODY (text only; binary preserved at vendor/omziff/research/06_snapfiles.body):
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+
+		
+		<title>Omziff - standalone encryption utility</title>
+	 
+	 
+	 
+<link rel="stylesheet" href="/styles/reset.css" type="text/css" media="screen" />
+<link rel="stylesheet" type="text/css" href="/styles/snapfiles10-5.css" media="screen" />
+
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<link rel="shortcut icon" href="/favicon.ico?v=2019" />
+<link rel="alternate" type="application/rss+xml" title="Latest new releases and updates" href="/feeds/snapfiles.xml" />
+<meta name="robots" content="follow" />
+<meta name="copyright" content="WebAttack Inc." />
+
+<link href='https://fonts.googleapis.com/css?family=Oswald:400,300' rel='stylesheet' type='text/css' />
+<link href='https://fonts.googleapis.com/css?family=Roboto:400,500' rel='stylesheet' type='text/css' />
+<link href='https://fonts.googleapis.com/css?family=Roboto+Condensed' rel='stylesheet' type='text/css' />
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EWWZQ61TLS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-EWWZQ61TLS');
+</script>
+
+
+
+
+
+
+	
+	
+	<meta name="description" content="Omziff Freeware - standalone encryption utility" />
+  
+  <meta property="og:title" content="Omziff - standalone encryption utility" />
+  <meta property="og:image" content="/screenfiles/omziff.gif" />
+  <meta property="og:description" content="standalone encryption utility" />
+
+
+<script type="text/javascript" src="/scripts/jquery-1.3.2.min.js"></script>
+
+
+
+<script type="text/javascript">
+<!--
+
+jQuery(document).ready(function(){
+
+  $("a#addtolater").click(function(){  
+   
+    $.post(
+      "/users/myapps.php?app=108956&l=3&get=omziff", 
+      {action:"showmessage"},
+      function(data){ $('#addresults').html(data);}
+    );   
+    return false;
+  });
+  
+});
+
+jQuery(document).ready(function(){
+
+  $("a#addtofavs").click(function(){  
+   
+    $.post(
+      "/users/myapps.php?app=108956&l=1&get=omziff", 
+      {action:"showmessage"},
+      function(data){ $('#addresults').html(data);}
+    );   
+    return false;
+  });
+  
+});
+//-->
+</script>
+</head>
+	<body>
+	
+
+
+
+
+
+				<div id="globalheader">
+					
+					<div id="logoheader">
+						<div id="logo"><a href="/">
+						
+						<img src="https://www.snapfiles.com/images/sflogo-smaller.png" width="230" height="35" alt="SnapFiles" />
+						</a></div>
+						<div id="topsearchbox">
+							<form action="/downloadfind.php" id="topsearchform">
+								<fieldset>
+									<input type="hidden" name="action" value="s" />
+									<input type="hidden" name="ref" value="2" />
+									<input type="text" name="st" class="searchinput" accesskey="2" onfocus="if(this.value == 'Search for software...') { this.value = ''; }" value="Search for software..." />
+									<button id="searchbtn" title="Search"></button>
+								</fieldset>
+							</form>
+						</div>
+					</div>
+				<div id="navigation-container">
+			  <ul id="navigation">
+					<li class="first"><a href="/"><b>Home</b></a></li>
+					<li>
+					
+						<a href="/freeware/"><b>Freeware</b></a>  
+
+					</li>
+					
+					<li>
+					<a href="/shareware/"><b>Shareware</b></a>
+
+					
+					</li>
+					
+					<li>
+					<a href="/new/list-whatsnew.html"><b>Latest Downloads</b></a>
+
+					
+					</li>
+					
+					<li>
+					<a href="/features/"><b>Editor's Selections</b></a>
+
+					
+					</li>
+					
+					<li>
+					<a href="/topdownloads/"><b>Top 100</b></a>
+
+					
+					</li>
+          
+					<li>
+					<a href="/features/portable-apps.html"><b>Portable Apps</b></a>
+
+					
+					</li>					
+					
+					
+					<li class="navmainstop">
+	        <a href="javascript:toggleDetails('morelist','showmorelist');"><b>More&nbsp;&nbsp;<img src="/images/navarrow-down.png" alt="expand" height="9" width="13" /></b></a>
+	        </li>
+ 
+					
+					
+					
+					
+					
+					<li class="last">
+					
+					
+					<script type="text/javascript">
+					<!--
+					
+					var memberlinks="<a href=\"/join/logout.php\"><b>Logout</b></a></li><li class=\"myapps\"><a href=\"/reviewers/\"><b>My Apps</b></a></li>";
+					var loginlink="<li class=\"last\"><a href=\"/reviewers/\"><b>Login/Join</b></a>";
+					
+					if (document.cookie.indexOf('AXCOOKIELOGIN'+"=") != -1) 
+						document.write(memberlinks);
+						else document.write(loginlink);
+						
+					//-->
+					 </script>
+
+					</li>
+				
+				</ul>
+			</div>
+			</div>
+			
+
+      
+    	<div id="morelist" style="display:none;">
+    		<div id="morenav-container">
+    		<ul>
+           
+           	<li><a href="/topdownloads/top100-portable-apps.html">Top 100 Portable</a></li>
+           	<li><a href="/features/ed_musthave-freeware.html">Must-Have Freeware</a></li>
+
+           	<li><a href="/userreviews/latest.html">Latest User Reviews</a></li>
+           	<li><a href="/features/userchoices.html">Top 50 User Favorites</a></li>
+           	<li><a href="/now/">Now Downloading</a></li>
+
+           
+           	<li><a href="/surprise/" title="We'll show you a randomly picked freeware that is popular and received favorable ratings. ">Random Pick</a></li>
+           	<li><a href="/about.html">About us</a></li>
+           	
+            
+            
+            
+           	
+           	<li style="float:right;"><a href="javascript:toggleDetails('morelist','showmorelist');"><img src="/images/navarrow-up.png" alt="expand" height="9" width="13" /></a></li>
+           	
+           	
+           </ul>
+         
+         </div>
+     </div>
+			
+			
+			<!-- globalheader -->
+
+
+	
+
+<script type="text/javascript"> <!--
+function toggleDetails(showHideDiv, switchTextDiv) {
+	var ele = document.getElementById(showHideDiv);
+	var text = document.getElementById(switchTextDiv);
+	if(ele.style.display == "block") {
+    		ele.style.display = "none";
+		text.innerHTML = '<img src="/images/expand-dark.png" class="vmiddle" alt="show" />';
+  	}
+	else {
+		ele.style.display = "block";
+		text.innerHTML = '<img src="/images/collapse-dark.png" class="vmiddle" alt="" />';
+	}
+}
+//-->
+</script>
+
+		
+		
+		
+
+
+	
+				
+				
+			
+			
+     	
+				<div id="topbanner">
+				
+        <script type="text/javascript">
+            google_ad_client = "ca-pub-3219912047382899";
+            google_ad_slot = "2555333935";
+            google_ad_width = 970;
+            google_ad_height = 90;
+        </script>
+        <!-- Large Leaderboard Product Pages -->
+        <script type="text/javascript"
+        src="//pagead2.googlesyndication.com/pagead/show_ads.js">
+        </script>
+				
+					
+			  
+        
+				</div>
+       
+      
+     
+
+<div id="contentcontainer">
+
+ 
+
+		<div id="navpath">
+			<a href="/">Home</a><img src="/images/topnavbullet.png" width="7" height="10" alt="navigation" /> 
+			<a href="/freeware/">Freeware</a><img src="/images/topnavbullet.png" width="7" height="10" alt="navigation" /> 
+			<a href="/freeware/categories/security_privacy/index.html">Security Tools</a><img src="/images/topnavbullet.png" width="7" height="10" alt="navigation" /> 
+			<a href="/freeware/security/fwencrypt.html">Encryption Tools</a>
+			
+			
+				
+			
+		</div>
+
+		
+		
+		<div id="appheader-container">
+		
+						<div id="appheader">
+							<div id="apptitle">
+
+									
+										  
+											<div id="appicon">
+												<img src="/images/appicons/appicon.png" alt="Omziff" width="32" height="32" />
+											</div>
+										    <h1>Omziff</h1>
+									
+							</div>
+						</div>
+						
+						<div id="appheader-right">
+						
+						
+						  
+						
+						</div>
+		</div><!-- appheader-container -->	
+	
+	
+	
+			
+		<div id="pp-rightborder">
+		
+				<div id="top-borderbox">
+        
+        
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+        <!-- BorderBox Large Top ProductPages -->
+        <ins class="adsbygoogle"
+             style="display:inline-block;width:336px;height:280px"
+             data-ad-client="ca-pub-3219912047382899"
+             data-ad-slot="8089623383"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+        
+        
+          
+          
+          
+          <br/><br/>
+        
+          
+          
+          
+    					
+    			  
+              
+              
+           
+           
+				</div>
+				
+					
+			
+			
+			
+			
+			
+			
+			
+			<div class="navbox-container" style="width:330px;">
+				
+				<div class="navbox-content">
+					
+				
+
+						 <span class="navbox-title">Popular in Security Tools</span>
+	
+						
+				        <ul>
+				        	
+							
+									
+													
+
+													
+											
+													
+											
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+															
+														
+													
+													
+												
+												
+													
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_veracrypt.png" alt="icon" width="32" height="32" />
+                          <img src="/images/trendup.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/veracrypt.html">VeraCrypt</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+															
+														
+													
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_stinger.png" alt="icon" width="32" height="32" />
+                          <img src="/images/trenddown.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/stinger.html">Trellix Stinger (McAfee Stinger</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+														
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_ccleaner.gif" alt="icon" width="32" height="32" />
+                          <img src="/images/trendup.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/ccleaner.html">CCleaner</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+														
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_cryptomator.png" alt="icon" width="32" height="32" />
+                          <img src="/images/trendup.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/cryptomator.html">Cryptomator</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+														
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_avast.gif" alt="icon" width="32" height="32" />
+                          <img src="/images/trendup.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/avast.html">Avast Free Antivirus</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+															
+														
+													
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_360is.png" alt="icon" width="32" height="32" />
+                          <img src="/images/trenddown.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/360is.html">360 Total Security Essential</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+															
+														
+													
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_prey.gif" alt="icon" width="32" height="32" />
+                          <img src="/images/trenddown.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/prey.html">Prey</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+															
+														
+													
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_hotspotshield.png" alt="icon" width="32" height="32" />
+                          <img src="/images/trenddown.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/hotspotshield.html">Hotspot Shield</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+														
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_bleachbit.png" alt="icon" width="32" height="32" />
+                          <img src="/images/trendup.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/bleachbit.html">BleachBit</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+										
+													
+													
+													
+													
+													
+												
+												
+														
+																
+														
+														
+														
+															
+														
+													
+												
+												
+												
+
+													
+												
+												
+												
+													
+												
+          							<li>
+                          <img class="listimage" src="/images/appicons/i_malwarebytes.png" alt="icon" width="32" height="32" />
+                          <img src="/images/trendup.png" alt="trend" width="10" height="10" />&nbsp; 
+                          <a href="/get/malwarebytes.html">Malwarebytes Anti-Malware Free</a>
+                          <span>Free
+                          </span>
+                        </li>
+											
+											
+									 
+									
+            					<li class="navbox-more">
+                         <a href="/freeware/categories/security_privacy/index.html">More from Security Tools...&nbsp;</a>
+                      </li>
+						</ul>
+				        
+						
+
+				        </div>
+					 </div> 
+					 
+					 
+					
+					
+						
+					
+					<div class="borderbox">		
+          
+          
+					
+
+
+					</div>	
+					
+					
+					<div id="borderbox-low">
+
+					</div>
+				
+		</div><!-- upper right border -->
+		
+
+
+		
+
+<div id="pp-leftcontainer">
+		
+		
+				
+			
+		
+
+			
+	
+
+					<div id="appsummary">
+          
+						
+				    
+				    	
+
+				    
+            
+					
+
+					
+							<div class="ratings-float">
+							  <img src="/images/35star.png" width="73" height="13" alt="3.5 stars" />
+							  <p>Editor's Rating</p>
+							</div>
+							
+							<div class="ratings-float">
+							
+										
+									<img src="/images/userrating0.png" width="73" height="13" alt="none" />
+									
+							
+							  <p>User Rating</p>
+							</div>
+							
+							<div class="ratings-float">
+
+							  <img src="/images/popmeter0.png" height="10" width="59" alt="0" title="Omziff popularity: 0/10" />
+							  
+							
+								
+							
+							  <span class="popfactortxt">N/A</span>
+							  <p>Popularity</p>
+							</div>
+              
+              
+							<div id="dlsysteminfo">Win (All)
+           
+     							
+											<br/><img src="/images/smallusbicon.png" width="17" height="12" alt="portable" />
+											<span class="portabletxt">Portable</span>
+										
+
+               </div>
+
+
+							
+
+
+						</div><!-- summary -->
+
+												<div id="review">
+												
+															<div id="appscreen">
+																	
+																			
+																				
+																				
+																			 
+																			 	
+																			
+																			<div class="imgcontainer180">
+																				<a href="/screenshots/omziff.htm"><img class="dropshadow" src="/screenfiles/thumbs/t_omziff.gif" alt="Omziff screenshot" title="Click to view Omziff screenshots" /></a>
+																			</div>
+																			
+																			
+																				<span>
+																					
+																						<a href="/screenshots/omziff.htm">View all screenshots</a> 
+																					
+																					
+																					
+																				</span>
+																			
+																</div>
+															
+															<p id="sf_description">
+																<i id="revintroline">standalone encryption utility</i>
+																
+																Omziff is a standalone encryption and security utility, that allows you to encrypt/decrypt a file, using several well known encryption algorithms, including Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael, and Twofish. The program also includes a password generator, a file shredder, file splitter and several other small tools.  Omziff is a standalone executable and can also be used from an USB drive or similar portable media.
+																
+																<span class="dmcanote"> Copyright Snapfiles.com</span>
+															</p>
+															
+															
+															
+																
+															
+															
+
+										 					
+																			
+																		
+																		
+                                <!-- prodmsg -->
+
+
+
+																	
+																	
+																
+																
+															
+													    
+													    
+													    	
+													    
+      												    <p id="product-na">
+      												     Omziff is currently not available.
+                                   <br/><br/>
+                                   <a class="btn-light" href="/downloadfind.php?action=s&ref=2&st=standalone encryption utility">Find similar software...</a>
+                                   <br/><br/>
+      												     
+      												    </p>
+      												    
+													    
+													    
+								             
+                              
+
+              	
+
+             
+													
+													
+												</div><!-- review -->
+											
+							
+									
+									<div id="pp-lower">
+									
+									
+									       		
+												
+												
+												
+
+													
+	
+							
+											
+		
+													<!--  feature downloads -->						
+																		
+																
+															
+																
+																
+																
+																
+																		
+																
+															
+																
+														
+
+									
+									 
+									
+									
+              
+              
+              
+              
+              <div id="pp-mnet">
+              
+              
+
+              
+              </div>
+              
+
+					   
+             
+
+		
+			</div> <!-- lower -->
+			
+		
+		
+	   	
+	
+</div><!-- upper leftcontainer-->
+	
+
+
+	
+	
+	
+	
+	
+
+								
+								
+				<div id="pp-lower-left-container"> <a name="reviews"></a>	
+				
+					
+						
+					
+					
+						
+							<h3 id="no-userreviews">User Reviews</h3>
+						
+								
+							
+					
+						
+						  
+							
+			 <!-- endif usrrv -->	
+			
+			
+							
+						
+		
+
+	    </div>
+							
+
+</div><!-- contentcontainer -->
+
+
+							
+							
+							
+								
+							<div class="ftn-container" style="height:50px;">
+							
+               
+                  					
+							</div>
+
+<div id="globalfooter">
+	<div id="lowbar"></div>
+
+<!-- footer -->
+<div id="footerlinks">
+
+<ul>
+<li class="flistheader">About</li>
+	<li><a href="/">Home</a></li>
+	<li><a href="/feedback/">Contact us</a></li>
+	<li><a href="/about.html">About SnapFiles</a></li>
+	<li><a href="/privacy.html">Privacy Policy</a></li>
+	<li><a href="/disclaimer.html">Terms of Use</a></li>
+
+</ul>
+
+<ul>
+<li class="flistheader">Selections</li>
+	
+	<li><a href="/features/">Editor's Selections</a></li>
+	<li><a href="/userreviews/latest.html">Latest User Reviews</a></li>
+	<li><a href="/features/userchoices.html">Top 50 User Favorites</a></li>
+	<li><a href="http://portable.snapfiles.com">Portable Apps</a></li>
+	<li><a href="/features/ed_musthave-freeware.html">Must-Have Freeware</a></li>
+	
+</ul>
+
+<ul>
+<li class="flistheader">Downloads</li>
+	<li><a href="/freeware/">Freeware Categories</a></li>
+	<li><a href="/shareware/">Shareware Categories</a></li>
+	<li><a href="/topdownloads/">Top 100 Downloads</a></li>
+	<li><a href="/new/list-whatsnew.html">Latest Updates</a></li>
+	<li><a href="/now/">Now Downloading...</a></li>
+	
+</ul>
+<ul>
+<li class="flistheader">Other Stuff</li>
+	<li><a href="/feedback/">Feedback &amp; Suggestions</a></li>
+	<li><a href="/dev/">Developer Center</a></li>
+	<li><a href="/reviewers/">Login/Signup</a></li>
+	<!-- <li><a href="/linktous.html">Link to us</a></li> -->
+	<li><a href="/feeds/">RSS feeds</a></li>
+	<li><a href="https://www.facebook.com/snapfiles">Facebook</a></li>
+	
+
+</ul>
+
+					<div id="footer-search">
+							<form action="/downloadfind.php" id="footer-search-form" method="get">
+							<fieldset>
+								
+								<p class="flistheader">Search for software</p>
+								<input class="fsebox" type="text" name="st" maxlength="200" value="" /><input class="fsebutton" type="submit" name="search" value="Go" /> 
+								
+								<input type="hidden" name="action" value="s" />
+								<input type="hidden" name="ref" value="3" />
+								<span class="fse-options"><input type="checkbox" name="lc" value="1" />Only search for freeware</span>
+								
+								
+								
+								
+							</fieldset>
+						</form>
+
+						
+					</div>
+					
+						
+
+<p id="footerline">
+
+
+ Copyright 1997-2022 SnapFiles.com All rights reserved.  All other trademarks are the sole property of their respective owners.
+
+						
+					
+						
+
+</p>
+
+
+	</div><!-- footerlinks -->
+
+</div><!-- globalfooter -->
+
+<!-- end footer -->
+
+<link rel="stylesheet" type="text/css" href="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.css" />
+<script src="//cdnjs.cloudflare.com/ajax/libs/cookieconsent2/3.1.0/cookieconsent.min.js" type="text/javascript"></script>
+<script type="text/javascript">
+window.addEventListener("load", function(){
+window.cookieconsent.initialise({
+  "palette": {
+    "popup": {
+      "background": "#252e39"
+    },
+    "button": {
+      "background": "#14a7d0"
+    }
+  },
+  "position": "bottom-right",
+  "content": {
+    "href": "/privacy.html"
+  }
+})});
+</script>	
+
+
+
+</body>
+</html>
+<!-- Copyright WebAttack Inc. November 3, 2026 01:01:55 AM -->
+			
+		
+
+<!-- This site was generated using AnalogX MacroPage http://www.macropage.com/ -->
+

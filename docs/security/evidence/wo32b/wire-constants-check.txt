@@ -1,0 +1,81 @@
+### OMZIFF container magic (6 bytes)
+$ grep -nF -- pub\ const\ MAGIC:\ \[u8\;\ 6\]\ =\ \*b\"OMZIFF\"\; crates/ffimzo-core/src/format.rs
+35:pub const MAGIC: [u8; 6] = *b"OMZIFF";
+RESULT: OK (exactly 1 match)
+
+### AAD domain separator: per-chunk
+$ grep -nF -- const\ AAD_DOMAIN_CHUNK:\ \&\[u8\]\ =\ b\"omziff/v1/chunk\"\; crates/ffimzo-files/src/container.rs
+33:const AAD_DOMAIN_CHUNK: &[u8] = b"omziff/v1/chunk";
+RESULT: OK (exactly 1 match)
+
+### AAD domain separator: final tag
+$ grep -nF -- const\ AAD_DOMAIN_FINAL:\ \&\[u8\]\ =\ b\"omziff/v1/final\"\; crates/ffimzo-files/src/container.rs
+35:const AAD_DOMAIN_FINAL: &[u8] = b"omziff/v1/final";
+RESULT: OK (exactly 1 match)
+
+### split manifest marker line
+$ grep -nF -- pub\ const\ MANIFEST_MAGIC:\ \&str\ =\ \"omziff-modern\ split\ manifest\ v1\"\; crates/ffimzo-files/src/split.rs
+64:pub const MANIFEST_MAGIC: &str = "omziff-modern split manifest v1";
+RESULT: OK (exactly 1 match)
+
+### split manifest extension (.omsf)
+$ grep -nF -- pub\ const\ MANIFEST_EXT:\ \&str\ =\ \"omsf\"\; crates/ffimzo-files/src/split.rs
+66:pub const MANIFEST_EXT: &str = "omsf";
+RESULT: OK (exactly 1 match)
+
+### split part-name infix (.part)
+$ grep -nF -- pub\ const\ PART_INFIX:\ \&str\ =\ \".part\"\; crates/ffimzo-files/src/split.rs
+68:pub const PART_INFIX: &str = ".part";
+RESULT: OK (exactly 1 match)
+
+### append trailer magic (32 bytes)
+$ grep -nF -- pub\ const\ MAGIC:\ \[u8\;\ 32\]\ =\ \*b\"OMZIFFMOD-APPEND-TRAILER-v1\\0\\0\\0\\0\\0\"\; crates/ffimzo-files/src/append.rs
+73:pub const MAGIC: [u8; 32] = *b"OMZIFFMOD-APPEND-TRAILER-v1\0\0\0\0\0";
+RESULT: OK (exactly 1 match)
+
+### decoy manifest marker line
+$ grep -nF -- pub\ const\ MANIFEST_MAGIC:\ \&str\ =\ \"omziff-modern\ decoy\ manifest\ v1\"\; crates/ffimzo-files/src/decoy.rs
+56:pub const MANIFEST_MAGIC: &str = "omziff-modern decoy manifest v1";
+RESULT: OK (exactly 1 match)
+
+### decoy manifest suffix
+$ grep -nF -- pub\ const\ MANIFEST_SUFFIX:\ \&str\ =\ \".decoy-manifest\"\; crates/ffimzo-files/src/decoy.rs
+58:pub const MANIFEST_SUFFIX: &str = ".decoy-manifest";
+RESULT: OK (exactly 1 match)
+
+### info command prints the magic verbatim
+$ grep -nF -- println\!\(\"magic:\ \ \ \ \ \ \ \ \ \ \ \ OMZIFF\"\)\; crates/ffimzo-cli/src/main.rs
+529:    println!("magic:            OMZIFF");
+RESULT: OK (exactly 1 match)
+
+### PORT container default extension (new)
+$ grep -nF -- s.push\(\".ffimzo\"\)\; crates/ffimzo-cli/src/main.rs
+361:    s.push(".ffimzo");
+RESULT: OK (exactly 1 match)
+
+### container strip accepts new + legacy
+$ grep -nF -- .is_some_and\(\|e\|\ e.eq_ignore_ascii_case\(\"ffimzo\"\)\ \|\|\ e.eq_ignore_ascii_case\(\"omziff\"\)\) crates/ffimzo-cli/src/main.rs
+381:        .is_some_and(|e| e.eq_ignore_ascii_case("ffimzo") || e.eq_ignore_ascii_case("omziff"))
+RESULT: OK (exactly 1 match)
+
+### GUI container default extension (new)
+$ grep -nF -- s.push\(\".ffimzo\"\)\; crates/ffimzo-gui/src/app.rs
+552:            s.push(".ffimzo");
+RESULT: OK (exactly 1 match)
+
+### GUI strip accepts new + legacy
+$ grep -nF -- .is_some_and\(\|e\|\ e.eq_ignore_ascii_case\(\"ffimzo\"\)\ \|\|\ e.eq_ignore_ascii_case\(\"omziff\"\)\) crates/ffimzo-gui/src/app.rs
+854:        .is_some_and(|e| e.eq_ignore_ascii_case("ffimzo") || e.eq_ignore_ascii_case("omziff"))
+RESULT: OK (exactly 1 match)
+
+### requested constant `.oapx` extension
+$ grep -rn --include=*.rs -F '"oapx"' crates/ | grep -c .
+0
+RESULT: still no `.oapx` extension literal — the `oapx` label is prose only (ledger §2)
+
+### historical evidence and review reports untouched
+$ git diff --name-only 4832aec -- docs/security/evidence/wo32a docs/security/0{4,5,6,7,9}_\*.md docs/reverse_engineering | wc -l
+0
+RESULT: OK (frozen evidence / review reports / RE docs unchanged since 4832aec)
+
+wire-constant ledger (post-rename): ALL PRESENT, HISTORY UNTOUCHED

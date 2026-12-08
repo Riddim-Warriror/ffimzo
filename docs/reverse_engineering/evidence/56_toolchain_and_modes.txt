@@ -1,0 +1,14 @@
+Commands: python --version; pip --version; pip freeze; file --version; stat -c mode; git status
+Python 3.13.5
+pip 25.1.1 from <repo>/.venv/lib/python3.13/site-packages/pip (python 3.13)
+pefile==2024.8.26
+file-5.46
+magic file from /etc/magic:/usr/share/misc/magic
+664 424960 vendor/omziff/original/Omziff.exe
+664 6657 vendor/omziff/original/readme.txt
+664 36579 vendor/omziff/liberkey/Omziff/OmziffLKL.exe
+ M .gitignore
+?? PROGRESS.md
+?? TASKS.md
+?? docs/
+?? scripts/

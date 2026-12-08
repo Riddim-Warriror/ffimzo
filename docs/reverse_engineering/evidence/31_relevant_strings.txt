@@ -1,0 +1,7 @@
+Command: .venv/bin/python scripts/inspect_static.py vendor/omziff/original/Omziff.exe
+file=0x25948 RVA=0x26548 VA=0x426548 [ascii] OEfiV
+file=0x35ad9 RVA=0x366d9 VA=0x4366d9 [ascii] IV[de
+file=0x47381 RVA=0x47f81 VA=0x447f81 [ascii] oIv"
+file=0x6607b RVA=0x12847b VA=0x52847b [ascii] LOADER ERROR
+file=0x66eab RVA=0x1292ab VA=0x5292ab [ascii] GetErrorInfo
+file=0x66fc0 RVA=0x1293c0 VA=0x5293c0 [ascii]     name="DelphiApplication"

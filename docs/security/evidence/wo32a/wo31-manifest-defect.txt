@@ -1,0 +1,110 @@
+### 1. Reproduce the WO31 manifest defect (verbatim)
+$ sha256sum -c docs/security/evidence/wo31/build-inputs.sha256
+Cargo.lock: OK
+Cargo.toml: OK
+crates/omziff-cli/Cargo.toml: OK
+crates/omziff-cli/src/append.rs: OK
+crates/omziff-cli/src/decoy.rs: OK
+crates/omziff-cli/src/genpass.rs: OK
+crates/omziff-cli/src/main.rs: OK
+crates/omziff-cli/src/password.rs: OK
+crates/omziff-cli/src/randbytes.rs: OK
+crates/omziff-cli/src/shred.rs: OK
+crates/omziff-cli/src/signals.rs: OK
+crates/omziff-cli/tests/adversarial.rs: OK
+crates/omziff-cli/tests/cli.rs: OK
+crates/omziff-cli/tests/shred.rs: OK
+crates/omziff-core/Cargo.toml: OK
+crates/omziff-core/src/algorithm.rs: OK
+crates/omziff-core/src/error.rs: OK
+crates/omziff-core/src/format.rs: OK
+crates/omziff-core/src/lib.rs: OK
+crates/omziff-core/src/policy.rs: OK
+crates/omziff-crypto/Cargo.toml: OK
+crates/omziff-crypto/src/aead.rs: OK
+crates/omziff-crypto/src/error.rs: OK
+crates/omziff-crypto/src/kdf.rs: OK
+crates/omziff-crypto/src/lib.rs: OK
+crates/omziff-crypto/tests/kat.rs: OK
+crates/omziff-files/Cargo.toml: OK
+crates/omziff-files/src/append.rs: OK
+crates/omziff-files/src/container.rs: OK
+crates/omziff-files/src/decoy.rs: OK
+crates/omziff-files/src/error.rs: OK
+crates/omziff-files/src/hash.rs: OK
+crates/omziff-files/src/info.rs: OK
+crates/omziff-files/src/lib.rs: OK
+crates/omziff-files/src/randbytes.rs: FAILED
+crates/omziff-files/src/shred.rs: OK
+crates/omziff-files/src/shred_linux.rs: OK
+crates/omziff-files/src/shred_portable.rs: OK
+crates/omziff-files/src/split.rs: OK
+crates/omziff-files/src/tempout.rs: OK
+crates/omziff-files/tests/adversarial.rs: OK
+crates/omziff-files/tests/append.rs: OK
+crates/omziff-files/tests/decoy.rs: OK
+crates/omziff-files/tests/hash_kat.rs: OK
+crates/omziff-files/tests/kdf_policy.rs: OK
+crates/omziff-files/tests/robustness.rs: OK
+crates/omziff-files/tests/roundtrip.rs: OK
+crates/omziff-files/tests/shred.rs: OK
+crates/omziff-files/tests/split.rs: OK
+crates/omziff-gui/Cargo.toml: OK
+crates/omziff-gui/src/app.rs: OK
+crates/omziff-gui/src/genpass.rs: OK
+crates/omziff-gui/src/lib.rs: OK
+crates/omziff-gui/src/logic.rs: OK
+crates/omziff-gui/src/main.rs: OK
+crates/omziff-legacy/Cargo.toml: OK
+crates/omziff-legacy/src/lib.rs: OK
+sha256sum: WARNING: 1 computed checksum did NOT match
+EXIT_CODE=1   (56 OK, 1 FAILED)
+
+### 2. The stale row, and what each committed revision actually hashes to
+$ grep randbytes docs/security/evidence/wo31/build-inputs.sha256
+3daf8e701a8e8e3933b28586af7b7babef5f6f4d556780a03f668d021edf1746  crates/omziff-cli/src/randbytes.rs
+1d8b22f99d4fc5ba551d1cb5f4f4800ff837a770f2f5970902fa0cc16506c1a6  crates/omziff-files/src/randbytes.rs
+$ git show 40afeb8:crates/omziff-files/src/randbytes.rs | sha256sum
+49a061ee4225e67a0d83167314485ee16695ce87167256647fa2c69d6bdc2da3  -
+$ git show b382792:crates/omziff-files/src/randbytes.rs | sha256sum
+6a809f64547854cfac94e9d840894633f0798d0bdf0faef58fd3e0aa389f68c4  -
+$ git show HEAD:crates/omziff-files/src/randbytes.rs | sha256sum
+6a809f64547854cfac94e9d840894633f0798d0bdf0faef58fd3e0aa389f68c4  -
+# every commit that ever touched the file:
+b382792 2026-11-05 00:16:58 +0000 fix: atomic randbytes overwrite guard; refresh windows artifacts
+40afeb8 2026-11-04 22:42:23 +0000 feat: randbytes utility; address final review D1-D6
+
+### 3. Is the manifest hash recoverable from the git object database?
+$ git cat-file -t 1d8b22f99d4fc5ba551d1cb5f4f4800ff837a770f2f5970902fa0cc16506c1a6
+fatal: Not a valid object name 1d8b22f99d4fc5ba551d1cb5f4f4800ff837a770f2f5970902fa0cc16506c1a6
+$ git rev-list --all --objects | grep randbytes.rs
+dc5346d5f4996d58f838e5243cb7e84f3377dbbd crates/omziff-cli/src/randbytes.rs
+803ba8b7c75be6176244e363bd416b391939e4c3 crates/omziff-files/src/randbytes.rs
+0eddbb7310229525aa9fd3eb1f84dfd076de4e48 crates/omziff-cli/src/randbytes.rs
+dda24c4eb228b7df0156c06acad98f7fc8c8ac5e crates/omziff-files/src/randbytes.rs
+# test 2: all 2^5 = 32 subsets of the five 40afeb8->b382792 diff hunks applied to the 40afeb8 blob
+$ python3 docs/security/evidence/wo32a/reconstruct-wo31-randbytes.py
+A(40afeb8)=49a061ee4225e67a0d83167314485ee16695ce87167256647fa2c69d6bdc2da3
+B(b382792)=6a809f64547854cfac94e9d840894633f0798d0bdf0faef58fd3e0aa389f68c4
+TARGET     =1d8b22f99d4fc5ba551d1cb5f4f4800ff837a770f2f5970902fa0cc16506c1a6
+num hunks: 5
+found: None
+$ git stash list | wc -l   # no stash entry holds the intermediate
+0
+
+### 4. Timestamps: the manifest mtime against the two commits that touch the file
+2026-11-05 00:04:41.720991650 +0000  docs/security/evidence/wo31/build-inputs.sha256
+2026-11-05 00:03:04.013830842 +0000  docs/security/evidence/wo31/build-msvc-current.txt
+2026-11-05 00:04:37.417028818 +0000  docs/security/evidence/wo31/build-gnu.txt
+2026-11-05 00:09:52.522269622 +0000  docs/security/evidence/wo31/cargo-build-release.txt
+# commit 40afeb8 (randbytes first committed): 2026-11-04 22:42:23
+# manifest written:                          2026-11-05 00:04:41
+# commit b382792 (randbytes final content):   2026-11-05 00:16:58
+# no build-input manifest generator is committed: gates.py (wo31) does not write it.
+
+### 5. Do the other rows have the same problem?
+$ awk "{print \$2}" docs/security/evidence/wo31/build-inputs.sha256 | wc -l   # rows
+57
+$ sha256sum -c docs/security/evidence/wo32a/build-inputs.sha256 >/dev/null; echo \$?
+0   (0 = all 57 rows of the corrected WO32a manifest match the current tree)
+# therefore exactly ONE of the 57 WO31 rows is stale; the other 56 match HEAD.

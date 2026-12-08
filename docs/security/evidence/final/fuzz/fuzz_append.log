@@ -1,0 +1,42 @@
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.11s
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.11s
+     Running `fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_append -artifact_prefix=<repo>/fuzz/artifacts/fuzz_append/ -max_total_time=60 -print_final_stats=1 -rss_limit_mb=1536 <repo>/fuzz/corpus/fuzz_append`
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 1668335951
+INFO: Loaded 1 modules   (13576 inline 8-bit counters): 13576 [0x558d8e4068, 0x558d8e7570), 
+INFO: Loaded 1 PC tables (13576 PCs): 13576 [0x558d8e7570,0x558d91c5f0), 
+INFO:       55 files found in <repo>/fuzz/corpus/fuzz_append
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4096 bytes
+INFO: seed corpus: files: 55 min: 1b max: 958b total: 21548b rss: 29Mb
+#56	INITED cov: 235 ft: 389 corp: 31/12584b exec/s: 0 rss: 29Mb
+#162	REDUCE cov: 235 ft: 389 corp: 31/12569b lim: 958 exec/s: 0 rss: 29Mb L: 208/958 MS: 1 EraseBytes-
+#835	REDUCE cov: 235 ft: 389 corp: 31/12539b lim: 958 exec/s: 835 rss: 29Mb L: 867/958 MS: 3 ChangeBit-InsertByte-EraseBytes-
+#876	REDUCE cov: 235 ft: 389 corp: 31/12538b lim: 958 exec/s: 876 rss: 29Mb L: 426/958 MS: 1 EraseBytes-
+#2048	pulse  cov: 235 ft: 389 corp: 31/12538b lim: 967 exec/s: 682 rss: 29Mb
+#4096	pulse  cov: 235 ft: 389 corp: 31/12538b lim: 985 exec/s: 682 rss: 29Mb
+#5513	REDUCE cov: 235 ft: 389 corp: 31/12521b lim: 1003 exec/s: 689 rss: 29Mb L: 589/958 MS: 2 ShuffleBytes-EraseBytes-
+#7406	REDUCE cov: 235 ft: 389 corp: 31/12513b lim: 1021 exec/s: 673 rss: 29Mb L: 117/958 MS: 3 ChangeBit-InsertRepeatedBytes-EraseBytes-
+#7422	REDUCE cov: 235 ft: 389 corp: 31/12437b lim: 1021 exec/s: 674 rss: 29Mb L: 505/958 MS: 1 EraseBytes-
+#8192	pulse  cov: 235 ft: 389 corp: 31/12437b lim: 1021 exec/s: 682 rss: 29Mb
+#11797	REDUCE cov: 235 ft: 389 corp: 31/12432b lim: 1060 exec/s: 655 rss: 29Mb L: 426/958 MS: 5 ShuffleBytes-ChangeBinInt-InsertByte-ChangeByte-EraseBytes-
+#12290	NEW    cov: 237 ft: 391 corp: 32/12866b lim: 1060 exec/s: 646 rss: 29Mb L: 434/958 MS: 3 CMP-CrossOver-EraseBytes- DE: "4\000\000\000"-
+#16384	pulse  cov: 237 ft: 391 corp: 32/12866b lim: 1100 exec/s: 655 rss: 29Mb
+#17492	REDUCE cov: 237 ft: 391 corp: 32/12845b lim: 1110 exec/s: 647 rss: 29Mb L: 846/958 MS: 2 EraseBytes-CopyPart-
+#21943	REDUCE cov: 237 ft: 391 corp: 32/12815b lim: 1150 exec/s: 645 rss: 29Mb L: 616/958 MS: 1 EraseBytes-
+#24334	REDUCE cov: 237 ft: 391 corp: 32/12806b lim: 1170 exec/s: 640 rss: 29Mb L: 108/958 MS: 1 EraseBytes-
+#32768	pulse  cov: 237 ft: 391 corp: 32/12806b lim: 1250 exec/s: 642 rss: 29Mb
+#33620	REDUCE cov: 237 ft: 391 corp: 32/12803b lim: 1260 exec/s: 634 rss: 29Mb L: 843/958 MS: 1 EraseBytes-
+#36316	REDUCE cov: 237 ft: 391 corp: 32/12776b lim: 1280 exec/s: 637 rss: 29Mb L: 816/958 MS: 1 EraseBytes-
+#38807	DONE   cov: 237 ft: 391 corp: 32/12776b lim: 1300 exec/s: 636 rss: 29Mb
+###### Recommended dictionary. ######
+"4\000\000\000" # Uses: 2280
+###### End of recommended dictionary. ######
+Done 38807 runs in 61 second(s)
+stat::number_of_executed_units: 38807
+stat::average_exec_per_sec:     636
+stat::new_units_added:          13
+stat::slowest_unit_time_sec:    0
+stat::peak_rss_mb:              29

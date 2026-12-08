@@ -1,0 +1,9 @@
+omziff-modern decoy manifest v1
+note obfuscation only - NOT encryption and NOT a security control; this manifest deliberately does not name the file the decoys were meant to obscure
+root decoys
+count 4
+total-bytes 5673
+file 1415 b83fcaaaae5c2f02214177cb0a990f5e1230cb6dbe9b9d0b3a053b67a39aa59e 8c7m52uiy.tmp
+file 1185 b27d2f2dca00a6c1c4eb981160fa093739181348aa9d4a8532e130a2bb1d740d divev5jnf3.bak
+file 1106 02df37729c49472286703b97cb6c403fed4d3e7efef9f280df56c99100b4f8a2 d1slq2aimfi9xs.cache
+file 1967 da58ed1817f6b0365d0fdbe55ee0254cc4ee9400b5c8f997a13a1eba9f84c0f1 0q09pgq7fka3o.img

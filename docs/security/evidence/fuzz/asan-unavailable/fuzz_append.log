@@ -1,0 +1,53 @@
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.25s
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.19s
+     Running `fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_append -artifact_prefix=<repo>/fuzz/artifacts/fuzz_append/ -max_total_time=120 -print_final_stats=1 -rss_limit_mb=1536 <repo>/fuzz/corpus/fuzz_append`
+==588994==Error: heap size 40000002000 exceeds max user virtual address 7fffffffff
+==588994==Try using a kernel that allows a larger virtual address space
+==588994==ERROR: AddressSanitizer: out of memory: failed to allocate 0x2000 (8192) bytes of memory at address 0x040000000000 (error code: 12)
+==588994==Process memory map follows:
+	0x000ffffff000-0x001200000000	
+	0x001200000000-0x001400000000	
+	0x001400000000-0x002000000000	
+	0x0055626c0000-0x005562ba0000	<repo>/fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_append
+	0x005562bac000-0x005562bc0000	<repo>/fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_append
+	0x005562bc0000-0x005562c6f000	<repo>/fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_append
+	0x005562c6f000-0x005563217000	
+	0x007fb2c00000-0x007fb2d00000	
+	0x007fb2e00000-0x007fb2f00000	
+	0x007fb3000000-0x007fb3100000	
+	0x007fb3200000-0x007fb3300000	
+	0x007fb33d2000-0x007fb3780000	
+	0x007fb3780000-0x007fb379f000	/usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+	0x007fb379f000-0x007fb37af000	/usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+	0x007fb37af000-0x007fb37b0000	/usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+	0x007fb37b0000-0x007fb37b1000	/usr/lib/aarch64-linux-gnu/libgcc_s.so.1
+	0x007fb37c0000-0x007fb3a0c000	/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.33
+	0x007fb3a0c000-0x007fb3a15000	/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.33
+	0x007fb3a15000-0x007fb3a20000	/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.33
+	0x007fb3a20000-0x007fb3a23000	/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.33
+	0x007fb3a23000-0x007fb3a27000	
+	0x007fb3a30000-0x007fb3abe000	/usr/lib/aarch64-linux-gnu/libm.so.6
+	0x007fb3abe000-0x007fb3acf000	/usr/lib/aarch64-linux-gnu/libm.so.6
+	0x007fb3acf000-0x007fb3ad0000	/usr/lib/aarch64-linux-gnu/libm.so.6
+	0x007fb3ad0000-0x007fb3ad1000	/usr/lib/aarch64-linux-gnu/libm.so.6
+	0x007fb3ae0000-0x007fb3c7c000	/usr/lib/aarch64-linux-gnu/libc.so.6
+	0x007fb3c7c000-0x007fb3c8d000	/usr/lib/aarch64-linux-gnu/libc.so.6
+	0x007fb3c8d000-0x007fb3c90000	/usr/lib/aarch64-linux-gnu/libc.so.6
+	0x007fb3c90000-0x007fb3c92000	/usr/lib/aarch64-linux-gnu/libc.so.6
+	0x007fb3c92000-0x007fb3c9f000	
+	0x007fb3cad000-0x007fb3cbd000	
+	0x007fb3cbd000-0x007fb3ce5000	/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+	0x007fb3ce6000-0x007fb3cf5000	
+	0x007fb3cf5000-0x007fb3cf9000	[vvar]
+	0x007fb3cf9000-0x007fb3cfb000	[vdso]
+	0x007fb3cfb000-0x007fb3cfd000	/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+	0x007fb3cfd000-0x007fb3cfe000	/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1
+	0x007fb3cfe000-0x007fb3cff000	
+	0x007fc01ab000-0x007fc01cd000	[stack]
+==588994==End of process memory map.
+AddressSanitizer: CHECK failed: sanitizer_common.cpp:61 "((0 && "unable to mmap")) != (0)" (0x0, 0x0) (tid=588994)
+    <empty stack>
+
+────────────────────────────────────────────────────────────────────────────────
+
+Error: Fuzz target exited with exit status: 1

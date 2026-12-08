@@ -1,0 +1,37 @@
+$ cargo test -p ffimzo-gui --lib app::tests -- --nocapture --test-threads=1
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.52s
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_gui-03d7a4e747054cae)
+
+running 7 tests
+test app::tests::ctrl_enter_does_not_run_the_destructive_action_while_the_confirmation_is_open ... ok
+test app::tests::ctrl_enter_while_the_picker_is_open_does_not_open_a_second_surface ... ok
+test app::tests::escape_closes_exactly_one_dismissable_surface ... ok
+test app::tests::focused_text_field_wins_its_keys_in_every_pane_that_has_one ... --- focused-field transcript ---
+pane=Encrypt focused_field_received_printable=true ctrl_enter_started_job=false
+pane=Decrypt focused_field_received_printable=true ctrl_enter_started_job=false
+pane=Password focused_field_received_printable=true ctrl_enter_started_job=false
+pane=Hash focused_field_received_printable=true ctrl_enter_started_job=false
+pane=Shredder focused_field_received_printable=true ctrl_enter_started_job=false
+pane=SplitMerge focused_field_received_printable=true ctrl_enter_started_job=false
+pane=Utilities focused_field_received_printable=true ctrl_enter_started_job=false
+
+ok
+test app::tests::switching_panes_persists_safe_preferences_to_the_injected_store ... ok
+test app::tests::tab_order_walks_each_panes_text_fields_in_source_order ... --- tab-order transcript ---
+pane=Encrypt tabs=19 text_fields_reached=["enc_in", "enc_out", "enc_pw"] expected=["enc_in", "enc_out", "enc_pw"]
+pane=Decrypt tabs=17 text_fields_reached=["dec_in", "dec_out", "dec_pw"] expected=["dec_in", "dec_out", "dec_pw"]
+pane=Password tabs=18 text_fields_reached=["gp_password"] expected=["gp_password"]
+pane=Hash tabs=19 text_fields_reached=["hash_path", "hash_digest"] expected=["hash_path", "hash_digest"]
+pane=Shredder tabs=16 text_fields_reached=["shred_root", "shred_targets", "shred_deny"] expected=["shred_root", "shred_targets", "shred_deny"]
+pane=SplitMerge tabs=24 text_fields_reached=["sm_input", "sm_manifest", "sm_part_size", "sm_merge_manifest", "sm_merge_output"] expected=["sm_input", "sm_manifest", "sm_part_size", "sm_merge_manifest", "sm_merge_output"]
+pane=Utilities tabs=40 text_fields_reached=["ap_target", "ap_sources", "ap_out_dir", "dc_root", "dc_count", "dc_min_size", "dc_max_size", "rb_bytes", "rb_count", "rb_output"] expected=["ap_target", "ap_sources", "ap_out_dir", "dc_root", "dc_count", "dc_min_size", "dc_max_size", "rb_bytes", "rb_count", "rb_output"]
+pane=Settings tabs=0 text_fields_reached=[] expected=[]
+
+ok
+test app::tests::tab_traverses_instead_of_inserting_into_a_single_line_field ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 51 filtered out; finished in 3.84s
+
+
+EXIT=0

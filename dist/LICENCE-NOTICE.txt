@@ -1,0 +1,128 @@
+omziff-modern — licence and clean-room notice
+=============================================
+version 0.1.0
+archive: omziff-0.1.0-x86_64-msvc-portable.zip
+
+
+WHAT THIS ARCHIVE CONTAINS
+--------------------------
+Every executable in this archive is CLEAN-ROOM ORIGINAL CODE written from
+scratch for omziff-modern. The archive contains NO Omziff code, NO Omziff
+assets, NO Omziff icons, and NO Omziff UI text.
+
+"Omziff" (the original Windows utility this project reimplements the feature set
+of) is proprietary freeware. It is not open source. No redistribution or
+modification grant for the Omziff application was recovered during this project,
+and none is implied. The original files were used ONLY as analysis inputs; the
+implementation was written independently against published algorithm
+specifications and independently measured format/behaviour facts. See
+docs/security/01_legal_and_clean_room.md for the engineering boundary.
+
+The clean-room boundary is an engineering statement, not a legal opinion, and it
+is not a finding that reverse engineering is permitted in every jurisdiction.
+
+
+WHERE THE LEGACY APPLICATION'S FILES MUST NOT BE REDISTRIBUTED
+--------------------------------------------------------------
+Do NOT redistribute, in this archive or anywhere else, any of the following
+files or any part of them:
+
+  * the original Omziff executable (Omziff.exe) — the packed or unpacked image;
+  * the original distribution archives: the original omziff.zip and the
+    LiberKey repack (Omziff_3.3.lks);
+  * the original Omziff readme, its icon, or any other bundled asset;
+  * any extracted or recovered resources from the original image: icons,
+    dialog/DFM layouts, bitmaps, version resources, menus;
+  * any disassembled or decompiled Omziff code, translations of it, or copied
+    UI strings presented as product copy;
+  * the analysis dumps in vendor/omziff/ (the untrusted original binary and its
+    unpacking/strings/DFM dumps) — these are analysis-only and stay git-ignored.
+
+None of the above is present in this archive, and none of it may be added to
+it. Analysis reports in this repository may cite the MINIMUM strings and
+instruction facts needed to locate evidence; such citations are evidence, not a
+UI specification to reproduce verbatim, and they are not redistribution of the
+original files.
+
+
+THIRD-PARTY COMPONENTS
+----------------------
+The executables statically link third-party Rust crates, all under permissive
+licences (MIT and/or Apache-2.0), pinned exactly in Cargo.lock and listed with
+their rationale in docs/security/02_dependency_decisions.md. Cryptographic
+primitives come from the RustCrypto project (aes-gcm, chacha20poly1305, argon2,
+aead, sha2); the GUI toolkit is eframe/egui. Redistributing the compiled
+executables therefore also redistributes those libraries in compiled form.
+
+This notice is NOT a complete third-party licence bundle. The three embedded
+font licences ARE included in this notice (see FONT LICENCES below) and are also
+shown in the application's Settings pane. Anyone preparing a real distribution
+must still assemble the full licence texts for the linked Rust crates (including
+the MIT and Apache-2.0 texts and any notice files required by those licences) and
+satisfy themselves that the combination is correct. Nothing here has been
+through a legal review.
+
+The project's own source is licensed MIT OR Apache-2.0 (Cargo.toml,
+[workspace.package].license). That licence covers the omziff-modern source in
+the repository; it does not, and cannot, extend any right over the proprietary
+Omziff application.
+
+
+FONT LICENCES (SIL Open Font License 1.1)
+-----------------------------------------
+ffimzo embeds three STATIC (non-variable) fonts in its GUI binary with
+include_bytes!, so they are distributed inside every executable. They are used
+as substitutes for the proprietary Nous Research brand faces:
+
+  * Barlow Condensed SemiBold -- display and headings
+      font file:    crates/ffimzo-gui/assets/fonts/BarlowCondensed-SemiBold.ttf
+      licence text: crates/ffimzo-gui/assets/fonts/OFL-BarlowCondensed.txt
+      sha256:       7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9
+
+  * Inter Regular -- body and UI text
+      font file:    crates/ffimzo-gui/assets/fonts/Inter-Regular.ttf
+      licence text: crates/ffimzo-gui/assets/fonts/OFL-Inter.txt
+      sha256:       40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82
+
+  * JetBrains Mono Regular -- technical readouts
+      font file:    crates/ffimzo-gui/assets/fonts/JetBrainsMono-Regular.ttf
+      licence text: crates/ffimzo-gui/assets/fonts/OFL-JetBrainsMono.txt
+      sha256:        a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f
+
+The complete OFL-1.1 text for each font is in the licence-text file named beside
+it, and is also displayed in the application under Settings -> "About / licences".
+
+THE PROPRIETARY NOUS RESEARCH FACES ARE NOT USED AND ARE NOT SHIPPED
+--------------------------------------------------------------------
+The design capture recorded proprietary Nous Research brand faces by name. None
+of them is used here and none of their files is embedded or shipped:
+
+  * Aeonik (Aeonik Fono Pro TRIAL) -- proprietary, NOT used and MUST NOT be embedded.
+  * Rules Condensed -- proprietary, NOT used and MUST NOT be embedded.
+  * Rules Gothic Compressed -- proprietary, NOT used and MUST NOT be embedded.
+  * Rules Variable -- proprietary, NOT used and MUST NOT be embedded.
+  * Rules Extended -- proprietary, NOT used and MUST NOT be embedded.
+
+Those faces are licensed trial faces: the captured names prove nothing about any
+future download's licence, and no redistribution grant was recovered for them.
+The OFL substitutes above are used instead. The GUI test
+`proprietary_face_names_appear_only_in_explanatory_sentences` fails the build if
+any of these names appears anywhere in the repository without an explanation
+like this one.
+
+DESIGN ATTRIBUTION
+------------------
+The theme's token architecture (a seed -> derived shape with named surface, text
+and stroke ladders, one radius scalar, one shadow token and a named layer
+ladder), its shell geometry (rail, top bar, pane body, status bar) and its
+primitive inventory are borrowed from the Hermes desktop application (Hermes
+Agent, MIT licence). No Hermes asset -- brand mark, icon font or font file -- is
+copied into this repository, and every colour and contrast value here is
+ffimzo's own measurement, not the desktop's alpha-derived ladder.
+
+
+NO WARRANTY
+-----------
+This software is provided "as is", without warranty of any kind. The Windows
+executables here were cross-compiled on Linux and have never been executed; no
+statement is made about their correctness or safety on any platform.

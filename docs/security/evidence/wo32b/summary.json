@@ -1,0 +1,78 @@
+{
+  "work_order": "WO32b",
+  "base_commit": "4832aec8dcec70184d9372f6b4df13564501e08e",
+  "toolchain": {
+    "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "clippy": "clippy 0.1.99 (58cf8f9c35 2026-10-13)",
+    "cargo_home": "target/wo24-cargo"
+  },
+  "rename": {
+    "product": "omziff-modern -> ffimzo",
+    "cli_binary": "omziff -> ffimzo",
+    "gui_binary": "omziff-gui -> ffimzo-gui",
+    "crates": ["ffimzo-core", "ffimzo-crypto", "ffimzo-files", "ffimzo-cli", "ffimzo-legacy", "ffimzo-gui"],
+    "fuzz_package": "ffimzo-fuzz",
+    "default_extension": ".omziff -> .ffimzo (reads + strip accept both, case-insensitive)",
+    "env_vars": "FFIMZO_* canonical; OMZIFF_* kept as deprecated aliases",
+    "wire_format_changed": false
+  },
+  "tests": {
+    "passed": 233,
+    "failed": 0,
+    "ignored": 3,
+    "targets": 25,
+    "cli_integration_tests": 34,
+    "delta_vs_wo32a": 5,
+    "none_deleted_or_skipped": true
+  },
+  "oracle": {
+    "binary": "target/release/ffimzo",
+    "binary_size": 2166008,
+    "binary_sha256": "af4e1994ce8474a13a3ff9ac2f2fbc1a4f8811ccd4c58206ec19e804c0d579a6",
+    "old_binary_size": 2165304,
+    "old_binary_sha256": "4ce749e6f2aa6653a87e263a6ab550e5966ec9dd8a5a7e7c686d472ab2021d34",
+    "checks_passed": 21,
+    "checks_failed": 0,
+    "containers_decrypted_byte_exact": 10,
+    "negatives_exit_2_no_output": 4,
+    "split_merged": true,
+    "append_listed_and_extracted": true,
+    "decoy_manifest_enumerated": true,
+    "info_parses_old_containers": true
+  },
+  "wire_constants": {
+    "ledger_entries": 13,
+    "all_present": true,
+    "history_unchanged_since_base": true,
+    "oapx_extension_invented": false
+  },
+  "exits": {
+    "cargo-test": 0,
+    "cargo-test-ignored": 0,
+    "cargo-fmt": 0,
+    "cargo-clippy": 0,
+    "cargo-build-release": 0,
+    "cargo-build-debug": 0,
+    "cli-acceptance": 0,
+    "cli-acceptance-ffimzo-env": 0,
+    "cli-acceptance-omziff-env": 0,
+    "temp-hygiene-selftest": 0,
+    "fuzz-check": 0,
+    "old-fixtures-oracle": 0,
+    "interop-aes256gcm": 0,
+    "interop-xchacha20poly1305": 0,
+    "wire-constants-check": 0
+  },
+  "fixtures": {
+    "count": 34,
+    "manifest_verifies": true
+  },
+  "dist": {
+    "artefacts_rebuilt": false,
+    "artefacts_modified": [],
+    "readme_labelled_historical": true,
+    "sha256sums_verify": true
+  },
+  "windows_claims": false
+}

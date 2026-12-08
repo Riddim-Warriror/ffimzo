@@ -1,0 +1,26 @@
+=== container magic, first 6 bytes of frozen containers ===
+$ od -An -c -N6 fixtures/containers/aes256gcm/multi-chunk.omziff
+   O   M   Z   I   F   F
+$ od -An -c -N6 fixtures/containers/xchacha20poly1305/empty.omziff
+   O   M   Z   I   F   F
+
+=== split manifest marker (line 1 of the frozen manifest) ===
+$ head -1 fixtures/split/split-in.bin.omsf
+omziff-modern split manifest v1
+
+=== decoy manifest marker (line 1) ===
+$ head -1 fixtures/decoy/decoys.decoy-manifest
+omziff-modern decoy manifest v1
+
+=== append trailer magic present in the frozen carrier (2 records -> 2 trailers) ===
+$ grep -c -a -F OMZIFFMOD-APPEND-TRAILER-v1 fixtures/append/carrier.bin
+2
+# record 1 payload ends at 39 (26 original + 13); trailer 1 = 39..463; its last 32 bytes (431..463) are the magic:
+$ od -An -c -j 431 -N 32 fixtures/append/carrier.bin
+   O   M   Z   I   F   F   M   O   D   -   A   P   P   E   N   D
+   -   T   R   A   I   L   E   R   -   v   1  \0  \0  \0  \0  \0
+
+=== AAD domain separators are NOT stored bytes (they are associated data) ===
+$ grep -c -a -F omziff/v1/chunk fixtures/containers/aes256gcm/multi-chunk.omziff
+0
+# they bind the header via AAD; a rename of the separator string silently breaks decrypt of every existing container.

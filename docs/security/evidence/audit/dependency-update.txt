@@ -1,0 +1,11 @@
+    Updating crates.io index
+    Removing quick-xml v0.38.4
+    Updating zbus_names v4.3.1 -> v4.3.5
+    Updating zbus_xml v5.1.0 -> v5.2.1
+      Adding zcheapstr v1.2.0
+    Updating zvariant v5.9.2 -> v5.15.1
+    Updating zvariant_derive v5.9.2 -> v5.15.1
+      Adding zvariant_utils v4.2.0
+note: pass `--verbose` to see 19 unchanged dependencies behind latest
+
+EXIT_CODE=0

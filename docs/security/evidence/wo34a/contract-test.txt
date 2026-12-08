@@ -1,0 +1,12 @@
+$ cargo test -p ffimzo-cli --bin ffimzo contract:: -- --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.32s
+     Running unittests src/main.rs (target/debug/deps/ffimzo-ce9e0eb8a715d9eb)
+
+running 3 tests
+test contract::contract_rows_are_complete ... ok
+test contract::contract_table_covers_every_action_and_names_no_ghost ... ok
+test contract::contract_table_carries_no_banned_claim ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.01s
+
+EXIT_CODE=0

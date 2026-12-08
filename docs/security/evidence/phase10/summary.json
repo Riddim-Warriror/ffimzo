@@ -1,0 +1,47 @@
+{
+  "phase": "10 (part) — adversarial parser testing",
+  "time_utc_note": "generated during the phase-10 gate run on this host",
+  "platform": "Linux aarch64 (Raspberry Pi) only; no Windows build; no nightly toolchain used, no cargo-fuzz run",
+  "toolchain": "rustc 1.85.1 / cargo 1.85.1 (stable)",
+  "property_library": "quickcheck 1.0.3 (dev-dependency, Unlicense/MIT, default-features = false)",
+  "test_totals_default": {"passed": 129, "failed": 0, "ignored": 3},
+  "test_totals_before_phase10": {"passed": 119, "failed": 0, "ignored": 2},
+  "new_tests": {
+    "crates/omziff-files/tests/adversarial.rs": 9,
+    "crates/omziff-cli/tests/adversarial.rs": {"run": 1, "ignored": 1}
+  },
+  "mutation_sweep": {
+    "cases": 560,
+    "composition": "2 ciphers x each header byte XOR 1 x {file, pipe} x {auto, named}",
+    "positive_controls": 4,
+    "misbehaving_inputs": [],
+    "fast_sweep_exit_distribution": {"structural_or_io_1": 184, "authentication_2": 316, "policy_3": 60},
+    "default_policy_sweep_exit_distribution": {"structural_or_io_1": 184, "authentication_2": 332, "policy_3": 44},
+    "oracle": "independent spec oracle (scripts/adversarial_parsers.py::expected_mutation), not the binary under test",
+    "child_limits": "RLIMIT_AS=256MiB, RLIMIT_CORE=0, 10s timeout"
+  },
+  "resource_probes": {
+    "cases": 34,
+    "child_limits": "RLIMIT_AS=32MiB, 3s timeout",
+    "budget": "max(0.5s, 20x median info time)",
+    "observed_decrypt_seconds_range": [0.008, 0.0145],
+    "observed_info_median_seconds_range": [0.0075, 0.0132],
+    "all_within_budget": true
+  },
+  "gates": {
+    "cargo_test_workspace": "EXIT 0 — 129 passed / 0 failed / 3 ignored",
+    "cargo_test_workspace_ignored": "EXIT 0 — default_policy_header_mutations, tool_default_parameters_are_accepted_and_round_trip, large_file_roundtrip_8mib all ok",
+    "cargo_fmt_all_check": "EXIT 0",
+    "cargo_clippy_all_targets_deny_warnings": "EXIT 0",
+    "cli_acceptance": "EXIT 0 — 13/13 PASS",
+    "interop_aes256gcm": "INTEROP PASS (exit 0)",
+    "interop_xchacha20poly1305": "INTEROP PASS (exit 0)"
+  },
+  "not_covered": [
+    "Universal absence of panic/hang/allocation for unvisited inputs (finite suite, not a proof)",
+    "cargo-fuzz / libFuzzer / sanitizers (needs nightly; not installed)",
+    "In-process allocation bound (RLIMIT_AS on the child is the bound)",
+    "Hostile concurrent namespace races (Phase 6 boundary)",
+    "Windows build/run"
+  ]
+}

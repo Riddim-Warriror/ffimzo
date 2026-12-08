@@ -1,0 +1,15 @@
+PASS dark_decrypt.png: theme=dark modal=(27, 27, 27) frac=0.922 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_decrypt_error.png: theme=dark modal=(27, 27, 27) frac=0.921 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_encrypt.png: theme=dark modal=(27, 27, 27) frac=0.925 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_genpass.png: theme=dark modal=(27, 27, 27) frac=0.925 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_hash_progress.png: theme=dark modal=(27, 27, 27) frac=0.917 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_settings.png: theme=dark modal=(27, 27, 27) frac=0.922 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_shredder.png: theme=dark modal=(27, 27, 27) frac=0.898 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS light_decrypt_error.png: theme=light modal=(248, 248, 248) frac=0.909 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_encrypt.png: theme=light modal=(248, 248, 248) frac=0.913 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_genpass.png: theme=light modal=(248, 248, 248) frac=0.914 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_hash_progress.png: theme=light modal=(248, 248, 248) frac=0.906 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_settings.png: theme=light modal=(248, 248, 248) frac=0.910 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_settings_recent.png: theme=light modal=(248, 248, 248) frac=0.909 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+
+EXIT_CODE=0

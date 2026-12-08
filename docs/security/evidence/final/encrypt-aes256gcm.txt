@@ -1,0 +1,5 @@
+$ target/debug/omziff encrypt <repo>/target/wo26-tmp/interop-61i73x07/plain.bin --cipher aes256gcm --chunk-size 65536 --password-file <repo>/target/wo26-tmp/interop-61i73x07/fixture-password.txt -o <repo>/target/wo26-tmp/interop-61i73x07/aes256gcm.omziff
+Encrypted <repo>/target/wo26-tmp/interop-61i73x07/plain.bin -> <repo>/target/wo26-tmp/interop-61i73x07/aes256gcm.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 300000 bytes
+
+EXIT_CODE=0

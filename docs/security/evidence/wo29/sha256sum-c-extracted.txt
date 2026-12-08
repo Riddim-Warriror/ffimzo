@@ -1,0 +1,4 @@
+$ bash -c cd 'target/wo29-tmp/portable-extract/omziff-0.1.0-x86_64-msvc-portable' && sha256sum -c SHA256SUMS
+omziff-cli-x86_64-msvc.exe: OK
+omziff-gui-x86_64-msvc.exe: OK
+EXIT_CODE=0

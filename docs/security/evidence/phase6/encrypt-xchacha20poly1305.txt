@@ -1,0 +1,5 @@
+$ target/debug/omziff encrypt <repo>/target/phase6-tmp/interop-phase6-ro34aldw/plain.bin --cipher xchacha20poly1305 --chunk-size 65536 --password-file <repo>/target/phase6-tmp/interop-phase6-ro34aldw/fixture-password.txt -o <repo>/target/phase6-tmp/interop-phase6-ro34aldw/xchacha20poly1305.omziff
+Encrypted <repo>/target/phase6-tmp/interop-phase6-ro34aldw/plain.bin -> <repo>/target/phase6-tmp/interop-phase6-ro34aldw/xchacha20poly1305.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 300034 bytes
+
+EXIT_CODE=0

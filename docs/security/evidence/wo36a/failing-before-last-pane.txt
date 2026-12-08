@@ -1,0 +1,26 @@
+# FAILING-BEFORE: last selected pane was never persisted (defect 3)
+# Reproduced 2026-11-10 by temporarily reverting the fix in crates/ffimzo-gui/src/app.rs run_frame
+# (pane_before captured after the rail/shortcuts instead of at the top of the frame).
+# Command: cargo test -p ffimzo-gui --lib switching_panes_persists -- --nocapture
+
+   Compiling ffimzo-gui v0.1.0 (<repo>/crates/ffimzo-gui)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 47.90s
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_gui-03d7a4e747054cae)
+
+running 1 test
+
+thread 'app::tests::switching_panes_persists_safe_preferences_to_the_injected_store' (607172) panicked at crates/ffimzo-gui/src/app.rs:3774:14:
+a pane switch must write the settings file: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test app::tests::switching_panes_persists_safe_preferences_to_the_injected_store ... FAILED
+
+failures:
+
+failures:
+    app::tests::switching_panes_persists_safe_preferences_to_the_injected_store
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 57 filtered out; finished in 0.15s
+
+error: test failed, to rerun pass `-p ffimzo-gui --lib`
+
+EXIT=101

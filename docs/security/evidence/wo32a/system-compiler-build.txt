@@ -1,0 +1,28 @@
+$ /usr/bin/cargo build --workspace --locked
+# system compiler:
+cargo 1.85.1 (d73d2caf9 2024-12-31)
+rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)
+
+error: rustc 1.85.1 is not supported by the following packages:
+  aes@0.9.4 requires rustc 1.89
+  ctutils@0.4.8 requires rustc 1.87
+  omziff-cli@0.1.0 requires rustc 1.89
+  omziff-core@0.1.0 requires rustc 1.89
+  omziff-crypto@0.1.0 requires rustc 1.89
+  omziff-files@0.1.0 requires rustc 1.89
+  omziff-gui@0.1.0 requires rustc 1.89
+  omziff-gui@0.1.0 requires rustc 1.89
+  omziff-legacy@0.1.0 requires rustc 1.89
+  sha2@0.11.1 requires rustc 1.88
+  zbus_names@4.3.5 requires rustc 1.87
+  zbus_names@4.3.5 requires rustc 1.87
+  zbus_xml@5.2.1 requires rustc 1.87
+  zbus_xml@5.2.1 requires rustc 1.87
+  zcheapstr@1.2.0 requires rustc 1.87
+  zvariant@5.15.1 requires rustc 1.87
+  zvariant@5.15.1 requires rustc 1.87
+  zvariant_derive@5.15.1 requires rustc 1.87
+  zvariant_utils@4.2.0 requires rustc 1.87
+  zvariant_utils@4.2.0 requires rustc 1.87
+
+EXIT_CODE=101

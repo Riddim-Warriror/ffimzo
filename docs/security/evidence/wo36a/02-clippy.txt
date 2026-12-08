@@ -1,0 +1,6 @@
+$ cargo clippy --workspace --all-targets -- -D warnings
+
+    Checking ffimzo-gui v0.1.0 (<repo>/crates/ffimzo-gui)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.59s
+
+EXIT=0

@@ -1,0 +1,10 @@
+$ <repo>/.venv/bin/python scripts/interop_check_python.py <repo>/target/wo31-tmp/interop-a_qiayfn/aes256gcm.omziff <repo>/target/wo31-tmp/interop-a_qiayfn/plain.bin <repo>/target/wo31-tmp/interop-a_qiayfn/password.txt
+container: v1 cipher_id=1 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=12 chunk=65536 plaintext_len=300001 header_len=64
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: AES-256-GCM (OpenSSL AESGCM)
+chunks decrypted: 5
+bytes consumed: 300161 of 300161 -> exact
+plaintext match: True (300001 bytes)
+
+VERDICT: INTEROP PASS
+EXIT_CODE=0

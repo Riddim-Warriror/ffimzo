@@ -1,0 +1,111 @@
+2026-11-03T22:36:33+00:00
+Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.9Gi       152Mi        58Mi       1.8Gi       1.8Gi
+Swap:          2.0Gi        22Mi       2.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/mmcblk0p2  117G   51G   62G  46% /
+/usr/bin/file
+/usr/bin/unzip
+/usr/bin/7z
+/usr/bin/objdump
+/usr/bin/python3
+dpkg-query: no packages found matching *sophos*
+dpkg-query: no packages found matching *f-prot*
+node-babel-preset-airbnb	
+node-babel-preset-current-node-syntax	
+node-babel-preset-env	
+node-babel-preset-flow	
+node-babel-preset-jest	
+node-babel-preset-modules	
+node-babel-preset-moxy	
+node-babel-preset-react	
+node-babel-preset-typescript	
+node-lodash.clamp	
+node-lodash.templatesettings	
+node-types-babel-preset-env	
+node-types-lodash.clamp	
+xserver-xorg-video-modesetting	
+BFD header file version (GNU Binutils for Debian) 2.44
+elf64-littleaarch64
+ (header little endian, data little endian)
+  aarch64
+elf64-bigaarch64
+ (header big endian, data big endian)
+  aarch64
+elf32-littleaarch64
+ (header little endian, data little endian)
+  aarch64
+elf32-bigaarch64
+ (header big endian, data big endian)
+  aarch64
+elf32-littlearm
+ (header little endian, data little endian)
+  arm
+elf32-bigarm
+ (header big endian, data big endian)
+  arm
+pei-aarch64-little
+ (header little endian, data little endian)
+  aarch64
+pe-aarch64-little
+ (header little endian, data little endian)
+  aarch64
+elf64-little
+ (header little endian, data little endian)
+  arm
+  aarch64
+elf64-big
+ (header big endian, data big endian)
+  arm
+  aarch64
+elf32-little
+ (header little endian, data little endian)
+  arm
+  aarch64
+elf32-big
+ (header big endian, data big endian)
+  arm
+  aarch64
+srec
+ (header endianness unknown, data endianness unknown)
+  arm
+  aarch64
+symbolsrec
+ (header endianness unknown, data endianness unknown)
+  arm
+  aarch64
+verilog
+ (header endianness unknown, data endianness unknown)
+  arm
+  aarch64
+tekhex
+ (header endianness unknown, data endianness unknown)
+  arm
+  aarch64
+binary
+ (header endianness unknown, data endianness unknown)
+  arm
+  aarch64
+ihex
+ (header endianness unknown, data endianness unknown)
+  arm
+  aarch64
+plugin
+ (header little endian, data little endian)
+
+         elf64-littleaarch64 elf64-bigaarch64 elf32-littleaarch64 
+     arm ------------------- ---------------- -------------------
+ aarch64 elf64-littleaarch64 elf64-bigaarch64 elf32-littleaarch64
+
+         elf32-bigaarch64 elf32-littlearm elf32-bigarm pei-aarch64-little 
+     arm ---------------- elf32-littlearm elf32-bigarm ------------------
+ aarch64 elf32-bigaarch64 --------------- ------------ pei-aarch64-little
+
+         pe-aarch64-little elf64-little elf64-big elf32-little elf32-big srec 
+     arm ----------------- elf64-little elf64-big elf32-little elf32-big srec
+ aarch64 pe-aarch64-little elf64-little elf64-big elf32-little elf32-big srec
+
+         symbolsrec verilog tekhex binary ihex plugin 
+     arm symbolsrec verilog tekhex binary ihex ------
+ aarch64 symbolsrec verilog tekhex binary ihex ------

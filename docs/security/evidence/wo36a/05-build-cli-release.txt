@@ -1,0 +1,7 @@
+$ cargo build --locked --offline --release -p ffimzo-cli
+
+   Compiling ffimzo-files v0.1.0 (<repo>/crates/ffimzo-files)
+   Compiling ffimzo-cli v0.1.0 (<repo>/crates/ffimzo-cli)
+    Finished `release` profile [optimized] target(s) in 25.50s
+
+EXIT=0

@@ -1,0 +1,3 @@
+$ env CARGO_HOME=<home>/.cargo CARGO_TARGET_DIR=<repo>/fuzz/target cargo check --manifest-path fuzz/Cargo.toml
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.50s
+EXIT_CODE=0

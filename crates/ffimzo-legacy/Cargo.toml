@@ -1,0 +1,10 @@
+[package]
+name = "ffimzo-legacy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Boundary crate for legacy Omziff compatibility (no compatibility claims yet)"
+
+[dependencies]

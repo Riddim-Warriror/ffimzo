@@ -1,0 +1,2520 @@
+{
+  "source": "vendor/omziff/original/Omziff.exe",
+  "source_sha256": "780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7",
+  "image_base": "0x400000",
+  "packed_entry_point_va": "0x528001",
+  "oep_va": "0x4e8abc",
+  "oep_rva": "0xe8abc",
+  "oep_detection": "control transferred to recovered CODE at 0x4e8abc",
+  "instructions_emulated": 52000000,
+  "api_calls": [
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "kernel32.dll",
+      "from": "0x528042"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualAlloc",
+      "from": "0x528055"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualFree",
+      "from": "0x528066"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "kernel32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeleteCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LeaveCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnterCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InitializeCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualFree",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualAlloc",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LocalFree",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LocalAlloc",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetTickCount",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "QueryPerformanceCounter",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetVersion",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCurrentThreadId",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InterlockedDecrement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InterlockedIncrement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualQuery",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WideCharToMultiByte",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MultiByteToWideChar",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "lstrlenA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "lstrcpynA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadLibraryExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetThreadLocale",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetStartupInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetProcAddress",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetModuleHandleA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetModuleFileNameA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetLocaleInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetLastError",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCommandLineA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FreeLibrary",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FindFirstFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FindClose",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ExitProcess",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ExitThread",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateThread",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WriteFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "UnhandledExceptionFilter",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetFilePointer",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetEndOfFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RtlUnwind",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ReadFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RaiseException",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetStdHandle",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetFileSize",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetFileType",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CloseHandle",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "user32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetKeyboardType",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadStringA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MessageBoxA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CharNextA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "advapi32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegQueryValueExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegOpenKeyExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegCloseKey",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "oleaut32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SysFreeString",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SysReAllocStringLen",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SysAllocStringLen",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "kernel32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "TlsSetValue",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "TlsGetValue",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LocalAlloc",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetModuleHandleA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "advapi32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegQueryValueExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegOpenKeyExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegCloseKey",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "kernel32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "lstrcpyA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "lstrcmpA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WritePrivateProfileStringA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WriteFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WaitForSingleObject",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualQuery",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualProtect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualFree",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VirtualAlloc",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "UnmapViewOfFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SuspendThread",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "Sleep",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SizeofResource",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetThreadLocale",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetProcessWorkingSetSize",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetFilePointer",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetFileAttributesA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetEvent",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetErrorMode",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetEndOfFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ResumeThread",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ResetEvent",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ReleaseMutex",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ReadFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MultiByteToWideChar",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MulDiv",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MoveFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LockResource",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadResource",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadLibraryA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LeaveCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InitializeCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalUnlock",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalSize",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalReAlloc",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalHandle",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalLock",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalFree",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalFindAtomA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalDeleteAtom",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalAlloc",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GlobalAddAtomA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetVersionExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetVersion",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetTickCount",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetThreadLocale",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSystemInfo",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetStringTypeExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetStdHandle",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetProcAddress",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetPrivateProfileStringA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetModuleHandleA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetModuleFileNameA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetLocaleInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetLocalTime",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetLastError",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetFullPathNameA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetFileAttributesA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetExitCodeThread",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDiskFreeSpaceA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDateFormatA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCurrentThreadId",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCurrentProcessId",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCurrentProcess",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCPInfo",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetACP",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FreeResource",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InterlockedIncrement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InterlockedExchange",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InterlockedDecrement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FreeLibrary",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FormatMessageA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FlushFileBuffers",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FindResourceA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FindNextFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FindFirstFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FindClose",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FileTimeToLocalFileTime",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FileTimeToDosDateTime",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnumCalendarInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnterCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeleteFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeleteCriticalSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateThread",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateMutexA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateEventA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CompareStringA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CloseHandle",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "version.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VerQueryValueA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetFileVersionInfoSizeA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetFileVersionInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "gdi32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "UnrealizeObject",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "StretchBlt",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetWindowOrgEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetWinMetaFileBits",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetViewportOrgEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetTextColor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetStretchBltMode",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetROP2",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetPixel",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetMapMode",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetEnhMetaFileBits",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetDIBColorTable",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetBrushOrgEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetBkMode",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetBkColor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SelectPalette",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SelectObject",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SelectClipRgn",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SaveDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RoundRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RestoreDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "Rectangle",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RectVisible",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RealizePalette",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "Polyline",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "Polygon",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "PlayEnhMetaFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "PatBlt",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MoveToEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MaskBlt",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LineTo",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IntersectClipRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindowOrgEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWinMetaFileBits",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetViewportOrgEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetTextMetricsA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetTextExtentPointA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetTextExtentPoint32A",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSystemPaletteEntries",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetStockObject",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetPixel",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetPaletteEntries",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetObjectA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetNearestColor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMapMode",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetEnhMetaFilePaletteEntries",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetEnhMetaFileHeader",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetEnhMetaFileBits",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDeviceCaps",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDIBits",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDIBColorTable",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDCOrgEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCurrentPositionEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetClipRgn",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetClipBox",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetBrushOrgEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetBitmapBits",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GdiFlush",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ExtTextOutA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ExcludeClipRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeleteObject",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeleteEnhMetaFile",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeleteDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DPtoLP",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateSolidBrush",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateRectRgnIndirect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateRectRgn",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreatePenIndirect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreatePen",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreatePalette",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateHalftonePalette",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateFontIndirectA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateDIBitmap",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateDIBSection",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateCompatibleDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateCompatibleBitmap",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateBrushIndirect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateBitmap",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CopyEnhMetaFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CombineRgn",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "BitBlt",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "user32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateWindowExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WindowFromPoint",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WindowFromDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WinHelpA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "WaitMessage",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "UpdateWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "UnregisterClassA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "UnhookWindowsHookEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "TranslateMessage",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "TranslateMDISysAccel",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "TrackPopupMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SystemParametersInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShowWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShowScrollBar",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShowOwnedPopups",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShowCursor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShowCaret",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetWindowsHookExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetWindowTextA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetWindowPos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetWindowPlacement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetWindowLongA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetTimer",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetScrollRange",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetScrollPos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetScrollInfo",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetPropA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetParent",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetMenuItemInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetKeyboardState",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetForegroundWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetFocus",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetCursor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetClipboardData",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetClassLongA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetCapture",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SetActiveWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SendMessageA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ScrollWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ScreenToClient",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RemovePropA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RemoveMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ReleaseDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ReleaseCapture",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegisterWindowMessageA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegisterClipboardFormatA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RegisterClassA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "RedrawWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "PtInRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "PostQuitMessage",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "PostMessageA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "PeekMessageA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "OpenClipboard",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "OffsetRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "OemToCharA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MsgWaitForMultipleObjects",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MessageBoxA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MessageBeep",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MapWindowPoints",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "MapVirtualKeyA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadStringA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadKeyboardLayoutA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadIconA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadCursorA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "LoadBitmapA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "KillTimer",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsZoomed",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsWindowVisible",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsWindowEnabled",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsRectEmpty",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsIconic",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsDialogMessageA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsChild",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsCharAlphaNumericA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IsCharAlphaA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InvalidateRgn",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InvalidateRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "IntersectRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InsertMenuItemA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InsertMenuA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InflateRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "HideCaret",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindowThreadProcessId",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindowTextA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindowRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindowPlacement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindowLongA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindowDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetTopWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSystemMetrics",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSystemMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSysColorBrush",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSysColor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSubMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetScrollRange",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetScrollPos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetScrollInfo",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetPropA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetParent",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMessagePos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMenuStringA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMenuState",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMenuItemRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMenuItemInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMenuItemID",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMenuItemCount",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetLastActivePopup",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetKeyboardState",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetKeyboardLayoutList",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetKeyboardLayout",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetKeyState",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetKeyNameTextA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetIconInfo",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetForegroundWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetFocus",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDlgItem",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDesktopWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDCEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetDC",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCursorPos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCursor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetClipboardFormatNameA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetClipboardData",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetClientRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetClassNameA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetClassInfoA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetCapture",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetActiveWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FrameRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FindWindowA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "FillRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EqualRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnumWindows",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnumThreadWindows",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnumClipboardFormats",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EndPaint",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EndDeferWindowPos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnableWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnableScrollBar",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EnableMenuItem",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "EmptyClipboard",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DrawTextA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DrawMenuBar",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DrawIconEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DrawIcon",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DrawFrameControl",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DrawFocusRect",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DrawEdge",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DispatchMessageA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DestroyWindow",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DestroyMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DestroyIcon",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DestroyCursor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeleteMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DeferWindowPos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DefWindowProcA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DefMDIChildProcA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DefFrameProcA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreatePopupMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateMenu",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateIcon",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CreateCaret",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CountClipboardFormats",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CloseClipboard",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ClientToScreen",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ChildWindowFromPoint",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CheckMenuItem",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CallWindowProcA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CallNextHookEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "BeginPaint",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "BeginDeferWindowPos",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CharNextA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CharLowerBuffA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CharLowerA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CharUpperBuffA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CharToOemA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "AdjustWindowRectEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ActivateKeyboardLayout",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "kernel32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "Sleep",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "oleaut32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayPtrOfIndex",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayPutElement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayGetElement",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayUnaccessData",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayAccessData",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayGetUBound",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayGetLBound",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SafeArrayCreate",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VariantChangeType",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VariantCopyInd",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VariantCopy",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VariantClear",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "VariantInit",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "ole32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CoTaskMemAlloc",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CoCreateInstance",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CoUninitialize",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "CoInitialize",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "oleaut32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetErrorInfo",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SysFreeString",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "comctl32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_SetIconSize",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_GetIconSize",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Write",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Read",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_GetDragImage",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_DragShowNolock",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_SetDragCursorImage",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_DragMove",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_DragLeave",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_DragEnter",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_EndDrag",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_BeginDrag",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Remove",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_DrawEx",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Replace",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Draw",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_GetBkColor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_SetBkColor",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_ReplaceIcon",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Add",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_GetImageCount",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Destroy",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ImageList_Create",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "InitCommonControls",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "shell32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShellExecuteExA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShellExecuteA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "ShellAboutA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DragQueryFileA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DragFinish",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "DragAcceptFiles",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "shell32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "SHGetSpecialFolderLocation",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "comdlg32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetSaveFileNameA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetOpenFileNameA",
+      "from": "0x528302"
+    },
+    {
+      "fn": "GetModuleHandleA",
+      "arg": "kernel32.dll",
+      "from": "0x52829b"
+    },
+    {
+      "fn": "GetProcAddress",
+      "arg": "GetVersionExA",
+      "from": "0x528302"
+    }
+  ],
+  "allocations": [
+    {
+      "addr": "0x60000000",
+      "size": "0x1800",
+      "ret": "0x5280c1"
+    },
+    {
+      "addr": "0x60002000",
+      "size": "0xe7d0e",
+      "ret": "0x5280df"
+    },
+    {
+      "addr": "0x600ea000",
+      "size": "0xb90e",
+      "ret": "0x5280df"
+    },
+    {
+      "addr": "0x600f6000",
+      "size": "0x2d0e",
+      "ret": "0x5280df"
+    },
+    {
+      "addr": "0x600f9000",
+      "size": "0x1833a",
+      "ret": "0x5280df"
+    }
+  ],
+  "dump": "vendor/omziff/analysis/Omziff.unpacked.mem",
+  "dump_sha256": "bfaae4811cb1056a96a5ec60f62a35c340ba6e718844db7661e052a467b16354",
+  "dump_size": 1224704,
+  "pe_file": "vendor/omziff/analysis/Omziff.unpacked.pe",
+  "pe_file_sha256": "452aeb2c8f2304c784e3b9df07f8c9694465a2f5374684dd68cc59c9151ff33c",
+  "pe_file_size": 1212416
+}

@@ -1,0 +1,5 @@
+$ target/debug/omziff encrypt <repo>/target/wo24-tmp/interop-q6qy631w/plain.bin --cipher xchacha20poly1305 --chunk-size 65536 --password-file <repo>/target/wo24-tmp/interop-q6qy631w/fixture-password.txt -o <repo>/target/wo24-tmp/interop-q6qy631w/xchacha20poly1305.omziff
+Encrypted <repo>/target/wo24-tmp/interop-q6qy631w/plain.bin -> <repo>/target/wo24-tmp/interop-q6qy631w/xchacha20poly1305.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 300000 bytes
+
+EXIT_CODE=0

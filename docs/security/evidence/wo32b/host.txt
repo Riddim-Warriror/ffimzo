@@ -1,0 +1,6 @@
+$ uname -a
+Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux
+$ nproc
+4
+$ git rev-parse HEAD
+4832aec8dcec70184d9372f6b4df13564501e08e

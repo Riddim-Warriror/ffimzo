@@ -1,0 +1,531 @@
+UTC 2026-11-03T22:36:41.716329+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/08_liberkey.headers', '-o', '<repo>/vendor/omziff/research/08_liberkey.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.liberkey.com/en/catalog/security/encryption/omziff.html']
+exit_code=0
+
+http_code=200
+effective_url=https://www.liberkey.com/en/catalog/security/encryption/omziff.html
+content_type=text/html; charset=utf-8
+size_download=26780
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 26780    0 26780    0     0  34818      0 --:--:-- --:--:-- --:--:-- 34869
+
+HEADERS:
+HTTP/2 200 
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: lang=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/
+set-cookie: jfcookie=deleted; expires=Thu, 01 Jan 1970 00:00:01 GMT; Max-Age=0; path=/
+set-cookie: jfcookie[lang]=en; expires=Wed, 04 Nov 2026 22:36:41 GMT; Max-Age=86400; path=/
+set-cookie: PHPSESSID=ddhtpd6fo2db75kherpi32hkpt; path=/
+vary: Accept-Encoding
+content-type: text/html; charset=utf-8
+date: Tue, 03 Nov 2026 22:36:41 GMT
+server: Apache
+
+
+sha256=a62f2056b9587c0e98cc14c0c84ed1d2e87fa60f5b00288d60aae6f9c3f374cb
+BODY (text only; binary preserved at vendor/omziff/research/08_liberkey.body):
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-gb" lang="en-gb" >
+<head>
+  <meta name="google-site-verification" content="LV8CGxXiO63idIOSWhJa6qI7wChZgWXoRkz1i1GVwQs" />
+	<meta name="google-site-verification" content="oDWH4vAd-wpp2GviMjfrVC9ZGmXwIDOgnTQujGXBKqw" />
+  <base href="https://www.liberkey.com/catalog/security/encryption/omziff.html" />
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="Omziff portable, Security, Encryption, portable apps, liberkey" />
+  <meta name="description" content="Editor: xtort.net, Category: Security / Encryption, Description: Omziff is a straightforward encryption utility that uses various cryptographic algorithms to..." />
+  <meta name="generator" content="LiberKey Online Catalog - Joomla component" />
+  <title>Omziff portable (Security / Encryption) - LiberKey - Portable applications catalog</title>
+  <link href="/templates/rt_colormatic_j15/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+  
+  <link rel="stylesheet" href="/modules/mod_jflanguageselection/tmpl/mod_jflanguageselection.css" type="text/css" />
+  
+	<link rel="shortcut icon" href="/images/favicon.ico" />
+	<link href="/templates/rt_colormatic_j15/css/suckerfish.css" rel="stylesheet" type="text/css" />
+	<link rel="stylesheet" href="/templates/system/css/system.css" type="text/css" />
+	<link rel="stylesheet" href="/templates/system/css/general.css" type="text/css" />
+	<link href="/templates/rt_colormatic_j15/css/template.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/rt_colormatic_j15/css/style5.css" rel="stylesheet" type="text/css" />
+	<link rel="stylesheet" type="text/css" href="/ads.css" />
+	<!--[if lte IE 6]>
+	<style type="text/css">
+	#fxTab {background: none; filter: progid:DXImageTransform.Microsoft.AlphaImageLoader(src='/templates/rt_colormatic_j15/images/style5/fx-tab.png', sizingMethod='scale', enabled='true');}
+	img { behavior: url(/templates/rt_colormatic_j15/css/iepngfix.htc); }
+	</style>
+	<link href="/templates/rt_colormatic_j15/css/template_ie6.css" rel="stylesheet" type="text/css" />
+	<![endif]-->
+	<style type="text/css">
+		td.left, td.right { width: 280px;	}
+		div.wrapper { margin: 0 auto; width: 970px;}
+	</style>
+	<!--[if IE]>
+<script type="text/javascript" src="/templates/rt_colormatic_j15/js/ie_suckerfish.js"></script>
+<![endif]-->
+	</head>
+	<body id="page_bg" class="f-default">
+
+<script src="/cookiechoices.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function(event) {
+    cookieChoices.showCookieConsentBar("En continuant à naviguer sur ce site, vous acceptez l'utilisation des cookies.",
+      'Fermer', 'Information', '/fr/mentions-legales.html');
+  });
+</script>
+
+		<div id="template" class="wrapper">
+			<div id="header">
+				<div class="rk-1">
+					<div class="rk-2">
+						<a href="/" class="nounder"><img src="/images/blank.png" style="border:0;" alt="" id="logo" /></a>
+						<div id="top">
+							<div class="padding">
+								<div id="jflanguageselection"><div class="rawimages"><span id="active_language"><a href="https://www.liberkey.com/en/catalog.html"><img src="https://www.liberkey.com/components/com_joomfish/images/flags/en.gif" alt="English (United Kingdom)" title="English (United Kingdom)" /></a></span><span><a href="https://www.liberkey.com/fr/catalogue.html"><img src="https://www.liberkey.com/components/com_joomfish/images/flags/fr.gif" alt="French (Fr)" title="French (Fr)" /></a></span></div></div><!--JoomFish V2.1.7 (Dafad)-->
+<!-- &copy; 2003-2011 Think Network, released under the GPL. -->
+<!-- More information: at http://www.joomfish.net -->
+<ul id="mainlevel"><li><img src="/images/stories/contact.png" border="0" alt="Contact"/> <a href="/en/contact.html" class="mainlevel" >Contact</a></li><li><img src="/images/stories/search.png" border="0" alt="Search"/> <a href="/en/search.html" class="mainlevel" >Search</a></li></ul><p></p>							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div id="horiz-menu" class="suckerfish">
+				<ul class="menutop"><li class="item1"><a href="https://www.liberkey.com/"><span>Home</span></a></li><li class="parent item4"><a href="/en/catalog.html" class="topdaddy"><span>Applications</span></a><ul><li class="item35"><a href="/en/catalog.html"><span>Browse catalog</span></a></li><li class="item21"><a href="https://www.liberkey.com/en/applications/statistics.html"><span>Statistics</span></a></li></ul></li><li class="parent item6"><a href="/en/suites.html" class="topdaddy"><span>Suites</span></a><ul><li class="item7"><a href="/en/suites/ultimate.html"><span>Ultimate</span></a></li><li class="item8"><a href="/en/suites/standard.html"><span>Standard</span></a></li><li class="item9"><a href="/en/suites/basic.html"><span>Basic</span></a></li></ul></li><li class="item16"><a href="/en/download.html"><span>Download</span></a></li><li rel="49" class="item50"><a href="/forum/index.php?lang=en"><span>Forum</span></a></li><li class="item52"><a href="/en/your-liberkey.html"><span>Your LiberKey</span></a></li></ul>			</div>
+			<div class="clr" id="mainbody">
+				<table class="mainbody" cellspacing="0" cellpadding="0">
+					<tr valign="top">
+						<td class="mainbody">
+							<div class="padding">
+																	<script>
+		location.replace("https://www.liberkey.com/en/catalog/browse.html");
+	</script>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<link rel="stylesheet" type="text/css" href="/lbkapps/lbk-catalog-browse-yc.css" />
+<style type="text/css">
+.softicon, .caticon{background-image:url(/apps/tree_icons.png?1741952227);}
+</style>
+<script type="text/javascript" src="/apps/mootools-1.2.4-core-yc.js"></script>
+<script type="text/javascript">
+var scON = 'y';
+var lbk_lng = 'en';
+
+
+</script>
+<script type="text/javascript" src="/lbkapps/lbk-catalog-yc.js"></script>
+
+<div id="allpage" style="position:relative">
+<div id="catalogtitle" style="height:32px;">
+	<div style="float:right;margin:3px 5px 0 0;"><img src="/apps/c.png" style="width:13px;height:15px;vertical-align:text-bottom" /><a target="_top" href="/en/catalog-flat-list-view.html">Flat list view</a></div>
+	<span style="font-size:18px;font-weight:normal;">Portable applications catalog</span>
+</div>
+<div id="appsmain" style="overflow: hidden; height: 602px;">
+<table border="0" cellspacing="0" cellpadding="0" bgcolor="#ffffff" width="918">
+<tr><td colspan="2">
+ <div style="margin:0 0px 0 0px;height:20px;">
+	<div style="float:left;width:6px;height:20px;background:url(/apps/images/headg-l.png) 0px 0px no-repeat;"></div>
+	<div style="float:right;width:6px;height:20px;background:url(/apps/images/headg-r.png) 0px 0px no-repeat;"></div>
+	<div id="myTools" style="width:906px;margin-left:6px;height:19px;background-image:url(/apps/images/headg-c.png);border-bottom:1px solid #e8e8e8;">
+<div id="dbg" style="float:right;"></div>	
+		<div style="text-align:center;padding-top:2px;">
+			<a style="font-weight:normal;" href="/en/catalog/index.html">Adjust the display of the catalog to the contents of your LiberKey</a>
+			</div>
+	</div>
+</div>
+</td></tr>
+
+ <tr>
+  <td height="580" valign="top">
+  
+   <div id="treeview" style="position: relative; width:300px; height: 580px; top:0px; overflow:auto;padding:0;border-left: 1px solid black;border-bottom: 1px solid black;">
+
+<div id="apptree" class="applist">
+<a class="catlink" href="/en/catalog/audio/"><div class="category" id="cat_audio" ><div class="cattitle" ><div class="caticon" style="background-position:-0px -0px;"></div> Audio<span class="ver"> (22)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/cd-dvd/"><div class="category" id="cat_cd-dvd" ><div class="cattitle" ><div class="caticon" style="background-position:-32px -0px;"></div> CD - DVD<span class="ver"> (8)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/education/"><div class="category" id="cat_education" ><div class="cattitle" ><div class="caticon" style="background-position:-64px -0px;"></div> Education<span class="ver"> (9)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/file_management/"><div class="category" id="cat_file_management" ><div class="cattitle" ><div class="caticon" style="background-position:-96px -0px;"></div> File management<span class="ver"> (33)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/games/"><div class="category" id="cat_games" ><div class="cattitle" ><div class="caticon" style="background-position:-112px -0px;"></div> Games<span class="ver"> (16)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/graphics-photo/"><div class="category" id="cat_graphics-photo" ><div class="cattitle" ><div class="caticon" style="background-position:-128px -0px;"></div> Graphics - Photo<span class="ver"> (20)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/internet/"><div class="category" id="cat_internet" ><div class="cattitle" ><div class="caticon" style="background-position:-144px -0px;"></div> Internet<span class="ver"> (21)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/networking-server/"><div class="category" id="cat_networking-server" ><div class="cattitle" ><div class="caticon" style="background-position:-176px -0px;"></div> Networking - Server<span class="ver"> (19)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/office/"><div class="category" id="cat_office" ><div class="cattitle" ><div class="caticon" style="background-position:-208px -0px;"></div> Office<span class="ver"> (49)</span> </div>
+ 
+</a></div>
+<div class="category" id="cat_security" style="background-image:url(/apps/e.png);"><div class="cattitle" style="color:#D57F00;font-weight:bold;"><div class="caticon" style="background-position:-240px -0px;"></div> Security<span class="ver"> (15)</span> </div>
+ 
+ <div class="catcontent">
+<a class="catlink" href="/en/catalog/security/anti_virus-spyware/"><div class="category" id="cat_security_anti_virus-spyware" ><div class="cattitle" ><div class="caticon" style="background-position:-0px -16px;"></div> Anti virus-spyware<span class="ver"> (3)</span> </div>
+ 
+</a></div>
+<div class="category" id="cat_security_encryption" style="background-image:url(/apps/e.png);"><div class="cattitle" style="color:#D57F00;font-weight:bold;"><div class="caticon" style="background-position:-0px -16px;"></div> Encryption<span class="ver"> (3)</span> </div>
+ 
+ <div class="catcontent">
+<a class="applink" href="/en/catalog/security/encryption/dcu.html"><div class="software" id="app_dcu"><div class="softicon" style="background-position:-128px -64px;"></div>
+DCU</div>
+</a><div class="software" id="app_omziff" style="font-weight:bold;background-color:#F2F7FF;color:#a30;margin-left:17px;"><div class="softicon" style="background-position:-192px -176px;"></div>
+Omziff</div>
+<a class="applink" href="/en/catalog/security/encryption/truecrypt.html"><div class="software" id="app_truecrypt"><div class="softicon" style="background-position:-32px -272px;"></div>
+TrueCrypt</div>
+</a>  </div>
+</div>
+<a class="catlink" href="/en/catalog/security/integrity_checker/"><div class="category" id="cat_security_integrity_checker" ><div class="cattitle" ><div class="caticon" style="background-position:-0px -16px;"></div> Integrity checker<span class="ver"> (2)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/security/password_manager/"><div class="category" id="cat_security_password_manager" ><div class="cattitle" ><div class="caticon" style="background-position:-0px -16px;"></div> Password manager<span class="ver"> (3)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/security/privacy_tool/"><div class="category" id="cat_security_privacy_tool" ><div class="cattitle" ><div class="caticon" style="background-position:-0px -16px;"></div> Privacy tool<span class="ver"> (1)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/security/secure_deletion/"><div class="category" id="cat_security_secure_deletion" ><div class="cattitle" ><div class="caticon" style="background-position:-0px -16px;"></div> Secure deletion<span class="ver"> (3)</span> </div>
+ 
+</a></div>
+  </div>
+</div>
+<a class="catlink" href="/en/catalog/system_utilities/"><div class="category" id="cat_system_utilities" ><div class="cattitle" ><div class="caticon" style="background-position:-16px -16px;"></div> System utilities<span class="ver"> (66)</span> </div>
+ 
+</a></div>
+<a class="catlink" href="/en/catalog/video/"><div class="category" id="cat_video" ><div class="cattitle" ><div class="caticon" style="background-position:-48px -16px;"></div> Video<span class="ver"> (18)</span> </div>
+ 
+</a></div>
+<script>
+window.addEvent('domready', function() { 
+	var c = Cookie.read("lbk_cat_tree_scroll");
+	if(c==null)c=0;
+	var tv = $(document.getElementById('treeview'));
+	var tvCat = $(document.getElementById('cat_security_encryption'));
+	if(tvMinScroll!=null){
+		var tvMinScroll = tvCat.getCoordinates(tv).bottom - tv.getSize().y;
+		if(c < tvMinScroll) c = tvMinScroll;
+	}
+	tv.scrollTop = c;
+});
+</script>
+</div>
+
+	</div>
+
+	
+	
+  </td>
+  <td height="580" valign="top">
+<div id="panels" style="position:relative;overflow:hidden;height:580px;border:1px solid black;text-align:left;border-top:0;border-left-color:#bfbfbf;"> 
+<div id="infopane" style="position: relative; left: 0px; width:615px; border:0; height: 580px; margin: 0; padding: 0;text-align:left;">
+<script type="text/javascript">
+function initAppInfo(){
+/*	var el;
+	$(document.body).getElements('.lbkinst').addEvents({
+		mouseenter: function(){
+			if($('kfamsg').getParent() != $('kfaalert')){
+				$('kfaalert').empty();
+				$('kfaalert').grab('kfamsg');
+			}
+			$('alertinfo').setStyle('visibility', 'visible');
+			el = $('kfa');
+			el.set('morph', {duration: '1000', transition: 'bounce:out'});
+			el.morph({opacity: 1, top: '115px'});
+		},
+		mouseleave: function(){
+			el = $('kfa');
+			el.set('morph', {
+				duration: '400', 
+				transition: 'expo:in',
+				onComplete: function(){
+					$('alertinfo').setStyle('visibility', 'hidden');
+				}
+			});
+			el.morph({opacity: 0, top: '-200px'});
+		}
+	});
+*/	
+	if($('falsevir') != null){
+		setTimeout("$('falsevir').morph({'background-color' : ['#ff0000', '#f2f2f2']});", 500);
+	}	
+}
+function toggleLink(){
+	if($('applink').getStyle('visibility') == 'visible'){
+		if($('applink').getStyle('opacity') == 1)
+			hideLink();
+	}
+	else{
+		$('applink').setStyles({'opacity': 0, 'visibility': 'visible'});
+		$('applink').set('morph', {
+			duration: 250, fps: 15,
+			onComplete: function(){
+				$('link').focus();
+				$('link').select();
+			}
+		});
+		$('applink').morph({'opacity' : [0,1]});
+	}
+
+}
+function hideLink(){
+	$('applink').set('morph', {
+		duration: 250, fps: 15,
+		onComplete: function(){
+			$('applink').setStyle('visibility', 'hidden');
+		}
+	});
+	$('applink').morph({'opacity' : 0});
+}
+
+if(parent.lbk_lng != null){
+  window.addEvent('domready', function() { parent.autoselect('omziff');} );
+}
+
+</script>
+
+<div id="appinfoframe" style="width:615px;height:600px;">
+<div id="appinfohead" style="margin:0 0 0 0;padding:0 0 0 0;width:100%;height:47px;border-bottom:0px solid #eee;"></div>
+	
+		<img style="position:absolute;left:8px;top:7px;width:32px;height:32px;" src="/apps/images/icons32/omziff.png" alt="Omziff"/>
+		<div style="position:absolute;left:44px;top:4px">
+		<span style="font-size:20px;">Omziff</span>
+		<span style="font-size:12px;color:#666">3.3</span>
+	</div>
+	<div style="position:absolute;left:44px;top:25px;color:#DA8A50">Priority update</div>
+		<!-- google_ad_section_start -->
+	<div class="appdescview" style="height:310px;overflow:hidden; margin-right:2px; border-top: 1px solid #f0f0f0;">
+		<div id="appdesc" class="appdesc">
+	<a href="/apps/images/screenshot/omziff/omziff_01.en.png" onclick="parent.showScreenShot(0);return false;"><div class="screenshot" id="screenshot" style="float:right;margin-left:14px;margin-bottom:3px;">		
+		<img
+			style="width:250px;height:154px;"
+			src="/apps/images/screenshot/omziff/omziff_01_thumb.en.jpg" title="Omziff" alt="Omziff"/>
+		<div style="color:#888;text-align:center;font-size:10px;">Omziff</div>
+	</div></a>	Omziff is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: Blowfish, Cast128, Gost, IDEA, Misty1, AES/Rijndael, and Twofish.<br/>
+		</div>
+	</div>	
+	<!-- google_ad_section_end -->
+	
+	<div id="appinfofooter" style="position:absolute;left:2px;bottom:2px;right:3px;">
+
+
+				<div style="margin:0;height:21px;">
+			<div style="position:absolute;left:14px;width:584px;height:21px;background-image:url(/apps/images/head-c.png);color:#fff;">
+				<div style="margin-top:2px;">
+<div style="float:right;margin-top:0px">
+	<img style="width:16px;height:16px;border:0;cursor:pointer;" title="How to link to this page?" onclick="toggleLink()" src="/apps/images/link.png"/>
+</div>
+					Installation in the LiberKey					<div style="text-align:right;width:62px;margin:-16px 0 0 480px;">Share :</div>
+				</div>
+			</div>
+			<div style="float:left;width:14px;height:21px;background:url(/apps/images/head-l.png) 0px 0px no-repeat;"></div>
+			<div style="float:right;width:14px;height:21px;background:url(/apps/images/head-r.png) 0px 0px no-repeat;"></div>
+		</div>
+  
+				
+		<div style="border:1px solid black;border-top:0;">
+				
+			
+<div style="position:relative">
+<div id="applink" style="background-color:#f8eec6;visibility:hidden;text-align:center;padding:5px;position:absolute;left:0px;top:0px;width:596px;height:50px;border:1px solid #3B67AC;">
+	The address below provides direct access to this application in the online catalog :	<br/>
+	<input onblur="hideLink()" readonly="readonly" id="link" type="text" style="margin-top:7px;" size="80" value="http://www.liberkey.com/apps/omziff.en"/>
+</div>
+</div>
+
+			
+			
+
+	
+						<table border="0" cellpadding="2" cellspacing="2" align="center" >
+				<tr>
+					<td width="34" class="lbkinst">
+						<a title="Install Omziff on my LiberKey" href="lbk://app.update.liberkey/omziff.en"><img src="/apps/images/lbkpkg.png" width="56" height="55" border="0" /></a>
+					</td>
+					<td style="font-size:16px; padding:5px 0px 3px 0px;" class="lbkinst">
+						<a href="lbk://app.update.liberkey/omziff.en">Install <b>Omziff</b> on my LiberKey</a><br/>
+						<span style="font-size:12px;">Download size : 434.50 KB</span><br/>
+						<span style="font-size:12px;color:#999">Required disk space : 457.60 KB</span>
+					</td>
+				</tr>
+			</table>
+			
+
+		</div>
+		
+				<div style="border:1px solid black;border-top:0;height:100px;">
+<div id="stats" style="position:absolute;right:1px;bottom:1px;height:81px;">
+<style>.dlh{
+	background-color: #ffffff;
+	border-right: 1px solid #E8E8F0;
+	border-bottom: 1px solid #E8E8F0;
+	text-align: center;
+}
+.dlth{
+	padding-left: 3px;
+	border-right: 1px solid #e8e8f0;
+}
+.dltd{
+	padding-left: 3px;
+	border-right: 1px solid #e8e8f0;
+}
+.dlnb{
+	text-align: right;
+	cursor:default;
+}
+</style>
+<div style="font-family:Helvetica,Arial,sans-serif;font-size:11px;width:180px;height:81px;border:0px solid #555;border-right-color:black;border-bottom-color:black;background-color:#FfffFF;">
+
+<table cellspacing="0" cellpadding="1" border="0" style="width:180px;border-left:1px solid #d8d8f0;">
+	<tr style="height:19px;"><td colspan="2" class="dlh">Downloads</td><td class="dlh" style="border-right: 0px;">Top</td></tr>
+	<tr style="height:20px;"><td class="dlth"><a target="_top" title="View this application into the top downloads" href="/apps/stats/week/omziff.en">Past 7 days</a></td><td class="dlnb dltd">0 </td><td class="dlnb" title=""> <img style="float:right;margin:4px 2px 4px 2px;width:8px;height:7px;" src="/apps/images/eq.gif"/></td></tr>
+	<tr style="height:20px;"><td class="dlth"><a target="_top" title="View this application into the top downloads" href="/apps/stats/month/omziff.en">Past 30 days</a></td><td class="dlnb dltd">0 </td><td class="dlnb" title="+131"> <img style="float:right;margin:4px 2px 4px 2px;width:8px;height:6px;" src="/apps/images/arrow-up.gif" title="+131"/></td></tr>
+	<tr style="height:20px;"><td class="dlth"><a target="_top" title="View this application into the top downloads" href="/apps/stats/total/omziff.en">Total</a></td><td class="dlnb dltd">0 </td><td class="dlnb" title="+167"> <img style="float:right;margin:4px 2px 4px 2px;width:8px;height:6px;" src="/apps/images/arrow-up.gif" title="+167"/></td></tr>
+</table>
+
+</div>
+</div>
+			<div class="infohead">Information about the application </div>
+
+			    <div class="info">
+				<img src="/apps/images/note.png" style="vertical-align:middle;margin-right:8px;width:13px;height:14px;"/>
+				License : Freeware			</div>    <div class="info">
+			 <img src="/apps/images/user.png" style="width:13px;height:14px;vertical-align:middle;margin:0 8px 1px 0;"/>
+			 Editor : <a title="http://www.xtort.net/xtort-software/omziff/" href="http://www.xtort.net/xtort-software/omziff/" target="_blank" style="text-decoration: underline; color:#66b;">xtort.net</a>
+			</div>    <div class="info">
+			<img src="/apps/images/pc.png" style="width:14px;height:14px;vertical-align:middle;margin:0 7px 2px 0;"/>
+			Platform : 2000/XP/Vista			 
+			</div>    <div class="info">
+				<img src="/apps/images/dwnld.png" style="width:13px;height:14px;vertical-align:middle;margin:0 8px 0 0px;"/>
+				<a title="Omziff_3.3.lks" href="//update.liberkey.com/packages/Omziff_3.3.lks" style="text-decoration: underline; color:#66b;">Offline setup</a>			</div>
+      <div>
+      <!-- script type="text/javascript">
+			var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+			document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+			</script>
+			<script type="text/javascript">
+			try {
+			var pageTracker = _gat._getTracker("UA-27453055-1");
+			pageTracker._trackPageview();
+			} catch(err) {}</script -->
+      </div>
+	
+		
+		</div>
+		
+	</div>
+
+
+</div>
+<span id="kfamsg">To install automatically <i>Omziff</i> on your LiberKey, <font color="#da580c"><b>make sure you previously activated files associations</b></font> from the "LiberKey Tools" menu.<br/><br/>You can then open the file directly to start the installation.</span>
+<script type="text/javascript">
+initAppInfo();
+screenshots = [];
+screenshots[0] = ['Omziff', '/apps/images/screenshot/omziff/omziff_01.en.png', 543, 335];
+</script>
+
+   
+   </div></div>
+
+<div id="alertinfo" style="z-index: 100;visibility: hidden;position:relative; left:58px; top:-555px; padding:0;margin:0; width:530px;height:330px; overflow:hidden;text-align:center;">
+ <div id="kfa" class="kfainfo">	
+  <img src="/apps/images/status-note.png" style="width:21px;height:21px;float:left; margin:3px 12px 0 3px;"/>
+  <img width="242" height="184" style="float: right; border: 1px solid red; margin-left:7px;" src="/apps/images/kfa-on2_en_v5.png"/>
+  <span id="kfaalert"></span>
+ </div>
+</div>
+
+  </td>
+  
+  
+ </tr>
+</table>
+
+<div id="scfullbg" style="background-color:#333;visibility:hidden;opacity:0;position:fixed;top:0;left:0;z-index:99;width:100%;height:100%;padding:0px;border: 0px;">
+</div>
+<div id="scfull" style="position:fixed;top:0;left:0;z-index:99;width:100%;height:100%;text-align:center;visibility:hidden;opacity:0;cursor:pointer;">
+ <div id="scimgdiv" style="position:relative;cursor: pointer;top:50%;padding:2px 0px 10px 0px;background-color: #fff;border: 2px solid #A21A21;left:50%;visibility:inherit;opacity:1;">
+<span id="scimcont">
+  <img id="scimg" onclick="hideScreenShot()" style="margin:0;" src="/" />
+</span>
+  <div id="scload" onclick="hideScreenShot()" style="position:absolute;left:50%;top:50%;width:40px;height:40px;margin-left:-20px;margin-top:-20px;border:1px solid #A21A21;background-color:#fff;visibility:hidden;">
+   <img id="scloadim" src="/apps/images/lbk_loading3.gif" style="margin:3px;width:32px;height:32px;"/>
+  </div>
+  <div id="sctools" style="padding:0;margin:0;border:0;">
+
+   <div id="scctl" style="float:right;width:90px;height:20px;border:0;margin:2px 4px 1px 1px;background-color:#414141;padding-top:0px;">
+    <img id="imgprev" onclick="showScreenPrev()" src="/apps/images/prev.png" style="width:20px;height:20px;float:left;margin-left:4px;margin-top:0px;"/>
+    <img id="imgnext" onclick="showScreenNext()" src="/apps/images/next.png" style="width:20px;height:20px;float:right;margin-right:4px;margin-top:0px;"/>
+    <div id="scnum" style="color:#fff;padding-top:3px;font-weight:bold;font-size:12px;text-align:center;width:100%;">? / ?</div>
+   </div>
+   <div id="sctxt" style="margin:2px 1px 1px 1px;padding-top:3px;font-size:14px;font-weight:bold;color:#fff;background-color:#414141;height:21px"></div>
+  </div>
+ </div>
+
+</div>
+</div>
+
+
+<script>
+$('scfull').setStyles('opacity', 0);
+$('scfull').addEvent('click', function(event){
+	if(event.target.get('id') == 'scfull')
+		hideScreenShot();
+});
+
+$('imgprev').set('title', 'Show previous picture');
+$('imgnext').set('title', 'Show next picture');
+
+window.addEvent('domready', function() { 
+	var links = $(document.body).getElements('a');//.applink');
+	links.addEvents({
+		'click': function(){
+			Cookie.write("lbk_cat_tree_scroll", $(document.getElementById('treeview')).getScroll().y, {path:'/'});
+		}
+	});
+
+});
+</script>
+
+</div>															</div>
+						</td>
+					</tr>
+				</table>
+			</div>
+			<div id="hdiv"></div>
+			<div class="clr" id="section3">
+				<table class="sections" cellspacing="0" cellpadding="0">
+					<tr valign="top">
+						<td class="section w99">
+		<div class="moduletable">
+					<div style="font-size: x-small; color: #5e5e5e;" align="center">
+<div><a href="/en/about-compagny.html">About: Captel SARL</a> | <a href="/en/legal-disclaimer.html">Legal Disclaimer - Privacy Policy</a></div>
+</div>		</div>
+	
+						</td>
+					</tr>
+				</table>
+			</div>
+			<div id="footer" class="clr">
+				<div class="rk-1">
+					<div class="rk-2">
+						<div id="the-footer">
+							<a href="//www.liberkey.com/" title="LiberKey - Portable Applications" class="nounder"><img src="/images/blank.png" style="border:0;" alt="LiberKey.com" id="rocket" /></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+			</body>
+	</html>

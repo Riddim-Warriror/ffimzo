@@ -1,0 +1,13 @@
+[package]
+name = "ffimzo-pgp"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Manual PGP paste tool for ffimzo: encrypt/decrypt pasted text with ASCII-armored keys (no network, no mail)"
+
+[dependencies]
+pgp.workspace = true
+rand.workspace = true
+zeroize.workspace = true

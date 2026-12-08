@@ -1,0 +1,9 @@
+# exact file, byte size and SHA-256 of every embedded face
+7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9    109428  crates/ffimzo-gui/assets/fonts/BarlowCondensed-SemiBold.ttf
+40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82    411640  crates/ffimzo-gui/assets/fonts/Inter-Regular.ttf
+a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f    273900  crates/ffimzo-gui/assets/fonts/JetBrainsMono-Regular.ttf
+
+# licence texts
+186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f  crates/ffimzo-gui/assets/fonts/OFL-BarlowCondensed.txt
+262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a  crates/ffimzo-gui/assets/fonts/OFL-Inter.txt
+30f0c136e3c88e422d0791acd97238870f9054a9729bc34cf2ff0d4ed8cac4ad  crates/ffimzo-gui/assets/fonts/OFL-JetBrainsMono.txt

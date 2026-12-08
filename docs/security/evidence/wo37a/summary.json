@@ -1,0 +1,76 @@
+{
+  "work_order": "37a",
+  "title": "cleanup threat model and safety contract (design only, no deletion code)",
+  "time_utc": "2026-11-09T13:41:18+00:00",
+  "branch": "master",
+  "base_commit": "cafcdbfb372274a3083180d386e136f920de398b",
+  "toolchain": {
+    "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "clippy": "clippy 0.1.99 (58cf8f9c35 2026-10-13)",
+    "strace": "strace -- version 6.13",
+    "sysroot": "<home>/.rustup/toolchains/stable-aarch64-unknown-linux-gnu",
+    "workspace_declared_rust_version": "1.89",
+    "note": "SECURITY.md records 1.99.1 as the exercised toolchain; the /usr/bin 1.85.1 cannot build this tree and was not used."
+  },
+  "platform": "Linux aarch64 (Raspberry Pi), kernel 6.18.33+rpt-rpi-v8; Windows is cross-compiled only and never executed",
+  "artifacts": {
+    "contract_doc": {
+      "path": "docs/cleanup-safety-contract.md",
+      "sha256": "e6756418feb5a94df233b41517c58eecb832f8ab414988f88cf5c54bb3d2b8c9",
+      "size_bytes": 25765
+    },
+    "contract_module": {
+      "path": "crates/ffimzo-files/src/cleanup.rs",
+      "sha256": "7ec746bc15d330ec591320b8880da0b4f1b7ccfdb316bfdb744c4082872abd77",
+      "size_bytes": 21235,
+      "property": "design only, fail-closed: scan/apply/restore/purge return Err(Unimplemented); read-only policy is implemented"
+    },
+    "acceptance_suite": {
+      "path": "crates/ffimzo-files/tests/cleanup.rs",
+      "sha256": "436dca6761294f74c730d30f0a78734ad67878cc0edafde83f0e650580195a51",
+      "size_bytes": 37205,
+      "tests_total": 25,
+      "tests_live": 11,
+      "tests_ignored_blocked": 14
+    }
+  },
+  "gates": {
+    "cargo-test": "251 passed, 0 failed, 17 ignored (workspace)",
+    "cargo-test-ignored": "17 passed, 0 failed",
+    "cargo-fmt": "exit 0",
+    "cargo-clippy": "exit 0 (-D warnings, workspace all-targets)",
+    "cargo-test-cleanup": "11 passed, 0 failed, 14 ignored",
+    "cargo-test-cleanup-ignored": "14 passed, 0 failed (each asserts fail-closed + tree unchanged)"
+  },
+  "invariant": "For a supported filesystem and a quiescent, caller-owned namespace, mutation touches only exactly-approved candidate entries strictly beneath the held declared root; the root itself and every unrelated entry remain unchanged. Hostile concurrent renames are EXCLUDED, so the destructive scope is BLOCKED until an enforceable isolation model exists (a warning is not that model).",
+  "windows_decision": "On Windows the feature ships LIST-ONLY (startup manager reads/displays entries; no disable/remove). Cache cleaning and trash emptying are not shipped on Windows in this programme. No Windows mutation is designed, because it cannot be executed or tested on this host. Follows the shred fail-closed precedent (shred_portable.rs).",
+  "rejected_packages": [
+    "registry cleaner",
+    "driver / software / application updater",
+    "free-space / MFT wipe",
+    "RAM booster / health score / one-click speedup / 'issues fixed' totals",
+    "duplicate finder with auto-delete",
+    "privileged package-manager cache deletion (/var is protected)",
+    "Windows startup mutation",
+    "Windows cache cleaning / Recycle Bin emptying"
+  ],
+  "deferred_read_only": [
+    "disk usage / large-file inventory",
+    "logs / crash reports / thumbnails",
+    "package-manager cache reporting",
+    "startup inventory"
+  ],
+  "positive_controls": [
+    "identity_snapshot_compares_inode_not_existence (live): the snapshot detects create-then-delete and an inode replacement",
+    "c1_strace_harness_positive_control (blocked/SKIP-able): the strace harness observes a deliberate create"
+  ],
+  "not_verified": [
+    "No end-to-end scan or traversal: WO37b does not exist, so no dry-run or walk has been exercised.",
+    "No destructive operation was run: WO37c does not exist. A green --ignored run proves fail-closed only, NOT verified safety.",
+    "No real mount refusal: only the fstatfs type-code policy is tested; a real nested/bind mount needs a disposable sandbox and WO37c.",
+    "No Windows execution: every Windows statement is a policy decision, never a verified behaviour.",
+    "The gdb-held in-deletion race (swap the parent while the process is held at unlinkat) is recorded as BLOCKED, not written.",
+    "Quarantine restore/purge, cross-device refusal, disk-full, cancellation and process-kill reconciliation are BLOCKED on WO37c."
+  ]
+}

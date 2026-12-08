@@ -1,0 +1,26 @@
+# FAILING-BEFORE: Ctrl+Enter ran the destructive action while the confirmation dialog was open (defect 2)
+# Reproduced 2026-11-10 by temporarily reverting the fix in crates/ffimzo-gui/src/app.rs confirm_ui
+# (the fixed form is in the committed tree; this file is the reverted-fix run).
+# Command: cargo test -p ffimzo-gui --lib ctrl_enter_does_not_run -- --nocapture
+
+   Compiling ffimzo-gui v0.1.0 (<repo>/crates/ffimzo-gui)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 57.97s
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_gui-03d7a4e747054cae)
+
+running 1 test
+
+thread 'app::tests::ctrl_enter_does_not_run_the_destructive_action_while_the_confirmation_is_open' (606048) panicked at crates/ffimzo-gui/src/app.rs:3741:9:
+Ctrl+Enter must not run the destructive action while the dialog is open
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test app::tests::ctrl_enter_does_not_run_the_destructive_action_while_the_confirmation_is_open ... FAILED
+
+failures:
+
+failures:
+    app::tests::ctrl_enter_does_not_run_the_destructive_action_while_the_confirmation_is_open
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 57 filtered out; finished in 0.13s
+
+error: test failed, to rerun pass `-p ffimzo-gui --lib`
+
+EXIT=101

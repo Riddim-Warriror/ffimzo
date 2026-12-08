@@ -1,0 +1,26 @@
+$ python3 scripts/verify_capture_guard.py
+FAIL surface-check <repo>/target/wo23-tmp/capture-guard-2ausohfk/desktop.ppm: theme=dark modal=(38, 38, 38) frac=0.265 bottom-right=(30, 17, 9) (want (27, 27, 27) +/-2, frac>=0.80); 1920x1080
+# built a real container at <repo>/target/gui-capture/run.91v7Iq/evidence/containers/c.omziff (password in <repo>/target/gui-capture/run.91v7Iq/evidence/pw.txt)
+# skipping dark_encrypt (not in SHOTS)
+# skipping dark_decrypt (not in SHOTS)
+# skipping dark_genpass (not in SHOTS)
+# skipping dark_shredder (not in SHOTS)
+# skipping dark_settings (not in SHOTS)
+# launching GUI for dark_splitmerge (--pane splitmerge --theme dark)
+FAIL dark_splitmerge: the grab is not the omziff window after 2 attempts
+     last: FAIL surface-check <repo>/target/gui-capture/run.91v7Iq/dark_splitmerge.ppm: theme=dark modal=(38, 38, 38) frac=0.265 bottom-right=(30, 17, 9) (want (27, 27, 27) +/-2, frac>=0.80); 1920x1080
+     (refusing to publish a screenshot of the wrong surface)
+# skipping light_encrypt (not in SHOTS)
+# skipping light_genpass (not in SHOTS)
+# skipping light_settings (not in SHOTS)
+# skipping light_splitmerge (not in SHOTS)
+# skipping dark_hash_progress (not in SHOTS)
+# skipping light_hash_progress (not in SHOTS)
+# skipping light_settings_recent (not in SHOTS)
+# skipping dark_decrypt_error (not in SHOTS)
+# skipping light_decrypt_error (not in SHOTS)
+
+CAPTURE FAIL
+
+CAPTURE_EXIT_CODE=1 (expected 1)
+REGRESSION PASS: wrong surface rejected; no PNG published

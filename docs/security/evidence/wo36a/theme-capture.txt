@@ -1,0 +1,32 @@
+# Per-theme capture attempt on the headless labwc output NOOP-1 (1920x1080)
+# Command: OUT=docs/security/evidence/wo36a SHOTS='dark_settings light_settings' bash scripts/gui_capture.sh
+# FFIMZO_GUI_SETTINGS=<home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo36a-gui/settings.conf (so the run does not touch the user's config)
+
+# built a real container at <repo>/target/gui-capture/run.B5XCDn/evidence/containers/c.ffimzo (password in <repo>/target/gui-capture/run.B5XCDn/evidence/pw.txt)
+# skipping dark_encrypt (not in SHOTS)
+# skipping dark_decrypt (not in SHOTS)
+# skipping dark_genpass (not in SHOTS)
+# skipping dark_shredder (not in SHOTS)
+# launching GUI for dark_settings (--pane settings --theme dark)
+FAIL dark_settings: the grab is not the ffimzo window after 12 attempts
+     last: FAIL surface-check <repo>/target/gui-capture/run.B5XCDn/dark_settings.ppm: theme=dark modal=(0, 0, 242) frac=0.889 bottom-right=(0, 0, 242) (want (27, 27, 27) +/-2, frac>=0.80); 1920x1080
+     (refusing to publish a screenshot of the wrong surface)
+# skipping dark_splitmerge (not in SHOTS)
+# skipping dark_utilities (not in SHOTS)
+# skipping light_encrypt (not in SHOTS)
+# skipping light_genpass (not in SHOTS)
+# launching GUI for light_settings (--pane settings --theme light)
+FAIL light_settings: the grab is not the ffimzo window after 12 attempts
+     last: FAIL surface-check <repo>/target/gui-capture/run.B5XCDn/light_settings.ppm: theme=light modal=(242, 242, 242) frac=0.892 bottom-right=(242, 242, 242) (want (248, 248, 248) +/-2, frac>=0.80); 1920x1080
+     (refusing to publish a screenshot of the wrong surface)
+# skipping light_splitmerge (not in SHOTS)
+# skipping light_utilities (not in SHOTS)
+# skipping dark_hash_progress (not in SHOTS)
+# skipping light_hash_progress (not in SHOTS)
+# skipping light_settings_recent (not in SHOTS)
+# skipping dark_decrypt_error (not in SHOTS)
+# skipping light_decrypt_error (not in SHOTS)
+
+CAPTURE FAIL
+
+EXIT=1

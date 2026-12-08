@@ -1,0 +1,18 @@
+Command: .venv/bin/python scripts/inspect_static.py vendor/omziff/original/Omziff.exe
+{
+  "e_lfanew": "0x100",
+  "optional_magic": "0x10b",
+  "security_directory_file_offset": "0x198",
+  "certificate_file_offset": 0,
+  "certificate_size": 0,
+  "certificate_table_absent": true,
+  "note": "Zero directory establishes no embedded Authenticode certificate table, not trustworthiness or absence of external catalog signing.",
+  "timestamp_raw": 708992537,
+  "timestamp_utc": "1992-06-19T22:22:17+00:00",
+  "linker_version": "2.25",
+  "overlay_start": null,
+  "rich_header": "None",
+  "parse_warnings": [
+    "Imported symbols contain entries typical of packed executables."
+  ]
+}

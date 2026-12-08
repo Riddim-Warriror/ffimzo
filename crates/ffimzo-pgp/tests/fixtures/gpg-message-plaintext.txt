@@ -1,0 +1,3 @@
+Fixture message from GnuPG.
+Second line, CRLF ending.
+Third line, LF.

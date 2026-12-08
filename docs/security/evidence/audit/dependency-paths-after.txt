@@ -1,0 +1,23 @@
+zbus_xml v5.2.1
+├── zbus-lockstep v0.5.2
+│   ├── atspi-common v0.9.0
+│   │   ├── accesskit_atspi_common v0.12.0
+│   │   │   └── accesskit_unix v0.15.0
+│   │   │       └── accesskit_winit v0.27.0
+│   │   │           └── egui-winit v0.32.3
+│   │   │               └── eframe v0.32.3
+│   │   │                   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+│   │   ├── atspi v0.25.0
+│   │   │   └── accesskit_unix v0.15.0 (*)
+│   │   ├── atspi-connection v0.9.0
+│   │   │   └── atspi v0.25.0 (*)
+│   │   └── atspi-proxies v0.9.0
+│   │       ├── atspi v0.25.0 (*)
+│   │       └── atspi-connection v0.9.0 (*)
+│   └── zbus-lockstep-macros v0.5.2 (proc-macro)
+│       └── atspi-common v0.9.0 (*)
+└── zbus-lockstep-macros v0.5.2 (proc-macro) (*)
+error: failed to download `wasip2 v1.0.1+wasi-0.2.4`
+
+Caused by:
+  attempting to make an HTTP request, but --offline was specified

@@ -1,0 +1,27 @@
+$ target/debug/omziff shred --help
+Delete files/directories, optionally overwriting logical bytes (NOT SSD sanitisation)
+
+Usage: omziff shred [OPTIONS] --allowed-root <DIR> <TARGETS>...
+
+Arguments:
+  <TARGETS>...  File/directory selections (batch); duplicate/overlapping selections refused
+
+Options:
+      --allowed-root <DIR>  Explicit safety boundary; targets must be strictly below this directory
+      --deny <PATH>         Additional subtree to deny (repeatable); built-in system deny list cannot be disabled
+      --dry-run             Report exact planned file actions without modifying/deleting them
+      --yes                 Explicitly confirm irreversible deletion (never inferred from stdin)
+      --recursive           Select directory contents recursively; refuse entire selection if any link/unsafe object occurs
+      --overwrite           Best-effort logical overwrite before unlink (only ext2/3/4 or XFS)
+      --passes <PASSES>     Random passes (1..=32 resource cap); ONE by default, not a sanitisation rating [default: 1]
+      --verify              Read back the entire logical file after every synced overwrite pass
+      --truncate            Truncate to zero and fsync after overwrite/verification, before unlink
+  -h, --help                Print help
+
+Normal deletion is the default mode; --overwrite opts into best-effort logical overwriting. The overwrite default is ONE random pass: multiple passes are not a security property on modern media. SSD/flash wear levelling, remapping, snapshots and backups can retain data; verification is logical read-back, NOT physical erasure. Prefer full-disk encryption, cryptographic erasure and device-level sanitisation (NIST SP 800-88 Rev. 2).
+
+Safety: Linux openat2 required; links, hard links, special files, mount crossings, network/FUSE/unknown filesystems refused. Whole selected subtree preflighted before writes. Never use on a concurrently modified tree. Windows guards are written but unbuilt/untested; non-Linux destructive execution is disabled. See SECURITY.md for exact policy and residual races.
+
+stdout: schema-1 JSONL operation log; stderr: caveat and summary. Redirect stdout to a PRIVATE log OUTSIDE the allowed root (paths may be sensitive). No log file is created by the program. Dry-run does not change selected file contents or metadata. Directory enumeration requires O_NOATIME ownership/capability, otherwise it fails closed. A plan is not a promise of future I/O success. Exit 1 for any deletion refusal/error; no interactive prompt.
+
+EXIT_CODE=0

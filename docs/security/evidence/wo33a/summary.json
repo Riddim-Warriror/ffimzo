@@ -1,0 +1,88 @@
+{
+  "work_order": "33a",
+  "title": "theme foundation: tokens, dark + light, contrast gates, embedded OFL fonts",
+  "commit": "2c3353b90c3fa7aa4926800d7e14d02bde121798",
+  "tree_at_gate_run": "10 changed paths (uncommitted 33a work) on top of 2c3353b",
+  "toolchain": {
+    "cargo": "1.99.1",
+    "rustc": "1.99.1",
+    "path": "<home>/.cargo/bin",
+    "note": "rustup toolchain pinned off the system PATH; no global PATH change"
+  },
+  "host": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "kernel": "6.18.33+rpt-rpi-v8",
+    "arch": "aarch64"
+  },
+  "gates": {
+    "cargo fmt --all -- --check": 0,
+    "cargo clippy --workspace --all-targets -- -D warnings": 0,
+    "cargo test --workspace": 0,
+    "cargo test --workspace -- --ignored": 0,
+    "cargo build --locked --offline -p ffimzo-cli": 0,
+    "cargo build --locked --offline --release -p ffimzo-cli": 0,
+    "cargo build --locked --offline -p ffimzo-gui": 0,
+    "cargo audit": 127
+  },
+  "test_totals": {
+    "passed": 269,
+    "failed": 0,
+    "ignored": 17,
+    "ignored_run_passed": 17
+  },
+  "contrast_table": {
+    "rows": 86,
+    "file": "contrast-table.json",
+    "note": "machine-readable, emitted by the gate itself via FFIMZO_CONTRAST_TABLE"
+  },
+  "fonts_embedded": [
+    {
+      "sha256": "7b619d14bc2327509a9ef32b0890f709626f7ecc9ff61191c2a4314c5499d2d9",
+      "bytes": 109428,
+      "path": "crates/ffimzo-gui/assets/fonts/BarlowCondensed-SemiBold.ttf"
+    },
+    {
+      "sha256": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+      "bytes": 411640,
+      "path": "crates/ffimzo-gui/assets/fonts/Inter-Regular.ttf"
+    },
+    {
+      "sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f",
+      "bytes": 273900,
+      "path": "crates/ffimzo-gui/assets/fonts/JetBrainsMono-Regular.ttf"
+    }
+  ],
+  "captures": {
+    "method": "headless wlroots output NOOP-1, grim; app launched with FFIMZO_GUI_THEME=dark|light on target/debug/ffimzo-gui",
+    "files": [
+      "capture-dark-window.png",
+      "capture-light-window.png"
+    ],
+    "uncropped": [
+      "capture-dark.png",
+      "capture-light.png"
+    ],
+    "limit": "window capture only; no interaction was driven (no input injection on the headless seat), so these prove rendering, not navigation"
+  },
+  "negative_control": {
+    "file": "negative-control-prefix-evidence.txt",
+    "what": "the real pre-fix output of this order's own gate: 2 of 11 failed \u2014 no_raw_colour_outside_the_token_module tripped on a doc comment naming the banned token, and only_the_three_embedded_fonts_are_present found 0 of 3 fonts because the file walk skipped binary files",
+    "fixed_in": "gate helpers strip_comments() and collect_font_files(); both defects were in the gate, not the app"
+  },
+  "non_goals_state": [
+    "no Windows work of any kind",
+    "no Electron or second UI toolkit",
+    "no new user-facing features, no crypto/CLI/format change",
+    "no live fetch of any design value"
+  ],
+  "known_gaps": [
+    "cargo-audit is not installed on this host; no advisory scan was run for this order (EXIT=127 recorded, not a pass)",
+    "the headless compositor has no input seat: theme cycling by keyboard/pointer was not exercised in the capture",
+    "the dark capture shows the brand blue ground with paper text; surface-ladder separation between panes is minimal and is left for the WO36a/33b pass"
+  ],
+  "amendments_followed": [
+    "Amendment 3.1 (Windows pinned)",
+    "Amendment 3.2 (eframe/egui 0.32.3, no Electron)",
+    "Amendment 3.3 (Hermes desktop as theme and layout model)"
+  ]
+}

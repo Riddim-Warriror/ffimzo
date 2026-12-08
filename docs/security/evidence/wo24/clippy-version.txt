@@ -1,0 +1,4 @@
+$ cargo clippy --version
+clippy 0.1.99 (58cf8f9c35 2026-10-13)
+
+EXIT_CODE=0

@@ -1,0 +1,42 @@
+$ cargo test -p ffimzo-gui --lib logic::tests -- --nocapture --test-threads=1
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.55s
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_gui-03d7a4e747054cae)
+
+running 31 tests
+test logic::tests::a_batch_with_failures_is_not_ok_and_a_stop_is_reported_from_the_counts ... ok
+test logic::tests::append_verify_and_extract_through_the_worker_bodies ... ok
+test logic::tests::cancel_leaves_no_output ... ok
+test logic::tests::cancel_reader_counts_bytes_and_stops_on_cancel ... ok
+test logic::tests::cancelled_append_leaves_the_target_untouched ... ok
+test logic::tests::cancelled_merge_leaves_no_output ... ok
+test logic::tests::cancelled_outcome_is_recorded_as_cancelled ... ok
+test logic::tests::cancelled_outcomes_only_claim_no_output_for_the_atomic_operations ... ok
+test logic::tests::confirm_plan_fingerprint_tracks_the_plan ... ok
+test logic::tests::decoy_write_refuses_without_the_confirmation_box ... ok
+test logic::tests::display_path_is_lossy_and_is_never_parsed_back ... ok
+test logic::tests::empty_password_is_refused_like_the_cli ... ok
+test logic::tests::encrypt_then_decrypt_round_trips_through_the_worker_bodies ... ok
+test logic::tests::every_operation_has_a_cancellability_row_and_a_stated_boundary ... ok
+test logic::tests::global_shortcuts_follow_focus ... ok
+test logic::tests::hash_matches_the_core_and_reports_a_digest ... ok
+test logic::tests::outcome_classes_route_red_only_to_real_failures ... ok
+test logic::tests::output_preview_states_the_destination_and_the_existing_file ... ok
+test logic::tests::parse_part_size_understands_binary_suffixes ... ok
+test logic::tests::path_input_refuses_multiline_and_control_characters_with_an_explanation ... ok
+test logic::tests::pick_purpose_accepts_only_its_kind ... ok
+test logic::tests::primary_target_covers_every_pane_and_follows_the_sub_task ... ok
+test logic::tests::progress_fraction_is_none_until_a_total_is_known ... ok
+test logic::tests::randbytes_stops_between_files_and_names_what_was_written ... ok
+test logic::tests::randbytes_writes_the_encoded_length_and_refuses_to_clobber ... ok
+test logic::tests::recent_ops_are_newest_first_bounded_and_secret_free ... ok
+test logic::tests::shred_stops_between_files_and_reports_what_is_on_disk ... ok
+test logic::tests::split_then_merge_round_trips_through_the_worker_bodies ... ok
+test logic::tests::system_theme_detection_never_panics_and_describes_itself ... ok
+test logic::tests::theme_resolution_and_fallback ... ok
+test logic::tests::wrong_password_reports_the_real_error_and_writes_nothing ... ok
+
+test result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 27 filtered out; finished in 1.05s
+
+
+EXIT=0

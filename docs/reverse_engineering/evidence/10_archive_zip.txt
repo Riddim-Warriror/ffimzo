@@ -1,0 +1,213 @@
+UTC 2026-11-03T22:36:58.329662+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/10_archive_zip.headers', '-o', '<repo>/vendor/omziff/research/10_archive_zip.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/web/20190408170932id_/http://www.xtort.net/apps/omziff.zip']
+exit_code=0
+
+http_code=404
+effective_url=https://web.archive.org/web/20161205062849id_/http://xtort.net/apps/omziff.zip
+content_type=text/html; charset=UTF-8
+size_download=5341
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+100  5341    0  5341    0     0   4933      0 --:--:--  0:00:01 --:--:--  4933
+
+HEADERS:
+HTTP/2 302 
+server: nginx
+date: Tue, 03 Nov 2026 22:36:57 GMT
+content-type: text/plain; charset=utf-8
+content-length: 0
+x-archive-redirect-reason: found capture at 20161205062849
+location: https://web.archive.org/web/20161205062849id_/http://xtort.net/apps/omziff.zip
+server-timing: captures_list;dur=0.729062, exclusion.robots;dur=0.060759, exclusion.robots.policy;dur=0.045197, esindex;dur=0.010345, cdx.remote;dur=33.068414, LoadShardBlock;dur=242.078876, PetaboxLoader3.datanode;dur=110.213357, PetaboxLoader3.resolve;dur=64.612180
+x-app-server: wwwb-app249-dc8
+x-ts: 302
+x-tr: 346
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=5
+set-cookie: wb-p-SERVER=wwwb-app249; path=/
+x-rl: 0
+x-na: 0
+x-page-cache: BYPASS
+server-timing: BYPASS
+x-nid: COMCAST-7922
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+x-location: mp4
+
+HTTP/2 404 
+server: nginx
+date: Tue, 03 Nov 2026 22:36:58 GMT
+content-type: text/html; charset=UTF-8
+x-archive-orig-date: Mon, 05 Dec 2016 06:28:49 GMT
+x-archive-orig-server: Apache
+x-archive-orig-x-pingback: http://xtort.net/freeware/xmlrpc.php
+x-archive-orig-expires: Wed, 11 Jan 1984 05:00:00 GMT
+x-archive-orig-cache-control: no-cache, must-revalidate, max-age=0
+x-archive-orig-pragma: no-cache
+x-archive-orig-last-modified: Mon, 05 Dec 2016 06:28:49 GMT
+x-archive-orig-vary: Accept-Encoding,User-Agent
+x-archive-orig-connection: close
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Mon, 05 Dec 2016 06:28:49 GMT
+link: <http://xtort.net/apps/omziff.zip>; rel="original", <https://web.archive.org/web/timemap/link/http://xtort.net/apps/omziff.zip>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://xtort.net/apps/omziff.zip>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: WIDE-20161205045237-crawl804/WIDE-20161205060512-03110.warc.gz
+server-timing: captures_list;dur=0.424783, exclusion.robots;dur=0.041248, exclusion.robots.policy;dur=0.026990, esindex;dur=0.007718, cdx.remote;dur=9.601597, LoadShardBlock;dur=197.428993, PetaboxLoader3.datanode;dur=103.427320, PetaboxLoader3.resolve;dur=145.351475, load_resource;dur=126.548917
+x-app-server: wwwb-app266-dc8
+x-ts: 404
+x-tr: 353
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=1
+set-cookie: wb-p-SERVER=wwwb-app266; path=/
+cache-control: private
+x-rl: 0
+x-na: 0
+x-page-cache: BYPASS
+x-nid: COMCAST-7922
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+
+
+sha256=80e8e4061bb1d45ed0e1e058332ae2cda420ca47fad007eb5581c38d67991f15
+BODY (text only; binary preserved at vendor/omziff/research/10_archive_zip.body):
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head profile="http://gmpg.org/xfn/11">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<title>Nothing found for  Apps Omziff Zip</title> 
+
+<link rel="stylesheet" href="http://xtort.net/freeware/wp-content/themes/whiteasmilk/style.css" type="text/css" media="screen" />
+
+<link rel="alternate" type="application/rss+xml" title="xtort.net RSS Feed" href="http://xtort.net/feed/" />
+<link rel="pingback" href="http://xtort.net/freeware/xmlrpc.php" />
+<link rel="shortcut icon" href="http://www.xtort.net/favicon.ico">
+<link rel='stylesheet' id='contact-form-7-css'  href='http://xtort.net/freeware/wp-content/plugins/contact-form-7/styles.css?ver=2.4.2' type='text/css' media='all' />
+<script type='text/javascript' src='http://xtort.net/freeware/wp-includes/js/jquery/jquery.js?ver=1.3.2'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://xtort.net/freeware/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://xtort.net/freeware/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='xtort.net' href='http://xtort.net' />
+<meta name="generator" content="WordPress 2.8.6" />
+
+<!-- all in one seo pack 1.4.6.15 [300,350] -->
+<!-- /all in one seo pack -->
+<script type="text/javascript">
+//<![CDATA[
+var _wpcf7 = { cached: 1 };
+//]]>
+</script>
+</head>
+<body>
+<div id="page">
+
+<div id="header">
+	<div id="headerimg">
+			<h1><a href="http://xtort.net/">xtort.net</a></h1>
+		<div class="description">freeware. for the masses.</div>
+	</div>
+</div>
+<hr />
+
+	<div id="content" class="narrowcolumn">
+
+		<h2 class="center">Error 404 - Not Found</h2>
+
+	</div>
+
+	<div id="sidebar">
+		<ul>
+						
+<br>
+
+<li>
+				<!-- SiteSearch Google -->
+
+<!-- SiteSearch Google -->
+			</li>
+
+
+			<li id="pagenav"><h2>freeware index</h2><ul><li class="page_item"><a href="http://xtort.net/communication/" title="communication">communication</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/portable-software/" title="free portable software">free portable software</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/graphics-freeware/" title="graphics freeware">graphics freeware</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/home-education/" title="home &amp; education">home &#038; education</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/internet-network/" title="internet &amp; network">internet &#038; network</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/multimedia/" title="multimedia">multimedia</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/office-and-productivity/" title="office and productivity">office and productivity</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/privacy-security/" title="privacy &amp; security">privacy &#038; security</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/programming-tools/" title="programming tools">programming tools</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/system-utilities/" title="system utilities">system utilities</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/text-editors/" title="text editors">text editors</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/xtort-software/" title="xtort.net software">xtort.net software</a>
+</li>
+</ul></li>
+
+			<!--/ <li class="categories"><h2>Categories</h2><ul><li>No categories</li></ul></li> -->
+
+			<!--/ <p><a href="http://www.mozy.com/home?ref=3f9a896b&kbid=19939&m=24&i=97"><img border="0" src="http://affiliates.mozy.com/b.aspx?id=19939&mm=24&img=Mozy-Sleep-125x125.gif"/></a></p>
+		<p><a href="http://www.bluehost.com/track/xtort_net"><img src="http://xtort.net/freeware/wp-content/themes/whiteasmilk/images/bh_125x400_03.gif" width="125" height="400" alt="xtort.net unlimited web hosting" title="xtort.net unlimited web hosting" /></a></p> -->
+					</ul>
+	</div>
+
+
+
+<hr />
+<div id="footer">
+
+	<div align="center">
+		
+		<!-- <a href="http://www.xtort.net/sitemap/" title="sitemap">sitemap</a>&nbsp;|&nbsp; -->
+		<a href="http://xtort.net/contact/" title="contact">contact</a>&nbsp;|&nbsp;
+		<a href="http://www.xtort.net/causes/" title="donate">good causes</a>&nbsp;|&nbsp;
+		<a href="http://xtort.net/privacy-policy/" title="privacy-policy">privacy policy</a>&nbsp;|&nbsp;
+		&copy;	<a href="http://www.xtort.net">xtort.net</a>&nbsp;&nbsp;
+		<a href="http://oldschooltrainer.com/" title="old school trainer">old school trainer</a>&nbsp;|&nbsp;
+		<!-- ADDFREESTATS.COM AUTOCODE V4.0 -->
+<script type="text/javascript">
+<!--
+var AFS_Account="00605525";
+var AFS_Tracker="auto";
+var AFS_Server="www6";
+var AFS_Page="DetectName";
+var AFS_Url="DetectUrl";
+// -->
+</script>
+<script type="text/javascript" src="http://www6.addfreestats.com/cgi-bin/afstrack.cgi?usr=00605525">
+</script>
+<noscript>
+<a href="http://www.addfreestats.com" >
+<img src="http://www6.addfreestats.com/cgi-bin/connect.cgi?usr=00605525Pauto" border=0 title="AddFreeStats.com Free Web Stats!"></a>
+</noscript>
+<!-- ENDADDFREESTATS.COM AUTOCODE V4.0  -->
+</div>
+<p>&nbsp;</p>
+		
+		<p>&nbsp;</p>
+</div>
+</div>
+
+		<p>&nbsp;</p>
+
+		<!-- 394 queries. 0.239 seconds. -->
+	</p>
+</div>
+</div>
+		
+</body>
+</html>

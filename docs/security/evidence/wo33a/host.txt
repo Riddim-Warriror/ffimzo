@@ -1,0 +1,6 @@
+date: 2026-11-09T15:06:33+00:00
+host: Linux 6.18.33+rpt-rpi-v8 aarch64
+os: Debian GNU/Linux 13 (trixie)
+display: WAYLAND_DISPLAY=wayland-0 DISPLAY=<unset>
+commit: 2c3353b90c3fa7aa4926800d7e14d02bde121798
+tree: 17 changed paths at start

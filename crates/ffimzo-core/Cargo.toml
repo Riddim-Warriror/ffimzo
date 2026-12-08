@@ -1,0 +1,11 @@
+[package]
+name = "ffimzo-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "Shared types for ffimzo: format/algorithm IDs, container header, errors"
+
+[dependencies]
+thiserror.workspace = true

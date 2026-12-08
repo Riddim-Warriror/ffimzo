@@ -1,0 +1,12 @@
+$ unzip -l <repo>/dist/omziff-0.1.0-x86_64-msvc-portable.zip
+Archive:  <repo>/dist/omziff-0.1.0-x86_64-msvc-portable.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     3656  2026-11-04 00:00   omziff-0.1.0-x86_64-msvc-portable/LICENCE-NOTICE.txt
+     5942  2026-11-04 00:00   omziff-0.1.0-x86_64-msvc-portable/README-PORTABLE.txt
+      186  2026-11-04 00:00   omziff-0.1.0-x86_64-msvc-portable/SHA256SUMS
+  1662464  2026-11-04 00:00   omziff-0.1.0-x86_64-msvc-portable/omziff-cli-x86_64-msvc.exe
+  6227968  2026-11-04 00:00   omziff-0.1.0-x86_64-msvc-portable/omziff-gui-x86_64-msvc.exe
+---------                     -------
+  7900216                     5 files
+EXIT_CODE=0

@@ -1,0 +1,322 @@
+UTC 2026-11-03T22:39:53.156510+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/45_wayback_software.headers', '-o', '<repo>/vendor/omziff/research/45_wayback_software.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/web/20190408170932id_/http://xtort.net/xtort-software/']
+exit_code=0
+
+http_code=200
+effective_url=https://web.archive.org/web/20190411173422id_/http://xtort.net/xtort-software/
+content_type=text/html; charset=UTF-8
+size_download=12941
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+100 12941    0 12941    0     0   9433      0 --:--:--  0:00:01 --:--:--  156k
+
+HEADERS:
+HTTP/2 302 
+server: nginx
+date: Tue, 03 Nov 2026 22:39:52 GMT
+content-type: text/plain; charset=utf-8
+content-length: 0
+x-archive-redirect-reason: found capture at 20190411173422
+location: https://web.archive.org/web/20190411173422id_/http://xtort.net/xtort-software/
+server-timing: captures_list;dur=0.813071, exclusion.robots;dur=0.069643, exclusion.robots.policy;dur=0.045507, esindex;dur=0.014034, cdx.remote;dur=21.752916, LoadShardBlock;dur=252.988055, PetaboxLoader3.datanode;dur=157.552790, PetaboxLoader3.resolve;dur=63.684657
+x-app-server: wwwb-app204-dc6
+x-ts: 302
+x-tr: 314
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=0
+set-cookie: wb-p-SERVER=wwwb-app204; path=/
+x-location: All
+x-as: 7922
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: COMCAST-7922
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+
+HTTP/2 200 
+server: nginx
+date: Tue, 03 Nov 2026 22:39:53 GMT
+content-type: text/html; charset=UTF-8
+x-archive-orig-date: Thu, 11 Apr 2019 17:34:20 GMT
+x-archive-orig-server: Apache/2.4.39 (cPanel) OpenSSL/1.0.2r mod_bwlimited/1.4
+x-archive-orig-x-powered-by: PHP/5.6.40
+x-archive-orig-x-pingback: http://xtort.net/freeware/xmlrpc.php
+x-archive-orig-vary: Accept-Encoding,User-Agent
+x-archive-orig-connection: close
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Thu, 11 Apr 2019 17:34:22 GMT
+link: <http://xtort.net:80/xtort-software/>; rel="original", <https://web.archive.org/web/timemap/link/http://xtort.net:80/xtort-software/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://xtort.net:80/xtort-software/>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: alexa20190412-29/52_70_20190411173420_crawl301.arc.gz
+server-timing: captures_list;dur=0.644535, exclusion.robots;dur=0.048877, exclusion.robots.policy;dur=0.035490, esindex;dur=0.010579, cdx.remote;dur=35.093049, LoadShardBlock;dur=292.878868, PetaboxLoader3.datanode;dur=135.984494, PetaboxLoader3.resolve;dur=301.245836, load_resource;dur=215.765431
+x-app-server: wwwb-app265-dc8
+x-ts: 200
+x-tr: 590
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=1
+set-cookie: wb-p-SERVER=wwwb-app265; path=/
+cache-control: private
+x-location: All
+x-as: 7922
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: COMCAST-7922
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+
+
+sha256=f6b5269470664abf13423d2c726aec52117a7d50adfec5f4bd35d055ee96aad3
+BODY (text only; binary preserved at vendor/omziff/research/45_wayback_software.body):
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head profile="http://gmpg.org/xfn/11">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<title>xtort.net software | xtort.net</title> 
+
+<link rel="stylesheet" href="http://xtort.net/freeware/wp-content/themes/whiteasmilk/style.css" type="text/css" media="screen" />
+
+<link rel="alternate" type="application/rss+xml" title="xtort.net RSS Feed" href="http://xtort.net/feed/" />
+<link rel="pingback" href="http://xtort.net/freeware/xmlrpc.php" />
+<link rel="shortcut icon" href="http://www.xtort.net/favicon.ico">
+<link rel='stylesheet' id='contact-form-7-css'  href='http://xtort.net/freeware/wp-content/plugins/contact-form-7/styles.css?ver=2.4.2' type='text/css' media='all' />
+<script type='text/javascript' src='http://xtort.net/freeware/wp-includes/js/jquery/jquery.js?ver=1.3.2'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://xtort.net/freeware/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://xtort.net/freeware/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='xtort.net' href='http://xtort.net' />
+<meta name="generator" content="WordPress 2.8.6" />
+
+<!-- all in one seo pack 1.4.6.15 [300,327] -->
+<meta name="description" content="Free software applications developed exclusively for xtort.net - XP Syspad, Omziff, Xint, Subpad, Timesentry and more" />
+<meta name="keywords" content="recover lost product key of windows/ms-office,xp syspad,xint,omziff,subpad,timesentry,delete sensitive files,file shredding utilities,destroy sensitive data,data destruction,encryption utilities,free data encryption,data encryption software,encryption freeware,file splitting utilities,password generator freeware,usb freeware" />
+<!-- /all in one seo pack -->
+<script type="text/javascript">
+//<![CDATA[
+var _wpcf7 = { cached: 1 };
+//]]>
+</script>
+</head>
+<body>
+<div id="page">
+
+<div id="header">
+	<div id="headerimg">
+			<h1><a href="http://xtort.net/">xtort.net</a></h1>
+		<div class="description">freeware. for the masses.</div>
+	</div>
+</div>
+<hr />
+
+	<div id="content" class="narrowcolumn">
+
+				<div class="post" id="post-170">
+		<h2>xtort.net software</h2>
+			<div class="entry">
+
+			<!-- begin g adbl -->
+
+
+
+<!-- end g adbl -->
+
+				<p> All of our award winning applications which you will find on these pages are freeware and will remain so, always. Hopefully you will find them useful for everday tasks such as <a href="http://www.xtort.net/xtort-software/omziff/"><b>data encryption and secure file deletion</b></a>, or to or to <a href="http://www.xtort.net/xtort-software/xpsyspad/"><b>recover lost Windows and MS Office product keys</b></a>! </p>
+<p>All applications which come with an installer will uninstall cleanly from the Add/Remove Programs utility in the control panel. Other applications, such as the completely portable USB portable applications <a href="http://www.xtort.net/xtort-software/timesentry/"><b>TimeSentry</b></a>, <a href="http://www.xtort.net/xtort-software/omziff/"><b>Omziff</b></a>, or <a href="http://www.xtort.net/xtort-software/subpad/"><b>Subpad</b></a>, for example, come in a zip format. To uninstall those ones, simply delete their directories. All xtort.net&copy; software is free of <b>limitations, adware, spyware</b></p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/omziff/"><br />
+<h4>Omziff</h4>
+<p></a> is a USB portable, simple, ultra secure file encryption software as well as a password generator, file splitter and secure file deletion software!&nbsp;<a href="http://xtort.net/images/titles/omziff.jpg"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/timesentry/"><br />
+<h4>TimeSentry</h4>
+<p></a> is a small, multi-purpose calendar and time application designed to make finding out date and time information easy and fast.&nbsp;<a href="http://xtort.net/images/titles/timesentry.gif"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/xint/"><br />
+<h4>Xint</h4>
+<p></a> is an alternative to Windows notepad, with dozens of useful and unique functions.&nbsp;<a href="http://xtort.net/images/titles/xint.jpg"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/xpsyspad/"><br />
+<h4>XP SysPad</h4>
+<p></a> recovers lost Windows &#038; MS-Office product keys, performs system monitoring, application launcher, and access to the hidden applications of Microsoft Windows XP&nbsp;<a href="http://xtort.net/images/titles/xpsyspad.gif"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/subpad/"><br />
+<h4>Subpad</h4>
+<p></a> is a lightweight notepad clone with all of the features of Windows notepad, with just a few extras added.&nbsp;<a href="http://xtort.net/images/titles/subpad.gif"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/protopad/"><br />
+<h4>Protopad</h4>
+<p></a> is a fully customizable front-end to the content management system of your choice. The source code is availible and it can be used with any server scripting language system.&nbsp;<a href="http://xtort.net/images/titles/protopad.gif"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/qjot/"><br />
+<h4>QJot</h4>
+<p></a> is a relatively small alternative rich text editor, a completely USB portable application, that saves .doc files, inserts images and more.&nbsp;<a href="http://xtort.net/images/titles/qjot.gif"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p>
+<h3><a href="http://www.xtort.net/xtort-software/path/">Path</a></h3>
+<p> is the latest re-invention of Windows Run menu, plus several extra commands missing from it, such as desktop, start menu and user-defined tools.&nbsp;<a href="http://xtort.net/images/titles/path.gif"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a>
+</p>
+<h2></h2>
+<p><a href="http://www.xtort.net/xtort-software/ultrashredder/"><br />
+<h4>UltraShredder</h4>
+<p></a> is a secure file deletion utility that shreds files by overwriting them with random characters bypassing the recycle bin.&nbsp;<a href="http://xtort.net/images/titles/ultra_screenshot.gif"><img src="http://xtort.net/images/titles/screenshot.gif" width="10" height="11" border="0" alt="screenshot"></a></p>
+
+           
+
+				
+			</div>
+		</div>
+			
+	</div>
+
+	<div id="sidebar">
+		<ul>
+						
+<br>
+
+<li>
+				<!-- SiteSearch Google -->
+
+<!-- SiteSearch Google -->
+			</li>
+
+
+			<li id="pagenav"><h2>freeware index</h2><ul><li class="page_item"><a href="http://xtort.net/communication/" title="communication">communication</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/portable-software/" title="free portable software">free portable software</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/graphics-freeware/" title="graphics freeware">graphics freeware</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/home-education/" title="home &amp; education">home &#038; education</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/internet-network/" title="internet &amp; network">internet &#038; network</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/multimedia/" title="multimedia">multimedia</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/office-and-productivity/" title="office and productivity">office and productivity</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/privacy-security/" title="privacy &amp; security">privacy &#038; security</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/programming-tools/" title="programming tools">programming tools</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/system-utilities/" title="system utilities">system utilities</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/text-editors/" title="text editors">text editors</a>
+</li>
+<li class="page_item current_page_item"><a href="http://xtort.net/xtort-software/" title="xtort.net software">xtort.net software</a>
+<ul>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/antivirus-false-positives/" title="antivirus false positives">antivirus false positives</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/awards/" title="awards">awards</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/omziff/" title="omziff">omziff</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/path/" title="path">path</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/protopad/" title="protopad">protopad</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/qjot/" title="qjot">qjot</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/subpad/" title="subpad">subpad</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/timesentry/" title="timesentry">timesentry</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/ultrashredder/" title="ultrashredder">ultrashredder</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/xint/" title="xint">xint</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/xpsyspad/" title="XP Syspad">XP Syspad</a>
+	</li>
+</ul>
+</li>
+</ul></li>
+
+			<!--/ <li class="categories"><h2>Categories</h2><ul><li>No categories</li></ul></li> -->
+
+							<li id="linkcat-2" class="linkcat"><h2>affiliated sites</h2>
+	<ul class='xoxo blogroll'>
+<li><a href="https://livesafely.org">Home Security Tips</a></li>
+<li><a href="https://anoniverse.com/67-jobs-that-pay-under-the-table/">Jobs That Pay Under the Table</a></li>
+<li><a href="https://marsham.ca/">Natural Food Brokers</a></li>
+
+	</ul>
+</li>
+
+				
+			<!--/ <p><a href="http://www.mozy.com/home?ref=3f9a896b&kbid=19939&m=24&i=97"><img border="0" src="http://affiliates.mozy.com/b.aspx?id=19939&mm=24&img=Mozy-Sleep-125x125.gif"/></a></p>
+		<p><a href="http://www.bluehost.com/track/xtort_net"><img src="http://xtort.net/freeware/wp-content/themes/whiteasmilk/images/bh_125x400_03.gif" width="125" height="400" alt="xtort.net unlimited web hosting" title="xtort.net unlimited web hosting" /></a></p> -->
+					</ul>
+	</div>
+
+<!-- analytics -->
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-9091501-5");
+pageTracker._setDomainName(".xtort.net");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+
+<hr />
+<div id="footer">
+
+	<div align="center">
+		
+		<!-- <a href="http://www.xtort.net/sitemap/" title="sitemap">sitemap</a>&nbsp;|&nbsp; -->
+		<a href="http://xtort.net/contact/" title="contact">contact</a>&nbsp;|&nbsp;
+		<a href="http://www.xtort.net/causes/" title="donate">good causes</a>&nbsp;|&nbsp;
+		<a href="http://xtort.net/privacy-policy/" title="privacy-policy">privacy policy</a>&nbsp;|&nbsp;
+		&copy;	<a href="http://www.xtort.net">xtort.net</a>&nbsp;&nbsp;
+		<a href="http://oldschooltrainer.com/" title="old school trainer">old school trainer</a>&nbsp;|&nbsp;
+		<!-- ADDFREESTATS.COM AUTOCODE V4.0 -->
+<script type="text/javascript">
+<!--
+var AFS_Account="00605525";
+var AFS_Tracker="auto";
+var AFS_Server="www6";
+var AFS_Page="DetectName";
+var AFS_Url="DetectUrl";
+// -->
+</script>
+<script type="text/javascript" src="http://www6.addfreestats.com/cgi-bin/afstrack.cgi?usr=00605525">
+</script>
+<noscript>
+<a href="http://www.addfreestats.com" >
+<img src="http://www6.addfreestats.com/cgi-bin/connect.cgi?usr=00605525Pauto" border=0 title="AddFreeStats.com Free Web Stats!"></a>
+</noscript>
+<!-- ENDADDFREESTATS.COM AUTOCODE V4.0  -->
+</div>
+<p>&nbsp;</p>
+		
+		<p>&nbsp;</p>
+</div>
+</div>
+
+		<p>&nbsp;</p>
+
+		<!-- 223 queries. 0.325 seconds. -->
+	</p>
+</div>
+</div>
+		
+</body>
+</html>
+<!-- WP Super Cache is installed but broken. The path to wp-cache-phase1.php in wp-content/advanced-cache.php must be fixed! -->

@@ -1,0 +1,278 @@
+UTC 2026-11-03T22:36:39.142116+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/05_wayback.headers', '-o', '<repo>/vendor/omziff/research/05_wayback.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/web/20190408170932id_/http://xtort.net/xtort-software/omziff/']
+exit_code=0
+
+http_code=200
+effective_url=https://web.archive.org/web/20190408170932id_/http://xtort.net/xtort-software/omziff/
+content_type=text/html; charset=UTF-8
+size_download=10823
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+100 10823    0 10823    0     0   8421      0 --:--:--  0:00:01 --:--:--  8429
+
+HEADERS:
+HTTP/2 200 
+server: nginx
+date: Tue, 03 Nov 2026 22:36:39 GMT
+content-type: text/html; charset=UTF-8
+x-archive-orig-date: Mon, 08 Apr 2019 17:09:30 GMT
+x-archive-orig-server: Apache/2.4.39 (cPanel) OpenSSL/1.0.2r mod_bwlimited/1.4
+x-archive-orig-x-powered-by: PHP/5.6.40
+x-archive-orig-x-pingback: http://xtort.net/freeware/xmlrpc.php
+x-archive-orig-vary: Accept-Encoding,User-Agent
+x-archive-orig-connection: close
+cache-control: max-age=1800
+accept-ranges: bytes
+memento-datetime: Mon, 08 Apr 2019 17:09:32 GMT
+link: <http://xtort.net:80/xtort-software/omziff/>; rel="original", <https://web.archive.org/web/timemap/link/http://xtort.net:80/xtort-software/omziff/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://xtort.net:80/xtort-software/omziff/>; rel="timegate"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: alexa20190409-30/52_69_20190408170835_crawl301.arc.gz
+server-timing: captures_list;dur=0.578343, exclusion.robots;dur=0.044240, exclusion.robots.policy;dur=0.032309, esindex;dur=0.008638, cdx.remote;dur=6.378669, LoadShardBlock;dur=235.823160, PetaboxLoader3.datanode;dur=84.901172, PetaboxLoader3.resolve;dur=698.576094, load_resource;dur=681.287961
+x-app-server: wwwb-app222-dc8
+x-ts: 200
+x-tr: 977
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=1
+set-cookie: wb-p-SERVER=wwwb-app222; path=/
+cache-control: private
+x-location: All
+x-as: 7922
+x-rl: 0
+x-na: 0
+x-page-cache: MISS
+server-timing: MISS
+x-nid: COMCAST-7922
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+
+
+sha256=e6c313696000f4c2b986c75507657511e927893ba447dd261c27bdf3790b1a17
+BODY (text only; binary preserved at vendor/omziff/research/05_wayback.body):
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en-US">
+<head profile="http://gmpg.org/xfn/11">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<title>omziff | xtort.net</title> 
+
+<link rel="stylesheet" href="http://xtort.net/freeware/wp-content/themes/whiteasmilk/style.css" type="text/css" media="screen" />
+
+<link rel="alternate" type="application/rss+xml" title="xtort.net RSS Feed" href="http://xtort.net/feed/" />
+<link rel="pingback" href="http://xtort.net/freeware/xmlrpc.php" />
+<link rel="shortcut icon" href="http://www.xtort.net/favicon.ico">
+<link rel='stylesheet' id='contact-form-7-css'  href='http://xtort.net/freeware/wp-content/plugins/contact-form-7/styles.css?ver=2.4.2' type='text/css' media='all' />
+<script type='text/javascript' src='http://xtort.net/freeware/wp-includes/js/jquery/jquery.js?ver=1.3.2'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://xtort.net/freeware/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://xtort.net/freeware/wp-includes/wlwmanifest.xml" /> 
+<link rel='index' title='xtort.net' href='http://xtort.net' />
+<link rel='up' title='xtort.net software' href='http://xtort.net/xtort-software/' />
+<meta name="generator" content="WordPress 2.8.6" />
+
+<!-- all in one seo pack 1.4.6.15 [300,315] -->
+<meta name="description" content="Omziff is a straightforward encryption utility and also generates random passwords, splits files, and does secure file deletion according to DOD Standards" />
+<meta name="keywords" content="file shredders,free file shredders, freeware file shredders,data encryption encryption programs,free encryption programs,encryption freeware,file encryption program,free encryption program,free file encryption program" />
+<!-- /all in one seo pack -->
+<script type="text/javascript">
+//<![CDATA[
+var _wpcf7 = { cached: 1 };
+//]]>
+</script>
+</head>
+<body>
+<div id="page">
+
+<div id="header">
+	<div id="headerimg">
+			<h1><a href="http://xtort.net/">xtort.net</a></h1>
+		<div class="description">freeware. for the masses.</div>
+	</div>
+</div>
+<hr />
+
+	<div id="content" class="narrowcolumn">
+
+				<div class="post" id="post-171">
+		<h2>omziff</h2>
+			<div class="entry">
+
+			<!-- begin g adbl -->
+
+
+
+<!-- end g adbl -->
+
+				<p><b><a href="http://www.xtort.net/apps/omziff.zip">Omziff</a></b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, AES/Rijndael, and Twofish</b>.</p>
+<p>Omziff also generates random passwords, splits files, and does secure file deletion according to DOD Standards. It is freeware, comes in a standalone executable file with no dependencies and is a completely USB portable application!</p>
+<div class="download-box"><a title="Download Omziff" class="download-link" href="http://www.xtort.net/apps/omziff.zip"><span><strong>Download Now!</strong> <em>version 3.3 408kb for Windows</em></span></a>
+</div>
+<p>Screenshot:<br />
+<a href="http://xtort.net/freeware/images/titles/omziff.jpg"><img src="http://xtort.net/freeware/images/titles/omziff.gif" width="265" height="204" border="0" alt="omziff"></a>
+</p>
+<p><b>FAQs</b></p>
+<p>
+<b>Q</b> Why doesn&#8217;t Omziff use 448 bit keys?<br />
+<b>A</b> Believe it or not, using a 448-bit encryption key will not necessarily make your sensitive data anymore secure than a using 128 bit key. The formost encryption expert, Bruce Schneier, has written extensively on this and the explanation can be found in his paper, on &#8220;<a href="http://www.xtort.net/xtort/papers/bruce-schneier-keylength.html">cryptographic key length</a>&#8220;. This is by far, the most comprehensive explanation I have come across to date. There are some other <a href="http://livesafely.org/online-security/encryption/">good discussions on basic encryption</a> techniques.
+</p>
+<p>
+<b>Q</b> What can I use to help me securely store my passwords?<br />
+<b>A</b> There is a fantastic application which is also open source, called <a href="http://www.mirekw.com/winfreeware/pins.html">PINS</a>, which incidentally is one of the many applications featured in the <a href="http://www.xtort.net/complete-freeware-collection/">complete freeware collection</a>!
+</p>
+<p>
+<b>Q</b> Why can&#8217;t Omziff integrate itself into the context menu as a shell extension ?<br />
+<b>A</b> I wrote Omziff so it would be a standalone application that is USB portable. To create shell extensions would require writing to the Windows system registry. There are, however, several good <a href="http://www.xtort.net/privacy-security/data-encryption/">encryption software</a> which do this.
+</p>
+<p><b>System Requirements</b></p>
+<ol id="li">
+<li>Tested on: WINXP/2000/98/98SE</li>
+<li>&gt;400 kb disk space</li>
+<li>64 mb ram</li>
+<li>386+</li>
+</ol>
+
+           
+
+				
+			</div>
+		</div>
+			
+	</div>
+
+	<div id="sidebar">
+		<ul>
+						
+<br>
+
+<li>
+				<!-- SiteSearch Google -->
+
+<!-- SiteSearch Google -->
+			</li>
+
+
+			<li id="pagenav"><h2>freeware index</h2><ul><li class="page_item"><a href="http://xtort.net/communication/" title="communication">communication</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/portable-software/" title="free portable software">free portable software</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/graphics-freeware/" title="graphics freeware">graphics freeware</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/home-education/" title="home &amp; education">home &#038; education</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/internet-network/" title="internet &amp; network">internet &#038; network</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/multimedia/" title="multimedia">multimedia</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/office-and-productivity/" title="office and productivity">office and productivity</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/privacy-security/" title="privacy &amp; security">privacy &#038; security</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/programming-tools/" title="programming tools">programming tools</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/system-utilities/" title="system utilities">system utilities</a>
+</li>
+<li class="page_item"><a href="http://xtort.net/text-editors/" title="text editors">text editors</a>
+</li>
+<li class="page_item current_page_ancestor"><a href="http://xtort.net/xtort-software/" title="xtort.net software">xtort.net software</a>
+<ul>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/antivirus-false-positives/" title="antivirus false positives">antivirus false positives</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/awards/" title="awards">awards</a>
+	</li>
+	<li class="page_item current_page_item"><a href="http://xtort.net/xtort-software/omziff/" title="omziff">omziff</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/path/" title="path">path</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/protopad/" title="protopad">protopad</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/qjot/" title="qjot">qjot</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/subpad/" title="subpad">subpad</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/timesentry/" title="timesentry">timesentry</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/ultrashredder/" title="ultrashredder">ultrashredder</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/xint/" title="xint">xint</a>
+	</li>
+	<li class="page_item"><a href="http://xtort.net/xtort-software/xpsyspad/" title="XP Syspad">XP Syspad</a>
+	</li>
+</ul>
+</li>
+</ul></li>
+
+			<!--/ <li class="categories"><h2>Categories</h2><ul><li>No categories</li></ul></li> -->
+
+							<li id="linkcat-2" class="linkcat"><h2>affiliated sites</h2>
+	<ul class='xoxo blogroll'>
+<li><a href="https://livesafely.org">Home Security Tips</a></li>
+<li><a href="https://anoniverse.com/67-jobs-that-pay-under-the-table/">Jobs That Pay Under the Table</a></li>
+<li><a href="https://marsham.ca/">Natural Food Brokers</a></li>
+
+	</ul>
+</li>
+
+				
+			<!--/ <p><a href="http://www.mozy.com/home?ref=3f9a896b&kbid=19939&m=24&i=97"><img border="0" src="http://affiliates.mozy.com/b.aspx?id=19939&mm=24&img=Mozy-Sleep-125x125.gif"/></a></p>
+		<p><a href="http://www.bluehost.com/track/xtort_net"><img src="http://xtort.net/freeware/wp-content/themes/whiteasmilk/images/bh_125x400_03.gif" width="125" height="400" alt="xtort.net unlimited web hosting" title="xtort.net unlimited web hosting" /></a></p> -->
+					</ul>
+	</div>
+
+<!-- analytics -->
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+try {
+var pageTracker = _gat._getTracker("UA-9091501-5");
+pageTracker._setDomainName(".xtort.net");
+pageTracker._trackPageview();
+} catch(err) {}</script>
+
+<hr />
+<div id="footer">
+
+	<div align="center">
+		
+		<!-- <a href="http://www.xtort.net/sitemap/" title="sitemap">sitemap</a>&nbsp;|&nbsp; -->
+		<a href="http://xtort.net/contact/" title="contact">contact</a>&nbsp;|&nbsp;
+		<a href="http://www.xtort.net/causes/" title="donate">good causes</a>&nbsp;|&nbsp;
+		<a href="http://xtort.net/privacy-policy/" title="privacy-policy">privacy policy</a>&nbsp;|&nbsp;
+		&copy;	<a href="http://www.xtort.net">xtort.net</a>&nbsp;&nbsp;
+		<a href="http://oldschooltrainer.com/" title="old school trainer">old school trainer</a>&nbsp;|&nbsp;
+		<!-- ADDFREESTATS.COM AUTOCODE V4.0 -->
+<script type="text/javascript">
+<!--
+var AFS_Account="00605525";
+var AFS_Tracker="auto";
+var AFS_Server="www6";
+var AFS_Page="DetectName";
+var AFS_Url="DetectUrl";
+// -->
+</script>
+<script type="text/javascript" src="http://www6.addfreestats.com/cgi-bin/afstrack.cgi?usr=00605525">
+</script>
+<noscript>
+<a href="http://www.addfreestats.com" >
+<img src="http://www6.addfreestats.com/cgi-bin/connect.cgi?usr=00605525Pauto" border=0 title="AddFreeStats.com Free Web Stats!"></a>
+</noscript>
+<!-- ENDADDFREESTATS.COM AUTOCODE V4.0  -->
+</div>
+<p>&nbsp;</p>
+		
+		<p>&nbsp;</p>
+</div>
+</div>
+
+		<p>&nbsp;</p>
+
+		<!-- 229 queries. 0.249 seconds. -->
+	</p>
+</div>
+</div>
+		
+</body>
+</html>
+<!-- WP Super Cache is installed but broken. The path to wp-cache-phase1.php in wp-content/advanced-cache.php must be fixed! -->

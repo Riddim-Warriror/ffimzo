@@ -1,0 +1,130 @@
+Delphi DFM main form, recovered from resource 10/TFORM1/0 at RVA 0x11BC78 (48197 bytes).
+Parser consumed 48197/48197 bytes exactly -> the resource is fully recovered.
+Format: <indent><class>: <name>  [caption]
+
+TForm1: Form1    caption='Omziff'
+  TPageControl: PageControl1
+    TTabSheet: TabEncrypt    caption='TabEncrypt'
+      TJvXPContainer: JvXPContainer4    caption='JvXPContainer3'
+        TJvgWizardHeader: JvgWizardHeader2
+        TGroupBox: GroupBox1    caption='Secure File Encryption '
+          TLabel: CAlgorithmLbl    caption='Choose Algorithm:'
+          TLabel: CInFileLbl    caption='Choose Input File:'
+          TSpeedButton: CInBrowseBtn
+          TLabel: COutFileLbl    caption='Choose Output File:'
+          TSpeedButton: COutBrowseBtn
+          TLabel: CPassphraseLbl    caption='Enter Passphrase/Password (optional):'
+          TComboBox: CAlgorithmCBx
+          TEdit: CInFileBox
+          TEdit: COutFileBox
+          TEdit: CPassphraseBox
+          TJvXPButton: CEncryptBtn    caption='&Encrypt'
+          TJvXPButton: CDecryptBtn    caption='&Decrypt'
+          TCheckBox: CheckBox1    caption='Show password'
+    TTabSheet: TabGenerator    caption='TabGenerator'
+      TJvXPContainer: JvXPContainer5    caption='JvXPContainer3'
+        TJvgWizardHeader: JvgWizardHeader1
+        TGroupBox: GroupBox2    caption='Generate Password '
+          TLabel: Label1    caption='Generate Random Password:'
+          TSpeedButton: SaveBtn
+          TLabel: Label4    caption='No. of Chars:'
+          TEdit: Edit1
+          TJvXPButton: RPasswBtn    caption='&Generate'
+          TJvXPButton: JvXPButton1    caption='&Reverse'
+          TJvXPButton: CopyBtn    caption='&Copy'
+          TSpinEdit: SpinEdit1
+          TGroupBox: gbOpt    caption='Options'
+            TRadioButton: optNL    caption='Numbers && Letters'
+            TRadioButton: optN    caption='Only Numbers'
+            TRadioButton: optL    caption='Only Letters'
+    TTabSheet: TabShred    caption='TabShred'
+      TJvXPContainer: JvXPContainer2    caption='JvXPContainer2'
+        TJvgWizardHeader: JvgWizardHeader3
+        TListView: ListView1
+        TPanel: Panel2
+          TLabel: Label2    caption='Number of Shreds:'
+          TJvXPButton: Button1    caption='&Shred!'
+          TSpinEdit: SpinEdit2
+        TStatusBar: StatusBar1
+    TTabSheet: TabHelp    caption='TabHelp'
+      TJvXPContainer: JvXPContainer3    caption='JvXPContainer3'
+        TJvScrollBox: JvScrollBox2
+          TJvLinkLabel: JvLinkLabel1    caption='<p><b>ABOUT:</b>\r\n<p><b>Omziff</b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael (also known as AES/Rijndael), and Twofish</b>. \r\n<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies.\r\n<p><b>ENCRYPTION USAGE:</b>\r\n<p>Simply choose both an algorithm and an input file to generate an encrypted output file from, and then process the resulting output file. Omziff also generates random passhrases as well.\r\n<br>\r\n1) Simply choose the algorithm that you wish to use in generating an encrypted output file.\r\n<br>\r\n2) Then select the file to use to generate the encrypted output from, as well as the filename and location of your new, decrypted output file.\r\n<br>\r\n3) If you choose to use a passphrase, use the passphrase generator to create a random one for you. Use the save button to save it as a textfile.\r\n<br>\r\n4) Take care to remember which algorithm you used to encrypt your data!\r\n<p><b>PASSWORD GENERATOR USAGE:</b>\r\n<p>Use the password generator to create a random password for added security between 3 and 20 characters in length.\r\n<p><b>FILE SHREDDER USAGE:</b>\r\n<p>Securely delete single or multiple files according to Department Of Defense Standards!\r\n<p><b>FILE SPLITTER USAGE:</b>\r\n<p>Split larger files into smaller segments for various purposes: to store on floppy disks, email, etc. The files are split into segements which you specify the size of, and then the output is portioned off into files with an .oss extension. The main file, which contains the rejoin details, has an .omf extension. Do not modify or delete it!\r\n<p><b>FILE APPEND:</b>\r\n<p>For convenience, append the contents of one file to the end of another. This is useful for hiding encrypted, sensitive files at the end of other ones.\r\n<p><b>MAKE DECOY FILES:</b>\r\n<p>Creating a directory full of useless files to obfuscate a hidden, sensitive file, can be a helpful practice. These "dummy" files look like binary files, and might do a good job at throwing others off the trail of your real hidden files.\r\n<p><b>CRYPTOGRAPHICALLY SECURE RANDOM NUMBER GENERATOR:</b>\r\n<p>Cryptographically secure random number generator, which creates secure random numbers with irreproduceable patterns.\r\n<p><b>For contact details or more free software, please visit:</b> <link>xtort.net</link>\r\n<p>\r\n<p>\r\n<p>\r\n\r\n\r\n'
+    TTabSheet: TabUtils    caption='TabUtils'
+      TJvXPContainer: JvXPContainer7    caption='JvXPContainer7'
+        TJvgWizardHeader: JvgWizardHeader4
+        TJvArrowButton: JvArrowButton1    caption='&Tools'
+        TLabel: Label5    caption='Various Tools '
+        TLabel: Label6    caption='Random Number Gen'
+        TLabel: Label3    caption='Maximum No. of Bytes:'
+        TLabel: Label7    caption='Make Decoy Files'
+        TLabel: Label8    caption='File Append '
+        TEdit: RandomEdit
+        TJvXPButton: SecureRandomBtn    caption='&Create'
+        TEdit: DecoyEdit
+        TJvXPButton: BtnDecoy    caption='&Create!'
+        TJvFilenameEdit: JvFilenameEdit2
+        TJvFilenameEdit: JvFilenameEdit1
+        TJvXPButton: Button3    caption='&Go!'
+    TTabSheet: TabSplit    caption='TabSplit'
+      TJvXPContainer: FSJvXPContainer1    caption='FSJvXPContainer1'
+        TSpeedButton: FileSpltBrowseBtn
+        TLabel: FSLabel1    caption='File Name:'
+        TLabel: FSLabel2    caption='File Segment Size:'
+        TLabel: FSLabel3    caption='KB'
+        TJvgWizardHeader: JvgWizardHeader5
+        TProgressBar: FSProgressBar1
+        TEdit: FSEdit
+        TRadioGroup: FSRadioGroup1    caption='Options:'
+        TJvXPButton: FileSplitBtn    caption='Go'
+        TEdit: Edit2
+    TTabSheet: TabHash    caption='TabHash'
+      TJvXPContainer: JvXPContainer8    caption='JvXPContainer8'
+        TJvgWizardHeader: JvgWizardHeader6
+        TGroupBox: HashGrp    caption='Create File Hash '
+          TSpeedButton: HInBrowseBtn
+          TLabel: HInFileLbl    caption='In File:'
+          TLabel: HAlgorithmLbl    caption='Algorithm:'
+          TLabel: HOutputLbl    caption='Output:'
+          TEdit: HInFileBox
+          TComboBox: HAlgorithmCBx
+          TEdit: HOutputBox
+          TJvXPButton: HHashBtn    caption='&Hash'
+          TJvXPButton: JvXPButton2    caption='&Copy'
+  TJvXPContainer: JvXPContainer1    caption='JvXPContainer1'
+    TJvScrollBox: JvScrollBox1
+      TJvXPContainer: JvXPContainer6    caption='JvXPContainer2'
+        TJvXPBar: JvXPBar2    caption='Tools'
+  TDCP_sha1: DCP_sha11
+  TDCP_cast128: DCP_cast1281
+  TDCP_haval: DCP_haval1
+  TDCP_rijndael: DCP_rijndael1
+  TDCP_rmd160: DCP_rmd1601
+  TDCP_gost: DCP_gost1
+  TDCP_misty1: DCP_misty11
+  TDCP_twofish: DCP_twofish1
+  TDCP_idea: DCP_idea1
+  TDCP_blowfish: DCP_blowfish1
+  TOpenDialog: OpenDlg
+  TOpenDialog: OpenDialog1
+  TJvRunDialog: JvRunDialog1    caption='Omziff'
+  TPopupMenu: PopupMenu1
+    TMenuItem: Addfiles1    caption='&Add Files'
+    TMenuItem: Clearlist1    caption='&Remove Files From List'
+    TMenuItem: ShowErrorMessages1    caption='Show &Error Messages'
+    TMenuItem: N1    caption='-'
+    TMenuItem: EmptyRecycleBin1    caption='Empty &Recycle Bin'
+    TMenuItem: OpenRecycleBin1    caption='&Open Recycle Bin'
+  TSaveDialog: SaveDialog1
+  TSaveDialog: SaveDlg
+  TPJWdwState: PJWdwState1
+  TImageList: imlWinXPBar
+  TXPManifest: XPManifest1
+  TOpenDialog: FSOpenDialog1
+  TJvPopupMenu: JvPopupMenu1
+    TMenuItem: ViewClipboard1    caption='&View Clipboard'
+    TMenuItem: EmptyClipboard1    caption='&Empty Clipboard'
+    TMenuItem: SaveClipboard1    caption='&Save Clipboard'
+    TMenuItem: N2    caption='-'
+    TMenuItem: LaunchFile1    caption='&Launch File'
+    TMenuItem: CommandPrompt1    caption='&Command Prompt'

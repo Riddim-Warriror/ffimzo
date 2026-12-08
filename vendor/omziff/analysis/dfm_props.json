@@ -1,0 +1,168 @@
+{
+ "CAlgorithmCBx": {
+  "class": "TComboBox",
+  "props": {
+   "Left": 12,
+   "Top": 32,
+   "Width": 237,
+   "Height": 21,
+   "Hint": "Choose secure algorithm to be used",
+   "Style": {
+    "ident": "csDropDownList"
+   },
+   "ItemHeight": 13,
+   "ParentShowHint": false,
+   "ShowHint": true,
+   "Sorted": true,
+   "TabOrder": 0
+  }
+ },
+ "SpinEdit1": {
+  "class": "TSpinEdit",
+  "props": {
+   "Left": 224,
+   "Top": 94,
+   "Width": 41,
+   "Height": 22,
+   "MaxLength": 20,
+   "MaxValue": 20,
+   "MinValue": 3,
+   "TabOrder": 4,
+   "Value": 10
+  }
+ },
+ "SpinEdit2": {
+  "class": "TSpinEdit",
+  "props": {
+   "Left": 104,
+   "Top": 8,
+   "Width": 65,
+   "Height": 22,
+   "MaxLength": 20,
+   "MaxValue": 25,
+   "MinValue": 2,
+   "TabOrder": 1,
+   "Value": 2
+  }
+ },
+ "FSRadioGroup1": {
+  "class": "TRadioGroup",
+  "props": {
+   "Left": 56,
+   "Top": 72,
+   "Width": 137,
+   "Height": 85,
+   "Caption": "Options:",
+   "ItemIndex": 0,
+   "Items.Strings": [
+    "Split File",
+    "Rejoin Files"
+   ],
+   "TabOrder": 2
+  }
+ },
+ "HAlgorithmCBx": {
+  "class": "TComboBox",
+  "props": {
+   "Left": 24,
+   "Top": 48,
+   "Width": 145,
+   "Height": 21,
+   "Style": {
+    "ident": "csDropDownList"
+   },
+   "ItemHeight": 0,
+   "Sorted": true,
+   "TabOrder": 1
+  }
+ },
+ "DCP_haval1": {
+  "class": "TDCP_haval",
+  "props": {
+   "Algorithm": "Haval",
+   "HashSize": 256,
+   "Left": 32,
+   "Top": 280
+  }
+ },
+ "DCP_rijndael1": {
+  "class": "TDCP_rijndael",
+  "props": {
+   "Algorithm": "Rijndael",
+   "BlockSize": 128,
+   "MaxKeySize": 256,
+   "Left": 48,
+   "Top": 288
+  }
+ },
+ "DCP_blowfish1": {
+  "class": "TDCP_blowfish",
+  "props": {
+   "Algorithm": "Blowfish",
+   "BlockSize": 64,
+   "MaxKeySize": 448,
+   "Left": 48,
+   "Top": 288
+  }
+ },
+ "OpenDlg": {
+  "class": "TOpenDialog",
+  "props": {
+   "Filter": "All Files (*.*)|*.*",
+   "Left": 8,
+   "Top": 256
+  }
+ },
+ "OpenDialog1": {
+  "class": "TOpenDialog",
+  "props": {
+   "Filter": "All Files (*.*)|*.*",
+   "Options": [
+    "ofHideReadOnly",
+    "ofAllowMultiSelect",
+    "ofFileMustExist",
+    "ofEnableSizing"
+   ],
+   "Title": "Select Single or Multiple Files",
+   "Left": 32,
+   "Top": 256
+  }
+ },
+ "JvRunDialog1": {
+  "class": "TJvRunDialog",
+  "props": {
+   "Caption": "Omziff",
+   "Icon.Data": {
+    "binary": 2238
+   },
+   "Left": 128,
+   "Top": 248
+  }
+ },
+ "SaveDialog1": {
+  "class": "TSaveDialog",
+  "props": {
+   "DefaultExt": "txt",
+   "Filter": "Text Files (*.txt)|*.txt",
+   "Left": 73,
+   "Top": 256
+  }
+ },
+ "SaveDlg": {
+  "class": "TSaveDialog",
+  "props": {
+   "Filter": "All Files (*.*)|*.*",
+   "Left": 104,
+   "Top": 248
+  }
+ },
+ "PJWdwState1": {
+  "class": "TPJWdwState",
+  "props": {
+   "AutoSaveRestore": true,
+   "Section": "settings",
+   "Left": 88,
+   "Top": 312
+  }
+ }
+}

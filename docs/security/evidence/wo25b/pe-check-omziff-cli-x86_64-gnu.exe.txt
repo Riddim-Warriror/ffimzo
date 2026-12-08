@@ -1,0 +1,116 @@
+$ python3 scripts/pe_signature_check.py <repo>/dist/omziff-cli-x86_64-gnu.exe --json <repo>/docs/security/evidence/wo25b/pe-check-omziff-cli-x86_64-gnu.exe.json
+{
+  "path": "omziff-cli-x86_64-gnu.exe",
+  "size_bytes": 3397150,
+  "sha256": "2a5bd38060f4e241bd7aaa0605ac1ed2e08a9ee3e806ee160c590513758317c9",
+  "file_output": "PE32+ executable for MS Windows 5.02 (console), x86-64 (stripped to external PDB), 9 sections",
+  "pe": {
+    "machine": "0x8664",
+    "optional_header_magic": "0x20b",
+    "pe_kind": "PE32+",
+    "subsystem": 3,
+    "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+    "is_console_subsystem": true,
+    "dll_characteristics": "0x160",
+    "number_of_sections": 9,
+    "size_of_optional_header": 240,
+    "characteristics": "0x226",
+    "characteristics_IMAGE_FILE_DLL": false,
+    "timestamp": 1793823908,
+    "number_of_rva_and_sizes": 16,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 1956608,
+        "virtual_address": 4096,
+        "raw_size": 1956864,
+        "raw_pointer": 1024
+      },
+      {
+        "name": ".data",
+        "virtual_size": 3808,
+        "virtual_address": 1961984,
+        "raw_size": 4096,
+        "raw_pointer": 1957888
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 261368,
+        "virtual_address": 1966080,
+        "raw_size": 261632,
+        "raw_pointer": 1961984
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 46692,
+        "virtual_address": 2228224,
+        "raw_size": 47104,
+        "raw_pointer": 2223616
+      },
+      {
+        "name": ".xdata",
+        "virtual_size": 120932,
+        "virtual_address": 2277376,
+        "raw_size": 121344,
+        "raw_pointer": 2270720
+      },
+      {
+        "name": ".bss",
+        "virtual_size": 576,
+        "virtual_address": 2400256,
+        "raw_size": 0,
+        "raw_pointer": 0
+      },
+      {
+        "name": ".idata",
+        "virtual_size": 7700,
+        "virtual_address": 2404352,
+        "raw_size": 8192,
+        "raw_pointer": 2392064
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 16,
+        "virtual_address": 2412544,
+        "raw_size": 512,
+        "raw_pointer": 2400256
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 7704,
+        "virtual_address": 2416640,
+        "raw_size": 8192,
+        "raw_pointer": 2400768
+      }
+    ]
+  },
+  "security": {
+    "security_directory_index": 4,
+    "win_certificate_file_offset": 0,
+    "certificate_table_size": 0,
+    "embedded_authenticode_present": false,
+    "note": "Zero security directory: the image embeds NO Authenticode certificate table. This is not a statement about trustworthiness and says nothing about any external catalog/overlay signing."
+  },
+  "imports_parsed_from_bytes": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "kernel32.dll",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "ntdll.dll",
+    "USERENV.dll",
+    "WS2_32.dll"
+  ],
+  "imports_objdump_DLL_Names": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "kernel32.dll",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "ntdll.dll",
+    "USERENV.dll",
+    "WS2_32.dll"
+  ]
+}
+
+EXIT_CODE=0

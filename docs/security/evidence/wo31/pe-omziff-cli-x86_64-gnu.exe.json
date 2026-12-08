@@ -1,0 +1,113 @@
+{
+  "path": "omziff-cli-x86_64-gnu.exe",
+  "size_bytes": 3455585,
+  "sha256": "d98a63c92444e5eb1b29e29f4f580f7b8ee441ea6c242dd536a021831cd78348",
+  "file_output": "PE32+ executable for MS Windows 5.02 (console), x86-64 (stripped to external PDB), 9 sections",
+  "pe": {
+    "machine": "0x8664",
+    "optional_header_magic": "0x20b",
+    "pe_kind": "PE32+",
+    "subsystem": 3,
+    "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+    "is_console_subsystem": true,
+    "dll_characteristics": "0x160",
+    "number_of_sections": 9,
+    "size_of_optional_header": 240,
+    "characteristics": "0x226",
+    "characteristics_IMAGE_FILE_DLL": false,
+    "timestamp": 1793837077,
+    "number_of_rva_and_sizes": 16,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 1983424,
+        "virtual_address": 4096,
+        "raw_size": 1983488,
+        "raw_pointer": 1024
+      },
+      {
+        "name": ".data",
+        "virtual_size": 3840,
+        "virtual_address": 1990656,
+        "raw_size": 4096,
+        "raw_pointer": 1984512
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 268312,
+        "virtual_address": 1994752,
+        "raw_size": 268800,
+        "raw_pointer": 1988608
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 47496,
+        "virtual_address": 2265088,
+        "raw_size": 47616,
+        "raw_pointer": 2257408
+      },
+      {
+        "name": ".xdata",
+        "virtual_size": 123956,
+        "virtual_address": 2314240,
+        "raw_size": 124416,
+        "raw_pointer": 2305024
+      },
+      {
+        "name": ".bss",
+        "virtual_size": 576,
+        "virtual_address": 2441216,
+        "raw_size": 0,
+        "raw_pointer": 0
+      },
+      {
+        "name": ".idata",
+        "virtual_size": 7700,
+        "virtual_address": 2445312,
+        "raw_size": 8192,
+        "raw_pointer": 2429440
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 16,
+        "virtual_address": 2453504,
+        "raw_size": 512,
+        "raw_pointer": 2437632
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 7924,
+        "virtual_address": 2457600,
+        "raw_size": 8192,
+        "raw_pointer": 2438144
+      }
+    ]
+  },
+  "security": {
+    "security_directory_index": 4,
+    "win_certificate_file_offset": 0,
+    "certificate_table_size": 0,
+    "embedded_authenticode_present": false,
+    "note": "Zero security directory: the image embeds NO Authenticode certificate table. This is not a statement about trustworthiness and says nothing about any external catalog/overlay signing."
+  },
+  "imports_parsed_from_bytes": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "kernel32.dll",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "ntdll.dll",
+    "USERENV.dll",
+    "WS2_32.dll"
+  ],
+  "imports_objdump_DLL_Names": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "kernel32.dll",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "ntdll.dll",
+    "USERENV.dll",
+    "WS2_32.dll"
+  ]
+}

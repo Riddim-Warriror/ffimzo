@@ -1,0 +1,29 @@
+$ bash <repo>/docs/security/evidence/wo32b/verify-old-fixtures.sh <repo>/target/release/ffimzo
+# WO32b rename oracle — binary: <repo>/target/release/ffimzo
+# fixtures: <repo>/docs/security/evidence/wo32b/../wo32a/fixtures
+
+PASS  0 fixtures: all 34 frozen hashes still verify
+PASS  1 decrypt aes256gcm/empty: byte-exact (0 bytes)
+PASS  1 decrypt aes256gcm/one-byte: byte-exact (1 bytes)
+PASS  1 decrypt aes256gcm/chunk-65536: byte-exact (65536 bytes)
+PASS  1 decrypt aes256gcm/chunk-plus-1: byte-exact (65537 bytes)
+PASS  1 decrypt aes256gcm/multi-chunk: byte-exact (262151 bytes)
+PASS  1 decrypt xchacha20poly1305/empty: byte-exact (0 bytes)
+PASS  1 decrypt xchacha20poly1305/one-byte: byte-exact (1 bytes)
+PASS  1 decrypt xchacha20poly1305/chunk-65536: byte-exact (65536 bytes)
+PASS  1 decrypt xchacha20poly1305/chunk-plus-1: byte-exact (65537 bytes)
+PASS  1 decrypt xchacha20poly1305/multi-chunk: byte-exact (262151 bytes)
+PASS  2 tampered aes256gcm: exit 2, no output
+PASS  2 wrong password aes256gcm: exit 2, no output
+PASS  2 tampered xchacha20poly1305: exit 2, no output
+PASS  2 wrong password xchacha20poly1305: exit 2, no output
+PASS  3 info: all 10 old containers parse; magic 'OMZIFF' and format version 1 intact
+PASS  4 split: the old omsf manifest still merges byte-exact
+PASS  5 append --list: the old carrier's two records still verify (status intact)
+PASS  5 append --extract original: byte-exact
+PASS  5 append --extract record 1: byte-exact (one.txt)
+PASS  6 decoy: the old manifest still enumerates; --remove deleted exactly its listed files
+
+oracle checks: 21 passed, 0 failed
+OLD-FIXTURES READ BY NEW BINARY: PASS
+EXIT_CODE=0

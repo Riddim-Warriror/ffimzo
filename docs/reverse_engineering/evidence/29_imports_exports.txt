@@ -1,0 +1,36 @@
+Command: .venv/bin/python scripts/inspect_static.py vendor/omziff/original/Omziff.exe
+DIRECTORY_ENTRY_IMPORT
+kernel32.dll
+  IAT_VA=0x528f5c GetProcAddress
+  IAT_VA=0x528f60 GetModuleHandleA
+  IAT_VA=0x528f64 LoadLibraryA
+user32.dll
+  IAT_VA=0x529195 GetKeyboardType
+advapi32.dll
+  IAT_VA=0x52919d RegQueryValueExA
+oleaut32.dll
+  IAT_VA=0x5291a5 SysFreeString
+advapi32.dll
+  IAT_VA=0x5291ad RegQueryValueExA
+version.dll
+  IAT_VA=0x5291b5 VerQueryValueA
+gdi32.dll
+  IAT_VA=0x5291bd UnrealizeObject
+user32.dll
+  IAT_VA=0x5291c5 CreateWindowExA
+oleaut32.dll
+  IAT_VA=0x5291cd SafeArrayPtrOfIndex
+ole32.dll
+  IAT_VA=0x5291d5 CoTaskMemAlloc
+oleaut32.dll
+  IAT_VA=0x5291dd GetErrorInfo
+comctl32.dll
+  IAT_VA=0x5291e5 ImageList_SetIconSize
+shell32.dll
+  IAT_VA=0x5291ed ShellExecuteExA
+shell32.dll
+  IAT_VA=0x5291f5 SHGetSpecialFolderLocation
+comdlg32.dll
+  IAT_VA=0x5291fd GetSaveFileNameA
+DIRECTORY_ENTRY_DELAY_IMPORT
+EXPORTS

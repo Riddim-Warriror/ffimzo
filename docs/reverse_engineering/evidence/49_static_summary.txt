@@ -1,0 +1,76 @@
+Command: .venv/bin/python scripts/summarize_evidence.py
+Resource leaves: 100 types: {'1': 9, '2': 44, '3': 1, '5': 1, '6': 31, '10': 3, '12': 9, '14': 1, '24': 1}
+Unbacked resource leaves: 44
+RT_VERSION: False ; RT_MENU type present: False
+AddressOfEntryPoint RVA: 0x128001 VA: 0x528001 file offset: 0x65c01
+Declared exports: 0
+Import descriptor count: 15 import symbol entries: 17 unique DLLs: ['advapi32.dll', 'comctl32.dll', 'comdlg32.dll', 'gdi32.dll', 'kernel32.dll', 'ole32.dll', 'oleaut32.dll', 'shell32.dll', 'user32.dll', 'version.dll']
+RNG/CryptoAPI/CNG/network/persistence ASCII and UTF16LE byte searches (packed-file coverage only):
+CryptEncrypt import=False raw_hits=[]
+CryptDecrypt import=False raw_hits=[]
+CryptAcquireContextA import=False raw_hits=[]
+CryptAcquireContextW import=False raw_hits=[]
+CryptGenRandom import=False raw_hits=[]
+CryptDeriveKey import=False raw_hits=[]
+CryptHashData import=False raw_hits=[]
+SystemFunction036 import=False raw_hits=[]
+RtlGenRandom import=False raw_hits=[]
+BCrypt import=False raw_hits=[]
+Rijndael import=False raw_hits=[]
+AES import=False raw_hits=[]
+Blowfish import=False raw_hits=[]
+Twofish import=False raw_hits=[]
+RC4 import=False raw_hits=[]
+3DES import=False raw_hits=[]
+MD5 import=False raw_hits=[]
+SHA import=False raw_hits=[]
+HAVAL import=False raw_hits=[]
+CBC import=False raw_hits=[]
+CFB import=False raw_hits=[]
+OFB import=False raw_hits=[]
+ECB import=False raw_hits=[]
+salt import=False raw_hits=[]
+nonce import=False raw_hits=[]
+password import=False raw_hits=[]
+RegSetValue import=False raw_hits=[]
+RegCreateKey import=False raw_hits=[]
+RunOnce import=False raw_hits=[]
+CurrentVersion\Run import=False raw_hits=[]
+WinInet import=False raw_hits=[]
+InternetOpen import=False raw_hits=[]
+WinHttp import=False raw_hits=[]
+WS2_32 import=False raw_hits=[]
+URLDownloadToFile import=False raw_hits=[]
+connect import=False raw_hits=[]
+ransom import=False raw_hits=[]
+bitcoin import=False raw_hits=[]
+vssadmin import=False raw_hits=[]
+powershell import=False raw_hits=[]
+WARNING: short matches in compressed bytes are not meaningful crypto evidence.
+LiberKey INI (packaging artifact, not in original ZIP):
+[settings]
+Left=270
+Top=188
+Width=543
+Height=335
+State=0
+
+DCPcrypt tree: d0d893a334da860beb01141df6126ce8f369b4ff truncated: False
+Demos/FileEncrypt b5a96cce0c8c1e759e406e3e35ff74225088ee6f
+Demos/FileEncrypt/FileEncrypt.dpr 8127422710a19f31bf9ba1e630797264768e2a37
+Demos/FileEncrypt/FileEncrypt.dproj 3a5d60f9c06223292d90f9344d8949ee4a5ec96e
+Demos/FileEncrypt/FileEncrypt.identcache 283ddeffff9d3159f07a5de7463dc3d9e4c25f88
+Demos/FileEncrypt/FileEncrypt.res 062caf23c8ef0a4bbbc3c124d10150d2d5e06913
+Demos/FileEncrypt/FileEncrypt_Icon.ico 1998c2db4f9d3c870f5dc2715f351a4b348b459b
+Demos/FileEncrypt/uMain.dfm e58249c2cc0135f946affd88c73ff9be7f1ab7f4
+Demos/FileEncrypt/uMain.pas 05f41bc5eeac009a1b76e2be7cfe84d1bea0a275
+Demos/FileHash cf69ed751442db2d066e754902caa766e8782ed2
+Demos/FileHash/FileHash.dpr 652135240d5606e069e758a793bffabc446f141c
+Demos/FileHash/FileHash.dproj 218fbc3ccc0016d81bc074d2b7b0c955cd831df1
+Demos/FileHash/FileHash.res 564196d04965747cb1cee5f9bfcbd2ee39b96ae1
+Demos/FileHash/uMain.dfm da194675f171eef39676d07704678df53235d10f
+Demos/FileHash/uMain.pas 996af0a7725f750265b872a2ad9eeef26669d430
+Docs/MIT_license.txt 5b56119989e93ec82236d5dff8314ce359eb69e1
+DCP mirror Git blob Readme.txt 6473b75faa84d6467221a1d57d73d8abb7bfae57 expected 6473b75faa84d6467221a1d57d73d8abb7bfae57 MATCH True
+DCP mirror Git blob DCPcrypt2.pas a0a544225ba0ae0306b77b07f0344ddb76d20ee5 expected a0a544225ba0ae0306b77b07f0344ddb76d20ee5 MATCH True
+All aggregation assertions passed

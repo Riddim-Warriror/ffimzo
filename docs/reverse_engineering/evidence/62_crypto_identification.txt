@@ -1,0 +1,58 @@
+=== table matches ===
+Blowfish P-array + S-boxes (pi digits)         HIT va=0x4f27c8 DATA     matched 1042/1042 units
+Blowfish P-array only                          HIT va=0x4f27c8 DATA     matched 18/18 units
+Blowfish S-box 0                               HIT va=0x4f2810 DATA     matched 256/256 units
+AES/Rijndael forward S-box                     HIT va=0x4edad0 DATA     matched 256/256 units
+AES/Rijndael inverse S-box                     HIT va=0x4efbd0 DATA     matched 256/256 units
+Twofish q0 permutation                         HIT va=0x4f25c8 DATA     matched 256/256 units
+Twofish q1 permutation                         HIT va=0x4f26c8 DATA     matched 256/256 units
+MD5 sine table T                               NO HIT (searched 78a46ad756b7c7e8)
+SHA-256 K constants                            NO HIT (searched 982f8a4291443771)
+MD5 initial state                              NO HIT (searched 0123456789abcdef)
+SHA-1 initial state                            NO HIT (searched 0123456789abcdef)
+RIPEMD-160 initial state                       NO HIT (searched 0123456789abcdef)
+HAVAL/SHA-256 initial state (pi words)         NO HIT (searched 67e6096a85ae67bb)
+CAST-128 S-box 1 (prefix, 6 published words)   HIT va=0x4ebad0 DATA     matched 6/6 units
+GOST 28147 test S-box set                      NO HIT (searched 040000000a000000)
+IDEA multiplication table (ascending run)      HIT va=0x4e99b0 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4e99c5 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4e99e6 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4eb1b4 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4eb1d5 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4eb234 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4eb255 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4f0cd0 DATA     matched 10/10 units
+IDEA multiplication table (ascending run)      HIT va=0x4f3ec0 DATA     matched 10/10 units
+RC5/RC6 P-constant chain                       NO HIT (searched 6351e1b71ccb1856)
+
+=== single-word constant probes ===
+MD5/SHA-1 seed 0x67452301                  0x67452301 occurrences=2  0x4a9359/CODE 0x4b1061/CODE
+MD5/SHA-1 seed 0xEFCDAB89                  0xefcdab89 occurrences=2  0x4a9360/CODE 0x4b1068/CODE
+MD5/SHA-1 seed 0x98BADCFE                  0x98badcfe occurrences=2  0x4a9367/CODE 0x4b106f/CODE
+MD5/SHA-1 seed 0x10325476                  0x10325476 occurrences=2  0x4a936e/CODE 0x4b1076/CODE
+SHA-1 seed 0xC3D2E1F0                      0xc3d2e1f0 occurrences=2  0x4a9375/CODE 0x4b107d/CODE
+SHA-1 round const 0x5A827999               0x5a827999 occurrences=17  0x4a9189/CODE 0x4aebbf/CODE 0x4aec04/CODE 0x4aec4b/CODE 0x4aec95/CODE 0x4aecd3/CODE
+SHA-1 round const 0x6ED9EBA1               0x6ed9eba1 occurrences=17  0x4a91e7/CODE 0x4aeff7/CODE 0x4af038/CODE 0x4af07c/CODE 0x4af0b6/CODE 0x4af0f1/CODE
+SHA-1 round const 0x8F1BBCDC               0x8f1bbcdc occurrences=17  0x4a924e/CODE 0x4af3e7/CODE 0x4af431/CODE 0x4af471/CODE 0x4af4b2/CODE 0x4af4f5/CODE
+SHA-1 round const 0xCA62C1D6               0xca62c1d6 occurrences=1  0x4a92af/CODE
+SHA-256 seed 0x6A09E667                    0x6a09e667 occurrences=0  
+SHA-256 seed 0x5BE0CD19                    0x5be0cd19 occurrences=0  
+Blowfish/pi word 0x243F6A88                0x243f6a88 occurrences=2  0x4ad275/CODE 0x4f27c8/DATA
+Blowfish S0 word 0xD1310BA6                0xd1310ba6 occurrences=2  0x4abf06/CODE 0x4f2810/DATA
+CAST-128 S1 word 0x30FB40D4                0x30fb40d4 occurrences=1  0x4ebad0/DATA
+Twofish q0 head (LE word) 0xE8B367A9       0xe8b367a9 occurrences=1  0x4f25c8/DATA
+Rijndael sbox head (LE word) 0x7B777C63    0x7b777c63 occurrences=1  0x4edad0/DATA
+IDEA 0x00010001 (mul[0])                   0x10001    occurrences=34  0x44b898/CODE 0x4b4884/CODE 0x4b4890/CODE 0x4e9492/DATA 0x4e9571/DATA 0x4ea046/DATA
+RC5 golden ratio 0x9E3779B9                0x9e3779b9 occurrences=0  
+MARS/TEA delta 0x9E3779B9                  0x9e3779b9 occurrences=0  
+HAVAL passes marker 0x00000003             0x3        occurrences=41  0x400122/? 0x40108a/CODE 0x401265/CODE 0x401b53/CODE 0x401d1a/CODE 0x402d10/CODE
+
+wrote vendor/omziff/analysis/crypto_hits.json
+
+=== structural ===
+256-byte permutation tables (bijective S-boxes):
+   va=0x4eb2b0 DATA     first16=00c030f00ccc3cfc03c333f30fcf3fff
+   va=0x4edad0 DATA     first16=637c777bf26b6fc53001672bfed7ab76
+   va=0x4efbd0 DATA     first16=52096ad53036a538bf40a39e81f3d7fb
+Twofish MDS byte-matrix hits: []
+1024-distinct-dword 4KiB blocks: [{'va': '0x4ec000', 'section': 'DATA', 'distinct': 1024}, {'va': '0x4ed000', 'section': 'DATA', 'distinct': 1024}, {'va': '0x4ee000', 'section': 'DATA', 'distinct': 1021}, {'va': '0x4ef000', 'section': 'DATA', 'distinct': 1021}, {'va': '0x4f0000', 'section': 'DATA', 'distinct': 1022}, {'va': '0x4f1000', 'section': 'DATA', 'distinct': 1004}, {'va': '0x4f2000', 'section': 'DATA', 'distinct': 1024}]

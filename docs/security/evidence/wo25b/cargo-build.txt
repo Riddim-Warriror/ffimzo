@@ -1,0 +1,5 @@
+$ cargo build --locked --workspace
+   Compiling omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 40.87s
+
+EXIT_CODE=0

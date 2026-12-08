@@ -1,0 +1,5 @@
+$ cargo clippy --workspace --all-targets -- -D warnings
+    Checking omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.44s
+
+EXIT_CODE=0

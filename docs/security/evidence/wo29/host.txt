@@ -1,0 +1,4 @@
+date -u: 2026-11-04T23:16:18Z
+uname:   Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux
+cargo:   cargo 1.99.1 (5f94df478 2026-08-27)
+rustc:   rustc 1.99.1 (58cf8f9c3 2026-10-13)

@@ -1,0 +1,12 @@
+$ uname -a
+Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux
+$ nproc
+4
+$ date -u
+2026-11-07T16:09:23Z
+$ git rev-parse HEAD
+b8c4dfefd20f60385e4e56f74ba5f532ab8ab26a
+$ git status --porcelain
+ M crates/ffimzo-cli/src/main.rs
+?? docs/ACTION-CONTRACTS.md
+?? docs/security/evidence/wo34a/

@@ -1,0 +1,23 @@
+   Compiling omziff-files v0.1.0 (<repo>/crates/omziff-files)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 7.78s
+     Running unittests src/lib.rs (target/debug/deps/omziff_files-0f992c79cc490164)
+
+running 15 tests
+test randbytes::tests::base64_matches_the_rfc4648_examples ... ok
+test randbytes::tests::caps_are_enforced ... ok
+test randbytes::tests::encoded_lengths_are_exact ... ok
+test randbytes::tests::generated_outputs_have_the_expected_length ... ok
+test randbytes::tests::generated_bytes_vary_within_one_call ... ok
+test randbytes::tests::byte_distribution_is_not_obviously_skewed ... ok
+test randbytes::tests::hex_is_the_lowercase_digest_of_the_bytes ... ok
+test randbytes::tests::indexed_output_names_by_count ... ok
+test randbytes::tests::no_force_link_fallback_preserves_competitor_and_publishes_complete_file ... ok
+test randbytes::tests::no_force_preserves_dangling_symlink ... ok
+test randbytes::tests::two_runs_differ ... ok
+test randbytes::tests::no_force_commit_preserves_competing_creator ... ok
+test randbytes::tests::write_atomic_honours_the_clobber_guard ... ok
+test randbytes::tests::write_atomic_leaves_no_temp_on_success_or_failure ... ok
+test randbytes::tests::symlink_commit_and_force_never_follow_final_component ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 29 filtered out; finished in 0.06s
+

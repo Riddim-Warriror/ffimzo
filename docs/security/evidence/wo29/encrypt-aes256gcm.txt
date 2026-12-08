@@ -1,0 +1,4 @@
+$ target/release/omziff encrypt target/wo29-tmp/interop.779276/plain.bin --cipher aes256gcm --chunk-size 65536 --password-file target/wo29-tmp/interop.779276/pw.txt -o target/wo29-tmp/interop.779276/aes256gcm.omziff
+Encrypted target/wo29-tmp/interop.779276/plain.bin -> target/wo29-tmp/interop.779276/aes256gcm.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 300000 bytes
+EXIT_CODE=0

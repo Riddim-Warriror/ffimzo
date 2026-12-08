@@ -1,0 +1,39 @@
+UTC 2026-11-03T22:37:00.744127+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/12_liberkey_package.headers', '-o', '<repo>/vendor/omziff/research/12_liberkey_package.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://update.liberkey.com/packages/Omziff_3.3.lks']
+exit_code=0
+
+http_code=200
+effective_url=https://update.liberkey.com/packages/data/Omziff_3.3.lks
+content_type=text/html; charset=UTF-8
+size_download=444924
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+ 95  434k   95  415k    0     0   288k      0  0:00:01  0:00:01 --:--:--  288k
+100  434k  100  434k    0     0   301k      0  0:00:01  0:00:01 --:--:-- 18.2M
+
+HEADERS:
+HTTP/2 302 
+location: https://update.liberkey.com/packages/data/Omziff_3.3.lks
+content-length: 0
+content-type: text/html; charset=UTF-8
+date: Tue, 03 Nov 2026 22:36:59 GMT
+server: Apache
+
+HTTP/2 200 
+last-modified: Tue, 15 Sep 2009 08:53:53 GMT
+etag: "6c9fc-47399ebf90a40"
+accept-ranges: bytes
+content-length: 444924
+date: Tue, 03 Nov 2026 22:37:00 GMT
+server: Apache
+
+
+sha256=5e40af705c1eb95774b8ad4369fdd0322506c74c7fc5b23948fe0b625f4d9965
+BODY (text only; binary preserved at vendor/omziff/research/12_liberkey_package.body):
+[binary omitted]

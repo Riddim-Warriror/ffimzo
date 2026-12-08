@@ -1,0 +1,21 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.16s
+     Running unittests src/main.rs (target/debug/deps/ffimzo-ce9e0eb8a715d9eb)
+
+running 1 test
+test contract::contract_table_covers_every_action_and_names_no_ghost ... FAILED
+
+failures:
+
+---- contract::contract_table_covers_every_action_and_names_no_ghost stdout ----
+
+thread 'contract::contract_table_covers_every_action_and_names_no_ghost' (3411731) panicked at crates/ffimzo-cli/src/main.rs:876:13:
+no contract row for CLI subcommand `info`; add one to docs/ACTION-CONTRACTS.md
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    contract::contract_table_covers_every_action_and_names_no_ghost
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p ffimzo-cli --bin ffimzo`

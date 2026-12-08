@@ -1,0 +1,4 @@
+# Build output and coverage reports stay out of the tree; the corpus and any
+# crash artifacts are committed on purpose (see docs/security/08_fuzzing_approach.md).
+target
+coverage

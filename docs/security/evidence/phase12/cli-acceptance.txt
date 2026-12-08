@@ -1,0 +1,22 @@
+# omziff CLI acceptance — binary: <repo>/target/debug/omziff
+# workdir: <home>/.hermes/profiles/astra-bot/cache/scratch/omziff-accept.91Qb76
+
+PASS  1 encrypt: exit 0, container 300191 bytes (plaintext 300031 + 64B header + 5x16B chunk tags + 16B final tag)
+PASS  2 canary: plaintext marker absent from the container
+PASS  3 round-trip: decrypt exit 0, plaintext byte-identical (sha256 c702162ffd80796e…)
+PASS  4 wrong password: exit 2, no plaintext file produced
+PASS  5 tampered ciphertext byte: exit 2, no plaintext file produced
+PASS  6 truncation: rejected (missing-tag exit 1, mid-chunk exit 1), no plaintext file
+PASS  7 info: header fields printed with no password
+PASS  8 distinct containers: two encryptions of the same file differ (fresh salt + nonce)
+PASS  9 temp hygiene: no leftover temp or partial files in the work directory
+PASS  10 killed decrypt: SIGKILL mid-stream (4001072-byte container, child alive at kill) left the destination directory empty
+PASS  11 pipe input: /dev/stdin decrypts round-trip and the stream caveat is stated
+PASS  12 fifo input: a container read from a FIFO decrypts round-trip
+
+SHRED ACCEPTANCE PASS: 7-file dry-run, JSON schema/escaping, metadata preserved, confirmation refused, outside-link canary intact; no destructive CLI calls
+PASS  13 deletion safety: non-destructive acceptance checks
+PASS  14 split/merge: 74 parts round-trip byte-exact; a tampered part fails naming the part with no output
+checks: 14 passed, 0 failed
+ACCEPTANCE PASS
+EXIT_CODE=0

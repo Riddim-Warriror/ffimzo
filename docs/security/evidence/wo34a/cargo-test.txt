@@ -1,0 +1,393 @@
+$ cargo test --workspace
+   Compiling ffimzo-cli v0.1.0 (<repo>/crates/ffimzo-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.35s
+     Running unittests src/main.rs (target/debug/deps/ffimzo-93cbbc8d9caf7d36)
+
+running 10 tests
+test genpass::tests::entropy_of_full_alnum_passphrase_is_meaningful ... ok
+test contract::contract_rows_are_complete ... ok
+test genpass::tests::exclude_ambiguous_removes_lookalikes ... ok
+test genpass::tests::generated_password_uses_only_alphabet ... ok
+test contract::contract_table_carries_no_banned_claim ... ok
+test genpass::tests::two_symbol_alphabet_produces_both_symbols ... ok
+test genpass::tests::zero_length_is_rejected ... ok
+test contract::contract_table_covers_every_action_and_names_no_ghost ... ok
+test genpass::tests::public_generate_reaches_every_symbol_for_power_of_two_plus_one_sizes ... ok
+test genpass::tests::every_index_is_reachable_for_alphabet_sizes_2_to_256 ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.68s
+
+     Running tests/adversarial.rs (target/debug/deps/adversarial-be86033037d8dac4)
+
+running 2 tests
+test default_policy_header_mutations ... ignored, slower: header mutation sweep with default KDF ceilings, not test ceilings
+test bounded_header_mutations_and_default_policy_resource_refusals ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 11.34s
+
+     Running tests/cli.rs (target/debug/deps/cli-4a3a19b91abf1600)
+
+running 34 tests
+test cli_append_mode_validation ... ok
+test cli_decoy_dry_run_then_write ... ok
+test cli_append_round_trips_and_lists ... ok
+test cli_decrypts_a_container_from_a_fifo ... ok
+test cli_decrypts_a_container_from_a_pipe ... ok
+test cli_genpass_length_and_entropy_report ... ok
+test cli_has_no_password_argument ... ok
+test cli_hash_known_answer ... ok
+test cli_help_states_the_exit_code_contract_and_the_stream_caveat ... ok
+test cli_encrypt_then_decrypt_roundtrip ... ok
+test cli_info_reports_a_healthy_container ... ok
+test cli_default_output_extension_is_ffimzo_and_strips_both ... ok
+test cli_allow_kdf_cost_opts_out_and_then_fails_authentication ... ok
+test cli_merge_missing_part_fails_with_no_output ... ok
+test cli_randbytes_base64_length_and_padding ... ok
+test cli_merge_tampered_part_fails_naming_the_part ... ok
+test cli_randbytes_defaults_to_stdout ... ok
+test cli_randbytes_enforces_the_caps ... ok
+test cli_info_survives_and_flags_a_crafted_header ... ok
+test cli_randbytes_count_writes_indexed_files ... ok
+test cli_randbytes_hex_length_charset_and_two_runs_differ ... ok
+test cli_piped_input_still_refuses_a_wrong_password_a_tamper_and_a_hostile_cost ... ok
+test cli_randbytes_raw_file_writes_atomically_and_refuses_to_clobber ... ok
+test cli_refuses_an_output_the_destination_cannot_hold ... ok
+test cli_refuses_over_policy_kdf_cost_and_names_the_override ... ok
+test cli_refuses_over_policy_memory_cost ... ok
+test cli_refuses_to_overwrite_without_force ... ok
+test cli_split_floor_and_overwrite_guard ... ok
+test cli_split_then_merge_round_trips ... ok
+test cli_work_budget_bounds_what_max_kdf_memory_alone_cannot_raise ... ok
+test cli_wrong_password_exits_2_and_writes_nothing ... ok
+test cli_xchacha_roundtrip_and_info ... ok
+test cli_sigterm_removes_the_fallback_temp_directory ... ok
+test cli_sigkill_mid_stream_leaves_no_directory_entry ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.65s
+
+     Running tests/shred.rs (target/debug/deps/shred-426f912a69139a96)
+
+running 4 tests
+test without_yes_is_refused_not_implicitly_confirmed ... ok
+test dry_run_overrides_yes_and_json_does_not_leak_contents ... ok
+test required_root_and_media_help ... ok
+test yes_performs_single_pass_verified_deletion ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_core-55bd96f5dca0dd23)
+
+running 16 tests
+test algorithm::tests::cipher_wire_values_are_stable ... ok
+test algorithm::tests::nonce_and_tag_lengths ... ok
+test format::tests::rejects_bad_chunk_size ... ok
+test format::tests::rejects_bad_magic ... ok
+test format::tests::rejects_nonce_len_mismatch ... ok
+test format::tests::rejects_truncated ... ok
+test format::tests::rejects_unknown_cipher_and_kdf ... ok
+test format::tests::rejects_version_bump ... ok
+test format::tests::roundtrip_aes ... ok
+test format::tests::roundtrip_xchacha ... ok
+test format::tests::size_formula_never_panics_nor_wraps_on_a_hostile_length ... ok
+test policy::tests::default_policy_accepts_the_tool_defaults ... ok
+test policy::tests::default_policy_rejects_hostile_values ... ok
+test policy::tests::messages_name_the_value_and_the_limit ... ok
+test policy::tests::total_work_budget_catches_values_the_individual_limits_allow ... ok
+test policy::tests::unlimited_policy_accepts_anything_and_reports_itself ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_crypto-2ccc56f411aa74c8)
+
+running 5 tests
+test aead::tests::nonce_counter_is_big_endian_in_last_8_bytes ... ok
+test aead::tests::seal_open_roundtrip_both_ciphers ... ok
+test kdf::tests::salt_changes_key ... ok
+test kdf::tests::deterministic_for_same_inputs ... ok
+test aead::tests::nonce_counter_differs_for_every_counter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/kat.rs (target/debug/deps/kat-96a10434da742ff2)
+
+running 4 tests
+test xchacha20poly1305_kat_against_draft_vector ... ok
+test aes256gcm_kat_against_nist_cavp ... ok
+test argon2id_kat_is_sensitive_to_parameters ... ok
+test argon2id_kat_against_rfc9106 ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_files-1f483f2603dd0741)
+
+running 47 tests
+test container::tests::free_space_guard_boundary_is_exact_on_a_zero_free_filesystem ... ok
+test append::tests::sanitize_name_keeps_one_component ... ok
+test append::tests::trailer_round_trips_and_detects_tampering ... ok
+test container::tests::free_space_guard_refuses_what_cannot_fit ... ok
+test container::tests::unknown_free_space_skips_the_guard ... ok
+test decoy::tests::limits_are_enforced ... ok
+test info::tests::honest_header_is_consistent ... ok
+test decoy::tests::names_and_sizes_come_from_entropy ... ok
+test info::tests::hostile_kdf_costs_are_reported_without_deriving_a_key ... ok
+test info::tests::hostile_plaintext_len_neither_panics_nor_wraps ... ok
+test info::tests::plaintext_len_just_above_the_file_size_is_reported_as_not_fitting ... ok
+test randbytes::tests::base64_matches_the_rfc4648_examples ... ok
+test randbytes::tests::caps_are_enforced ... ok
+test randbytes::tests::encoded_lengths_are_exact ... ok
+test randbytes::tests::generated_bytes_vary_within_one_call ... ok
+test randbytes::tests::generated_outputs_have_the_expected_length ... ok
+test decoy::tests::write_requires_confirmation_and_never_overwrites ... ok
+test randbytes::tests::hex_is_the_lowercase_digest_of_the_bytes ... ok
+test randbytes::tests::indexed_output_names_by_count ... ok
+test randbytes::tests::no_force_preserves_dangling_symlink ... ok
+test randbytes::tests::no_force_link_fallback_preserves_competitor_and_publishes_complete_file ... ok
+test randbytes::tests::two_runs_differ ... ok
+test randbytes::tests::byte_distribution_is_not_obviously_skewed ... ok
+test randbytes::tests::no_force_commit_preserves_competing_creator ... ok
+test randbytes::tests::write_atomic_honours_the_clobber_guard ... ok
+test shred::platform::tests::actual_mount_boundary_is_refused_without_opening_contents ... ok
+test shred::platform::tests::network_fuse_unknown_and_cow_policy ... ok
+test shred::tests::json_escapes_controls ... ok
+test randbytes::tests::write_atomic_reclaims_a_legacy_temp_for_the_same_target ... ok
+test randbytes::tests::symlink_commit_and_force_never_follow_final_component ... ok
+test randbytes::tests::write_atomic_leaves_no_temp_on_success_or_failure ... ok
+test split::tests::empty_manifest_geometry_is_valid ... ok
+test split::tests::escape_round_trips_awkward_names ... ok
+test shred::tests::verification_reports_mismatch_and_short_read ... ok
+test split::tests::manifest_render_parse_round_trips ... ok
+test split::tests::tampered_geometry_is_rejected ... ok
+test tempout::tests::anonymous_temp_has_no_directory_entry_until_commit ... ok
+test tempout::tests::anonymous_commit_over_an_existing_target_uses_a_staged_rename ... ok
+test tempout::tests::dropped_anonymous_temp_leaves_no_entry ... ok
+test tempout::tests::every_route_failing_reports_both_causes ... ok
+test tempout::tests::committing_over_an_existing_target_replaces_it ... ok
+test tempout::tests::forced_named_fallback_cleans_up_and_reports_events ... ok
+test tempout::tests::legacy_pre_rename_dead_pid_directories_are_still_swept ... ok
+test tempout::tests::stale_dead_pid_directories_are_swept ... ok
+test tempout::tests::strip_temp_dir_prefix_accepts_current_and_legacy_prefixes ... ok
+test tempout::tests::a_denied_linkat_falls_back_to_a_staged_copy_of_authenticated_bytes ... ok
+test shred::tests::one_random_pass_replaces_plaintext_in_this_file_only ... ok
+
+test result: ok. 47 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+     Running tests/adversarial.rs (target/debug/deps/adversarial-4911b0ea35f4d86e)
+
+running 9 tests
+test arbitrary_header_bytes_do_not_panic ... ok
+test final_tag_failure_does_not_publish_but_raw_writer_exposes_plaintext ... ok
+test legacy_boundary_is_only_a_nonpanicking_stub ... ok
+test parsed_cost_refusal_costs_the_same_order_as_a_header_parse ... ok
+test arbitrary_unauthenticated_bytes_leave_destination_unchanged ... ok
+test structured_headers_preserve_invariants_and_size_arithmetic ... ok
+test reader_io_faults_at_sampled_positions_leave_no_output ... ok
+test every_small_truncation_and_sampled_multichunk_truncations_leave_no_output ... ok
+test arbitrary_plaintext_roundtrips_both_ciphers_and_chunk_boundaries ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.24s
+
+     Running tests/append.rs (target/debug/deps/append-f74bf3f97b51cb96)
+
+running 14 tests
+test a_plain_file_without_records_is_not_a_chain ... ok
+test a_corrupted_trailer_metadata_block_is_not_mistaken_for_a_record ... ok
+test cancellation_leaves_the_target_untouched ... ok
+test empty_payloads_and_a_new_target_are_supported ... ok
+test append_round_trips_and_extracts_every_part ... ok
+test read_only_targets_hard_links_and_directories_are_refused ... ok
+test extraction_refuses_to_overwrite_unless_forced ... ok
+test appending_to_a_file_that_already_has_records_extends_the_chain ... ok
+test tampered_payload_is_detected_and_extraction_refuses_with_no_output ... ok
+test target_permissions_are_preserved_across_an_append ... ok
+test truncated_chain_is_reported_and_refused_without_writing ... ok
+test truncating_every_trailer_is_reported_as_a_plain_file_not_as_intact_records ... ok
+test unicode_and_space_names_round_trip ... ok
+test any_trailer_byte_flip_is_caught_at_every_offset ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.10s
+
+     Running tests/decoy.rs (target/debug/deps/decoy-160cd4708e286c93)
+
+running 9 tests
+test a_hostile_manifest_cannot_delete_outside_its_directory ... ok
+test a_manifest_inside_the_decoy_directory_is_disclosed ... ok
+test limits_and_invalid_roots_are_refused ... ok
+test planning_and_dry_run_write_nothing ... ok
+test generated_files_are_never_overwritten ... ok
+test an_existing_manifest_is_refused_unless_replacing_is_explicit ... ok
+test unicode_roots_work_and_removal_deletes_exactly_the_set ... ok
+test filler_contains_none_of_the_seed_material ... ok
+test written_set_matches_the_manifest_exactly ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+
+     Running tests/hash_kat.rs (target/debug/deps/hash_kat-4577cdafca6875a2)
+
+running 2 tests
+test sha256_and_sha512_known_answers ... ok
+test blake3_official_vectors_32_byte_prefix ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/kdf_policy.rs (target/debug/deps/kdf_policy-f87ca93500ac9376)
+
+running 8 tests
+test declared_output_beyond_the_destination_free_space_is_refused ... ok
+test hostile_m_cost_is_refused_before_any_allocation ... ok
+test hostile_t_cost_is_refused_before_the_kdf ... ok
+test plaintext_len_just_above_the_file_size_is_refused ... ok
+test tool_default_parameters_are_accepted_and_round_trip ... ignored, slow: derives with the production Argon2id cost; run with --ignored
+test plaintext_len_that_cannot_fit_is_refused_before_the_kdf ... ok
+test size_mismatch_is_refused_before_the_kdf ... ok
+test allow_kdf_cost_lifts_the_ceiling_for_a_trusted_file ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.31s
+
+     Running tests/robustness.rs (target/debug/deps/robustness-fb85190e847ab2eb)
+
+running 12 tests
+test format_version_bump_is_rejected ... ok
+test failed_decryption_writes_no_output_file ... ok
+test flipped_tag_byte_fails ... ok
+test interrupted_encryption_leaves_no_output_and_no_plaintext ... ok
+test interrupted_decryption_leaves_no_output_file ... ok
+test tampered_header_algorithm_id_fails ... ok
+test swapped_chunks_fail ... ok
+test trailing_data_after_final_tag_fails ... ok
+test tampered_header_kdf_params_fail ... ok
+test flipped_ciphertext_byte_fails ... ok
+test truncated_container_fails ... ok
+test wrong_password_fails_cleanly ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/roundtrip.rs (target/debug/deps/roundtrip-be9422264ee34e2e)
+
+running 7 tests
+test large_file_roundtrip_8mib ... ignored, large: run with --ignored
+test empty_input_produces_header_plus_final_tag_only ... ok
+test info_reports_consistent_size ... ok
+test unicode_and_unusual_filenames_roundtrip ... ok
+test roundtrip_binary_all_edge_sizes_both_ciphers ... ok
+test roundtrip_text_all_edge_sizes_both_ciphers ... ok
+test nonce_and_salt_unique_across_many_encryptions ... ok
+
+test result: ok. 6 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.48s
+
+     Running tests/shred.rs (target/debug/deps/shred-66eac6bffb065421)
+
+running 15 tests
+test confirmation_is_required_by_library ... ok
+test hard_link_refused_in_normal_and_overwrite_modes ... ok
+test dry_run_preserves_content_names_and_metadata_even_with_yes ... ok
+test log_failure_prevents_destructive_action ... ok
+test locked_file_reports_cleanly ... ok
+test deny_list_root_boundary_and_custom_denies ... ok
+test overlapping_selections_and_bad_options_never_start ... ok
+test no_link_is_followed_outside_selected_tree_canary_survives ... ok
+test parent_symlink_swap_after_preflight_cannot_reach_outside_canary ... ok
+test permission_denied_reports_error_without_unlink ... ok
+test special_fifo_refused_without_blocking_or_deleting_siblings ... ok
+test symlink_and_canonical_parent_alias_refused ... ok
+test batch_of_seven_files_normal_deletion_and_independent_failure ... ok
+test recursive_clean_tree_and_directory_opt_in ... ok
+test overwrite_verify_truncate_logs_actual_progress ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/split.rs (target/debug/deps/split-d79e96afa49c66e9)
+
+running 14 tests
+test empty_split_writes_a_manifest_and_no_parts ... ok
+test extra_part_fails_and_writes_no_output ... ok
+test duplicate_part_fails_and_writes_no_output ... ok
+test manifest_tampering_is_caught ... ok
+test part_size_floor_is_enforced ... ok
+test merge_refuses_to_overwrite_without_force ... ok
+test missing_part_fails_and_writes_no_output ... ok
+test reordered_parts_fail_and_write_no_output ... ok
+test split_refuses_to_overwrite_without_force ... ok
+test tampered_part_fails_and_writes_no_output ... ok
+test whole_file_hash_matches_an_independent_sha256 ... ok
+test unicode_and_awkward_names_round_trip ... ok
+test cancellation_aborts_with_no_output ... ok
+test round_trips_empty_one_byte_boundary_and_many_parts ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.89s
+
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_gui-03d7a4e747054cae)
+
+running 25 tests
+test genpass::tests::entropy_of_alnum20_is_about_119_bits ... ok
+test genpass::tests::strength_bands_are_monotonic ... ok
+test genpass::tests::charset_labels_are_unique ... ok
+test genpass::tests::two_symbol_alphabet_produces_both_symbols ... ok
+test genpass::tests::exclude_ambiguous_removes_lookalikes ... ok
+test genpass::tests::zero_length_is_rejected ... ok
+test logic::tests::cancel_reader_counts_bytes_and_stops_on_cancel ... ok
+test logic::tests::cancelled_append_leaves_the_target_untouched ... ok
+test logic::tests::cancel_leaves_no_output ... ok
+test logic::tests::cancelled_outcome_is_recorded_as_cancelled ... ok
+test logic::tests::append_verify_and_extract_through_the_worker_bodies ... ok
+test logic::tests::empty_password_is_refused_like_the_cli ... ok
+test logic::tests::decoy_write_refuses_without_the_confirmation_box ... ok
+test logic::tests::hash_matches_the_core_and_reports_a_digest ... ok
+test logic::tests::parse_part_size_understands_binary_suffixes ... ok
+test logic::tests::progress_fraction_is_none_until_a_total_is_known ... ok
+test logic::tests::randbytes_writes_the_encoded_length_and_refuses_to_clobber ... ok
+test logic::tests::recent_ops_are_newest_first_bounded_and_secret_free ... ok
+test logic::tests::encrypt_then_decrypt_round_trips_through_the_worker_bodies ... ok
+test logic::tests::split_then_merge_round_trips_through_the_worker_bodies ... ok
+test logic::tests::theme_resolution_and_fallback ... ok
+test logic::tests::wrong_password_reports_the_real_error_and_writes_nothing ... ok
+test logic::tests::system_theme_detection_never_panics_and_describes_itself ... ok
+test logic::tests::cancelled_merge_leaves_no_output ... ok
+test genpass::tests::every_index_is_reachable_for_alphabet_sizes_2_to_256 ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.77s
+
+     Running unittests src/main.rs (target/debug/deps/ffimzo_gui-0669aec03266588f)
+
+running 1 test
+test tests::env_var_prefers_current_and_falls_back_to_legacy ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_legacy-2db16f8d7cb91317)
+
+running 1 test
+test tests::legacy_read_is_unsupported_and_says_so ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ffimzo_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ffimzo_crypto
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ffimzo_files
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ffimzo_gui
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests ffimzo_legacy
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+EXIT_CODE=0

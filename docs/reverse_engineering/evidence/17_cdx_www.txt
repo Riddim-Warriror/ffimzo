@@ -1,0 +1,42 @@
+UTC 2026-11-03T22:37:13.773690+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/17_cdx_www.headers', '-o', '<repo>/vendor/omziff/research/17_cdx_www.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://web.archive.org/cdx/search/cdx?url=www.xtort.net/apps/omziff.zip&output=json&filter=statuscode:200&collapse=digest']
+exit_code=0
+
+http_code=200
+effective_url=https://web.archive.org/cdx/search/cdx?url=www.xtort.net/apps/omziff.zip&output=json&filter=statuscode:200&collapse=digest
+content_type=application/json
+size_download=3
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100     3    0     3    0     0      4      0 --:--:-- --:--:-- --:--:--     4
+100     3    0     3    0     0      4      0 --:--:-- --:--:-- --:--:--     4
+
+HEADERS:
+HTTP/2 200 
+server: nginx
+date: Tue, 03 Nov 2026 22:37:13 GMT
+content-type: application/json
+server-timing: exclusion.robots;dur=0.081830, exclusion.robots.policy;dur=0.069682, esindex;dur=0.008049
+x-app-server: wwwb-app240-dc6
+x-ts: 200
+x-tr: 403
+server-timing: TR;dur=0,Tw;dur=0,Tc;dur=1
+set-cookie: wb-cdx-nomatch-SERVER=wwwb-app240; path=/
+x-location: cdx
+x-rl: 0
+x-na: 0
+x-page-cache: BYPASS
+server-timing: BYPASS
+x-nid: COMCAST-7922
+referrer-policy: no-referrer-when-downgrade
+permissions-policy: interest-cohort=()
+x-sd: 0
+x-be: wb_cdx_pygwb_nomatch
+
+
+sha256=37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+BODY (text only; binary preserved at vendor/omziff/research/17_cdx_www.body):
+[]

@@ -1,0 +1,2621 @@
+Command: .venv/bin/python scripts/inspect_static.py vendor/omziff/original/Omziff.exe
+----------Parsing Warnings----------
+
+Imported symbols contain entries typical of packed executables.
+
+----------DOS_HEADER----------
+
+[IMAGE_DOS_HEADER]
+0x0        0x0   e_magic:                       0x5A4D    
+0x2        0x2   e_cblp:                        0x50      
+0x4        0x4   e_cp:                          0x2       
+0x6        0x6   e_crlc:                        0x0       
+0x8        0x8   e_cparhdr:                     0x4       
+0xA        0xA   e_minalloc:                    0xF       
+0xC        0xC   e_maxalloc:                    0xFFFF    
+0xE        0xE   e_ss:                          0x0       
+0x10       0x10  e_sp:                          0xB8      
+0x12       0x12  e_csum:                        0x0       
+0x14       0x14  e_ip:                          0x0       
+0x16       0x16  e_cs:                          0x0       
+0x18       0x18  e_lfarlc:                      0x40      
+0x1A       0x1A  e_ovno:                        0x1A      
+0x1C       0x1C  e_res:                         
+0x24       0x24  e_oemid:                       0x0       
+0x26       0x26  e_oeminfo:                     0x0       
+0x28       0x28  e_res2:                        
+0x3C       0x3C  e_lfanew:                      0x100     
+
+----------NT_HEADERS----------
+
+[IMAGE_NT_HEADERS]
+0x100      0x0   Signature:                     0x4550    
+
+----------FILE_HEADER----------
+
+[IMAGE_FILE_HEADER]
+0x104      0x0   Machine:                       0x14C     
+0x106      0x2   NumberOfSections:              0xA       
+0x108      0x4   TimeDateStamp:                 0x2A425E19 [Fri Jun 19 22:22:17 1992 UTC]
+0x10C      0x8   PointerToSymbolTable:          0x0       
+0x110      0xC   NumberOfSymbols:               0x0       
+0x114      0x10  SizeOfOptionalHeader:          0xE0      
+0x116      0x12  Characteristics:               0x818E    
+Flags: IMAGE_FILE_32BIT_MACHINE, IMAGE_FILE_BYTES_REVERSED_HI, IMAGE_FILE_BYTES_REVERSED_LO, IMAGE_FILE_EXECUTABLE_IMAGE, IMAGE_FILE_LINE_NUMS_STRIPPED, IMAGE_FILE_LOCAL_SYMS_STRIPPED
+
+----------OPTIONAL_HEADER----------
+
+[IMAGE_OPTIONAL_HEADER]
+0x118      0x0   Magic:                         0x10B     
+0x11A      0x2   MajorLinkerVersion:            0x2       
+0x11B      0x3   MinorLinkerVersion:            0x19      
+0x11C      0x4   SizeOfCode:                    0xE7C00   
+0x120      0x8   SizeOfInitializedData:         0x37C00   
+0x124      0xC   SizeOfUninitializedData:       0x0       
+0x128      0x10  AddressOfEntryPoint:           0x128001  
+0x12C      0x14  BaseOfCode:                    0x1000    
+0x130      0x18  BaseOfData:                    0xE9000   
+0x134      0x1C  ImageBase:                     0x400000  
+0x138      0x20  SectionAlignment:              0x1000    
+0x13C      0x24  FileAlignment:                 0x200     
+0x140      0x28  MajorOperatingSystemVersion:   0x4       
+0x142      0x2A  MinorOperatingSystemVersion:   0x0       
+0x144      0x2C  MajorImageVersion:             0x0       
+0x146      0x2E  MinorImageVersion:             0x0       
+0x148      0x30  MajorSubsystemVersion:         0x4       
+0x14A      0x32  MinorSubsystemVersion:         0x0       
+0x14C      0x34  Reserved1:                     0x0       
+0x150      0x38  SizeOfImage:                   0x12B000  
+0x154      0x3C  SizeOfHeaders:                 0x400     
+0x158      0x40  CheckSum:                      0x0       
+0x15C      0x44  Subsystem:                     0x2       
+0x15E      0x46  DllCharacteristics:            0x0       
+0x160      0x48  SizeOfStackReserve:            0x100000  
+0x164      0x4C  SizeOfStackCommit:             0x4000    
+0x168      0x50  SizeOfHeapReserve:             0x100000  
+0x16C      0x54  SizeOfHeapCommit:              0x1000    
+0x170      0x58  LoaderFlags:                   0x0       
+0x174      0x5C  NumberOfRvaAndSizes:           0x10      
+DllCharacteristics: 
+
+----------PE Sections----------
+
+[IMAGE_SECTION_HEADER]
+0x1F8      0x0   Name:                          CODE
+0x200      0x8   Misc:                          0xE8000   
+0x200      0x8   Misc_PhysicalAddress:          0xE8000   
+0x200      0x8   Misc_VirtualSize:              0xE8000   
+0x204      0xC   VirtualAddress:                0x1000    
+0x208      0x10  SizeOfRawData:                 0x56600   
+0x20C      0x14  PointerToRawData:              0x400     
+0x210      0x18  PointerToRelocations:          0x0       
+0x214      0x1C  PointerToLinenumbers:          0x0       
+0x218      0x20  NumberOfRelocations:           0x0       
+0x21A      0x22  NumberOfLinenumbers:           0x0       
+0x21C      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 7.999366 (Min=0.0, Max=8.0)
+MD5     hash: 1da523a7832f4c3f106a69ce0b561a05
+SHA-1   hash: 36aa13706984b6727ef7e8d8f57fd89f35e36ab4
+SHA-256 hash: 93b69951056e1402310a8a461468d6bff2c3b38484d9f7be523b26ced7b7714e
+SHA-512 hash: c90ab9f793547303f02ee1644252118545e4b559e61827a4b4d75b5a9b05051a7160e0a9220b0984ec91db93d5fb1252b4d4d796805325ef8a1255128dec5140
+
+[IMAGE_SECTION_HEADER]
+0x220      0x0   Name:                          DATA
+0x228      0x8   Misc:                          0xC000    
+0x228      0x8   Misc_PhysicalAddress:          0xC000    
+0x228      0x8   Misc_VirtualSize:              0xC000    
+0x22C      0xC   VirtualAddress:                0xE9000   
+0x230      0x10  SizeOfRawData:                 0x7200    
+0x234      0x14  PointerToRawData:              0x56A00   
+0x238      0x18  PointerToRelocations:          0x0       
+0x23C      0x1C  PointerToLinenumbers:          0x0       
+0x240      0x20  NumberOfRelocations:           0x0       
+0x242      0x22  NumberOfLinenumbers:           0x0       
+0x244      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 7.980443 (Min=0.0, Max=8.0)
+MD5     hash: 218387326164714c7548894e5c8a1258
+SHA-1   hash: f650146532430fbc27045c713b765625b70624c3
+SHA-256 hash: 53752ea18cc0a25799bbbbebfef232b443848196f5ebb1d94bc6f2276a3215f4
+SHA-512 hash: 07f42a9e79b857dfb6cc7b2edf3c9e9d609b99d3873e52d9214b4f17fee1c63fd7fdfdb0989c2d49ac03f85c3347c717d51865c037fc3a37d0d5fb4a8f15c109
+
+[IMAGE_SECTION_HEADER]
+0x248      0x0   Name:                          BSS
+0x250      0x8   Misc:                          0x4000    
+0x250      0x8   Misc_PhysicalAddress:          0x4000    
+0x250      0x8   Misc_VirtualSize:              0x4000    
+0x254      0xC   VirtualAddress:                0xF5000   
+0x258      0x10  SizeOfRawData:                 0x0       
+0x25C      0x14  PointerToRawData:              0x5DC00   
+0x260      0x18  PointerToRelocations:          0x0       
+0x264      0x1C  PointerToLinenumbers:          0x0       
+0x268      0x20  NumberOfRelocations:           0x0       
+0x26A      0x22  NumberOfLinenumbers:           0x0       
+0x26C      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 0.000000 (Min=0.0, Max=8.0)
+MD5     hash: d41d8cd98f00b204e9800998ecf8427e
+SHA-1   hash: da39a3ee5e6b4b0d3255bfef95601890afd80709
+SHA-256 hash: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SHA-512 hash: cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e
+
+[IMAGE_SECTION_HEADER]
+0x270      0x0   Name:                          .idata
+0x278      0x8   Misc:                          0x3000    
+0x278      0x8   Misc_PhysicalAddress:          0x3000    
+0x278      0x8   Misc_VirtualSize:              0x3000    
+0x27C      0xC   VirtualAddress:                0xF9000   
+0x280      0x10  SizeOfRawData:                 0x1000    
+0x284      0x14  PointerToRawData:              0x5DC00   
+0x288      0x18  PointerToRelocations:          0x0       
+0x28C      0x1C  PointerToLinenumbers:          0x0       
+0x290      0x20  NumberOfRelocations:           0x0       
+0x292      0x22  NumberOfLinenumbers:           0x0       
+0x294      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 7.741324 (Min=0.0, Max=8.0)
+MD5     hash: 5b9546827863ce458a031661aee6c680
+SHA-1   hash: 5d16178542f592c099972e352a3722d3c18f2885
+SHA-256 hash: 472f789decbf84895e1a0a080701b1d69044a2f9b7df7b756ed568b76f355650
+SHA-512 hash: 258920ee1a0db0a86530528649447ea75e3021784ef3d6c2a7d36bcdd3ae4641d89dc9f7fbca4c8a1d543ae50d594291691adcfe82310d28221b9eb17efeefa6
+
+[IMAGE_SECTION_HEADER]
+0x298      0x0   Name:                          .tls
+0x2A0      0x8   Misc:                          0x1000    
+0x2A0      0x8   Misc_PhysicalAddress:          0x1000    
+0x2A0      0x8   Misc_VirtualSize:              0x1000    
+0x2A4      0xC   VirtualAddress:                0xFC000   
+0x2A8      0x10  SizeOfRawData:                 0x0       
+0x2AC      0x14  PointerToRawData:              0x5EC00   
+0x2B0      0x18  PointerToRelocations:          0x0       
+0x2B4      0x1C  PointerToLinenumbers:          0x0       
+0x2B8      0x20  NumberOfRelocations:           0x0       
+0x2BA      0x22  NumberOfLinenumbers:           0x0       
+0x2BC      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 0.000000 (Min=0.0, Max=8.0)
+MD5     hash: d41d8cd98f00b204e9800998ecf8427e
+SHA-1   hash: da39a3ee5e6b4b0d3255bfef95601890afd80709
+SHA-256 hash: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SHA-512 hash: cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e
+
+[IMAGE_SECTION_HEADER]
+0x2C0      0x0   Name:                          .rdata
+0x2C8      0x8   Misc:                          0x1000    
+0x2C8      0x8   Misc_PhysicalAddress:          0x1000    
+0x2C8      0x8   Misc_VirtualSize:              0x1000    
+0x2CC      0xC   VirtualAddress:                0xFD000   
+0x2D0      0x10  SizeOfRawData:                 0x200     
+0x2D4      0x14  PointerToRawData:              0x5EC00   
+0x2D8      0x18  PointerToRelocations:          0x0       
+0x2DC      0x1C  PointerToLinenumbers:          0x0       
+0x2E0      0x20  NumberOfRelocations:           0x0       
+0x2E2      0x22  NumberOfLinenumbers:           0x0       
+0x2E4      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 0.206920 (Min=0.0, Max=8.0)
+MD5     hash: 694fb1a5a23342d3f3fd4a15ba8da159
+SHA-1   hash: 1f7f9b8a4b2784a6285f7df48944b15af9e3465d
+SHA-256 hash: ae36b2e834bfd9294a4bada9708748508ed79d144812c7701255b61b33cf0ab1
+SHA-512 hash: 0ab9caa599780957be105a702f87373d2d33d3a19945d9bf4320a843fd983e88817d1a79870f63c3b1c44ed7148043ddf1d35d909cefb74ad8094ed86137bd6f
+
+[IMAGE_SECTION_HEADER]
+0x2E8      0x0   Name:                          .reloc
+0x2F0      0x8   Misc:                          0x10000   
+0x2F0      0x8   Misc_PhysicalAddress:          0x10000   
+0x2F0      0x8   Misc_VirtualSize:              0x10000   
+0x2F4      0xC   VirtualAddress:                0xFE000   
+0x2F8      0x10  SizeOfRawData:                 0x0       
+0x2FC      0x14  PointerToRawData:              0x5EE00   
+0x300      0x18  PointerToRelocations:          0x0       
+0x304      0x1C  PointerToLinenumbers:          0x0       
+0x308      0x20  NumberOfRelocations:           0x0       
+0x30A      0x22  NumberOfLinenumbers:           0x0       
+0x30C      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 0.000000 (Min=0.0, Max=8.0)
+MD5     hash: d41d8cd98f00b204e9800998ecf8427e
+SHA-1   hash: da39a3ee5e6b4b0d3255bfef95601890afd80709
+SHA-256 hash: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SHA-512 hash: cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e
+
+[IMAGE_SECTION_HEADER]
+0x310      0x0   Name:                          .rsrc
+0x318      0x8   Misc:                          0x1A000   
+0x318      0x8   Misc_PhysicalAddress:          0x1A000   
+0x318      0x8   Misc_VirtualSize:              0x1A000   
+0x31C      0xC   VirtualAddress:                0x10E000  
+0x320      0x10  SizeOfRawData:                 0x6E00    
+0x324      0x14  PointerToRawData:              0x5EE00   
+0x328      0x18  PointerToRelocations:          0x0       
+0x32C      0x1C  PointerToLinenumbers:          0x0       
+0x330      0x20  NumberOfRelocations:           0x0       
+0x332      0x22  NumberOfLinenumbers:           0x0       
+0x334      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 7.359192 (Min=0.0, Max=8.0)
+MD5     hash: 13317a1d425c32f18aa3e275e657fbc9
+SHA-1   hash: 41a633bdc52cc78f3989720bc4b250350abdec36
+SHA-256 hash: 49c99f5a8db80ac1c22e8be5c55933f5517f20e8835670e919abc3bb6b565eac
+SHA-512 hash: d5cfbf64bf785cbb5f5341470a2615a6445b551c01d008e18a3b8ef562182072c2c00708a92f6cc36379d534454a4d1aff7a6b59b5df3df14b40218e3d0a51fc
+
+[IMAGE_SECTION_HEADER]
+0x338      0x0   Name:                          .aspack
+0x340      0x8   Misc:                          0x2000    
+0x340      0x8   Misc_PhysicalAddress:          0x2000    
+0x340      0x8   Misc_VirtualSize:              0x2000    
+0x344      0xC   VirtualAddress:                0x128000  
+0x348      0x10  SizeOfRawData:                 0x2000    
+0x34C      0x14  PointerToRawData:              0x65C00   
+0x350      0x18  PointerToRelocations:          0x0       
+0x354      0x1C  PointerToLinenumbers:          0x0       
+0x358      0x20  NumberOfRelocations:           0x0       
+0x35A      0x22  NumberOfLinenumbers:           0x0       
+0x35C      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 5.530014 (Min=0.0, Max=8.0)
+MD5     hash: 4aecfeb7962a1dfb367dee0f2ed8aefd
+SHA-1   hash: f49fad93de89ecd95ffd98d9cac885463008728b
+SHA-256 hash: 76b4f7ce0408e35f27fe0842cf914d2d798f823c0fa6f8003db8fa5cd5a1aa54
+SHA-512 hash: 2fe4590707cce53a093af49bb73ab1b9a8af5257193bebe4bb666428b0b5e44de207b42b7709be03d788f757798f78c41925b855163aace9628a013240378df6
+
+[IMAGE_SECTION_HEADER]
+0x360      0x0   Name:                          .adata
+0x368      0x8   Misc:                          0x1000    
+0x368      0x8   Misc_PhysicalAddress:          0x1000    
+0x368      0x8   Misc_VirtualSize:              0x1000    
+0x36C      0xC   VirtualAddress:                0x12A000  
+0x370      0x10  SizeOfRawData:                 0x0       
+0x374      0x14  PointerToRawData:              0x67C00   
+0x378      0x18  PointerToRelocations:          0x0       
+0x37C      0x1C  PointerToLinenumbers:          0x0       
+0x380      0x20  NumberOfRelocations:           0x0       
+0x382      0x22  NumberOfLinenumbers:           0x0       
+0x384      0x24  Characteristics:               0xC0000040
+Flags: IMAGE_SCN_CNT_INITIALIZED_DATA, IMAGE_SCN_MEM_READ, IMAGE_SCN_MEM_WRITE
+Entropy: 0.000000 (Min=0.0, Max=8.0)
+MD5     hash: d41d8cd98f00b204e9800998ecf8427e
+SHA-1   hash: da39a3ee5e6b4b0d3255bfef95601890afd80709
+SHA-256 hash: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SHA-512 hash: cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e
+
+----------Directories----------
+
+[IMAGE_DIRECTORY_ENTRY_EXPORT]
+0x178      0x0   VirtualAddress:                0x0       
+0x17C      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_IMPORT]
+0x180      0x0   VirtualAddress:                0x128FAC  
+0x184      0x4   Size:                          0x368     
+[IMAGE_DIRECTORY_ENTRY_RESOURCE]
+0x188      0x0   VirtualAddress:                0x10E000  
+0x18C      0x4   Size:                          0x19C00   
+[IMAGE_DIRECTORY_ENTRY_EXCEPTION]
+0x190      0x0   VirtualAddress:                0x0       
+0x194      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_SECURITY]
+0x198      0x0   VirtualAddress:                0x0       
+0x19C      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_BASERELOC]
+0x1A0      0x0   VirtualAddress:                0x128F54  
+0x1A4      0x4   Size:                          0x8       
+[IMAGE_DIRECTORY_ENTRY_DEBUG]
+0x1A8      0x0   VirtualAddress:                0x0       
+0x1AC      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_COPYRIGHT]
+0x1B0      0x0   VirtualAddress:                0x0       
+0x1B4      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_GLOBALPTR]
+0x1B8      0x0   VirtualAddress:                0x0       
+0x1BC      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_TLS]
+0x1C0      0x0   VirtualAddress:                0x128F3C  
+0x1C4      0x4   Size:                          0x18      
+[IMAGE_DIRECTORY_ENTRY_LOAD_CONFIG]
+0x1C8      0x0   VirtualAddress:                0x0       
+0x1CC      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_BOUND_IMPORT]
+0x1D0      0x0   VirtualAddress:                0x0       
+0x1D4      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_IAT]
+0x1D8      0x0   VirtualAddress:                0x0       
+0x1DC      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_DELAY_IMPORT]
+0x1E0      0x0   VirtualAddress:                0x0       
+0x1E4      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_COM_DESCRIPTOR]
+0x1E8      0x0   VirtualAddress:                0x0       
+0x1EC      0x4   Size:                          0x0       
+[IMAGE_DIRECTORY_ENTRY_RESERVED]
+0x1F0      0x0   VirtualAddress:                0x0       
+0x1F4      0x4   Size:                          0x100000  
+
+----------Imported symbols----------
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66BAC    0x0   OriginalFirstThunk:            0x0       
+0x66BAC    0x0   Characteristics:               0x0       
+0x66BB0    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66BB4    0x8   ForwarderChain:                0x0       
+0x66BB8    0xC   Name:                          0x128F6C  
+0x66BBC    0x10  FirstThunk:                    0x128F5C  
+
+kernel32.dll.GetProcAddress Hint[0]
+kernel32.dll.GetModuleHandleA Hint[0]
+kernel32.dll.LoadLibraryA Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66BC0    0x0   OriginalFirstThunk:            0x0       
+0x66BC0    0x0   Characteristics:               0x0       
+0x66BC4    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66BC8    0x8   ForwarderChain:                0x0       
+0x66BCC    0xC   Name:                          0x1290EC  
+0x66BD0    0x10  FirstThunk:                    0x129195  
+
+user32.dll.GetKeyboardType Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66BD4    0x0   OriginalFirstThunk:            0x0       
+0x66BD4    0x0   Characteristics:               0x0       
+0x66BD8    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66BDC    0x8   ForwarderChain:                0x0       
+0x66BE0    0xC   Name:                          0x1290F7  
+0x66BE4    0x10  FirstThunk:                    0x12919D  
+
+advapi32.dll.RegQueryValueExA Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66BE8    0x0   OriginalFirstThunk:            0x0       
+0x66BE8    0x0   Characteristics:               0x0       
+0x66BEC    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66BF0    0x8   ForwarderChain:                0x0       
+0x66BF4    0xC   Name:                          0x129104  
+0x66BF8    0x10  FirstThunk:                    0x1291A5  
+
+oleaut32.dll.SysFreeString Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66BFC    0x0   OriginalFirstThunk:            0x0       
+0x66BFC    0x0   Characteristics:               0x0       
+0x66C00    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C04    0x8   ForwarderChain:                0x0       
+0x66C08    0xC   Name:                          0x129111  
+0x66C0C    0x10  FirstThunk:                    0x1291AD  
+
+advapi32.dll.RegQueryValueExA Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C10    0x0   OriginalFirstThunk:            0x0       
+0x66C10    0x0   Characteristics:               0x0       
+0x66C14    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C18    0x8   ForwarderChain:                0x0       
+0x66C1C    0xC   Name:                          0x12911E  
+0x66C20    0x10  FirstThunk:                    0x1291B5  
+
+version.dll.VerQueryValueA Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C24    0x0   OriginalFirstThunk:            0x0       
+0x66C24    0x0   Characteristics:               0x0       
+0x66C28    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C2C    0x8   ForwarderChain:                0x0       
+0x66C30    0xC   Name:                          0x12912A  
+0x66C34    0x10  FirstThunk:                    0x1291BD  
+
+gdi32.dll.UnrealizeObject Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C38    0x0   OriginalFirstThunk:            0x0       
+0x66C38    0x0   Characteristics:               0x0       
+0x66C3C    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C40    0x8   ForwarderChain:                0x0       
+0x66C44    0xC   Name:                          0x129134  
+0x66C48    0x10  FirstThunk:                    0x1291C5  
+
+user32.dll.CreateWindowExA Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C4C    0x0   OriginalFirstThunk:            0x0       
+0x66C4C    0x0   Characteristics:               0x0       
+0x66C50    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C54    0x8   ForwarderChain:                0x0       
+0x66C58    0xC   Name:                          0x12913F  
+0x66C5C    0x10  FirstThunk:                    0x1291CD  
+
+oleaut32.dll.SafeArrayPtrOfIndex Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C60    0x0   OriginalFirstThunk:            0x0       
+0x66C60    0x0   Characteristics:               0x0       
+0x66C64    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C68    0x8   ForwarderChain:                0x0       
+0x66C6C    0xC   Name:                          0x12914C  
+0x66C70    0x10  FirstThunk:                    0x1291D5  
+
+ole32.dll.CoTaskMemAlloc Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C74    0x0   OriginalFirstThunk:            0x0       
+0x66C74    0x0   Characteristics:               0x0       
+0x66C78    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C7C    0x8   ForwarderChain:                0x0       
+0x66C80    0xC   Name:                          0x129156  
+0x66C84    0x10  FirstThunk:                    0x1291DD  
+
+oleaut32.dll.GetErrorInfo Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C88    0x0   OriginalFirstThunk:            0x0       
+0x66C88    0x0   Characteristics:               0x0       
+0x66C8C    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66C90    0x8   ForwarderChain:                0x0       
+0x66C94    0xC   Name:                          0x129163  
+0x66C98    0x10  FirstThunk:                    0x1291E5  
+
+comctl32.dll.ImageList_SetIconSize Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66C9C    0x0   OriginalFirstThunk:            0x0       
+0x66C9C    0x0   Characteristics:               0x0       
+0x66CA0    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66CA4    0x8   ForwarderChain:                0x0       
+0x66CA8    0xC   Name:                          0x129170  
+0x66CAC    0x10  FirstThunk:                    0x1291ED  
+
+shell32.dll.ShellExecuteExA Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66CB0    0x0   OriginalFirstThunk:            0x0       
+0x66CB0    0x0   Characteristics:               0x0       
+0x66CB4    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66CB8    0x8   ForwarderChain:                0x0       
+0x66CBC    0xC   Name:                          0x12917C  
+0x66CC0    0x10  FirstThunk:                    0x1291F5  
+
+shell32.dll.SHGetSpecialFolderLocation Hint[0]
+
+[IMAGE_IMPORT_DESCRIPTOR]
+0x66CC4    0x0   OriginalFirstThunk:            0x0       
+0x66CC4    0x0   Characteristics:               0x0       
+0x66CC8    0x4   TimeDateStamp:                 0x0        [Thu Jan  1 00:00:00 1970 UTC]
+0x66CCC    0x8   ForwarderChain:                0x0       
+0x66CD0    0xC   Name:                          0x129188  
+0x66CD4    0x10  FirstThunk:                    0x1291FD  
+
+comdlg32.dll.GetSaveFileNameA Hint[0]
+
+----------Resource directory----------
+
+[IMAGE_RESOURCE_DIRECTORY]
+0x5EE00    0x0   Characteristics:               0x0       
+0x5EE04    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+0x5EE08    0x8   MajorVersion:                  0x0       
+0x5EE0A    0xA   MinorVersion:                  0x0       
+0x5EE0C    0xC   NumberOfNamedEntries:          0x0       
+0x5EE0E    0xE   NumberOfIdEntries:             0x9       
+  Id: [0x1] (RT_CURSOR)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE10    0x0   Name:                          0x1       
+  0x5EE14    0x4   OffsetToData:                  0x80000058
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5EE58    0x0   Characteristics:               0x0       
+    0x5EE5C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5EE60    0x8   MajorVersion:                  0x0       
+    0x5EE62    0xA   MinorVersion:                  0x0       
+    0x5EE64    0xC   NumberOfNamedEntries:          0x0       
+    0x5EE66    0xE   NumberOfIdEntries:             0x9       
+      Id: [0x1]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EE68    0x0   Name:                          0x1       
+      0x5EE6C    0x4   OffsetToData:                  0x80000408
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F208    0x0   Characteristics:               0x0       
+        0x5F20C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F210    0x8   MajorVersion:                  0x0       
+        0x5F212    0xA   MinorVersion:                  0x0       
+        0x5F214    0xC   NumberOfNamedEntries:          0x0       
+        0x5F216    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F218    0x0   Name:                          0x407     
+          0x5F21C    0x4   OffsetToData:                  0xD68     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FB68    0x0   OffsetToData:                  0x10F9D4  
+            0x5FB6C    0x4   Size:                          0x134     
+            0x5FB70    0x8   CodePage:                      0x0       
+            0x5FB74    0xC   Reserved:                      0x0       
+      Id: [0x2]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EE70    0x0   Name:                          0x2       
+      0x5EE74    0x4   OffsetToData:                  0x80000420
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F220    0x0   Characteristics:               0x0       
+        0x5F224    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F228    0x8   MajorVersion:                  0x0       
+        0x5F22A    0xA   MinorVersion:                  0x0       
+        0x5F22C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F22E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F230    0x0   Name:                          0x0       
+          0x5F234    0x4   OffsetToData:                  0xD78     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FB78    0x0   OffsetToData:                  0x10FB08  
+            0x5FB7C    0x4   Size:                          0x134     
+            0x5FB80    0x8   CodePage:                      0x0       
+            0x5FB84    0xC   Reserved:                      0x0       
+      Id: [0x3]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EE78    0x0   Name:                          0x3       
+      0x5EE7C    0x4   OffsetToData:                  0x80000438
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F238    0x0   Characteristics:               0x0       
+        0x5F23C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F240    0x8   MajorVersion:                  0x0       
+        0x5F242    0xA   MinorVersion:                  0x0       
+        0x5F244    0xC   NumberOfNamedEntries:          0x0       
+        0x5F246    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F248    0x0   Name:                          0x0       
+          0x5F24C    0x4   OffsetToData:                  0xD88     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FB88    0x0   OffsetToData:                  0x10FC3C  
+            0x5FB8C    0x4   Size:                          0x134     
+            0x5FB90    0x8   CodePage:                      0x0       
+            0x5FB94    0xC   Reserved:                      0x0       
+      Id: [0x4]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EE80    0x0   Name:                          0x4       
+      0x5EE84    0x4   OffsetToData:                  0x80000450
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F250    0x0   Characteristics:               0x0       
+        0x5F254    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F258    0x8   MajorVersion:                  0x0       
+        0x5F25A    0xA   MinorVersion:                  0x0       
+        0x5F25C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F25E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F260    0x0   Name:                          0x0       
+          0x5F264    0x4   OffsetToData:                  0xD98     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FB98    0x0   OffsetToData:                  0x10FD70  
+            0x5FB9C    0x4   Size:                          0x134     
+            0x5FBA0    0x8   CodePage:                      0x0       
+            0x5FBA4    0xC   Reserved:                      0x0       
+      Id: [0x5]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EE88    0x0   Name:                          0x5       
+      0x5EE8C    0x4   OffsetToData:                  0x80000468
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F268    0x0   Characteristics:               0x0       
+        0x5F26C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F270    0x8   MajorVersion:                  0x0       
+        0x5F272    0xA   MinorVersion:                  0x0       
+        0x5F274    0xC   NumberOfNamedEntries:          0x0       
+        0x5F276    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F278    0x0   Name:                          0x0       
+          0x5F27C    0x4   OffsetToData:                  0xDA8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FBA8    0x0   OffsetToData:                  0x10FEA4  
+            0x5FBAC    0x4   Size:                          0x134     
+            0x5FBB0    0x8   CodePage:                      0x0       
+            0x5FBB4    0xC   Reserved:                      0x0       
+      Id: [0x6]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EE90    0x0   Name:                          0x6       
+      0x5EE94    0x4   OffsetToData:                  0x80000480
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F280    0x0   Characteristics:               0x0       
+        0x5F284    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F288    0x8   MajorVersion:                  0x0       
+        0x5F28A    0xA   MinorVersion:                  0x0       
+        0x5F28C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F28E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F290    0x0   Name:                          0x0       
+          0x5F294    0x4   OffsetToData:                  0xDB8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FBB8    0x0   OffsetToData:                  0x10FFD8  
+            0x5FBBC    0x4   Size:                          0x134     
+            0x5FBC0    0x8   CodePage:                      0x0       
+            0x5FBC4    0xC   Reserved:                      0x0       
+      Id: [0x7]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EE98    0x0   Name:                          0x7       
+      0x5EE9C    0x4   OffsetToData:                  0x80000498
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F298    0x0   Characteristics:               0x0       
+        0x5F29C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F2A0    0x8   MajorVersion:                  0x0       
+        0x5F2A2    0xA   MinorVersion:                  0x0       
+        0x5F2A4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F2A6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F2A8    0x0   Name:                          0x0       
+          0x5F2AC    0x4   OffsetToData:                  0xDC8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FBC8    0x0   OffsetToData:                  0x11010C  
+            0x5FBCC    0x4   Size:                          0x134     
+            0x5FBD0    0x8   CodePage:                      0x0       
+            0x5FBD4    0xC   Reserved:                      0x0       
+      Id: [0x8]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEA0    0x0   Name:                          0x8       
+      0x5EEA4    0x4   OffsetToData:                  0x800004B0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F2B0    0x0   Characteristics:               0x0       
+        0x5F2B4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F2B8    0x8   MajorVersion:                  0x0       
+        0x5F2BA    0xA   MinorVersion:                  0x0       
+        0x5F2BC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F2BE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F2C0    0x0   Name:                          0x407     
+          0x5F2C4    0x4   OffsetToData:                  0xDD8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FBD8    0x0   OffsetToData:                  0x110240  
+            0x5FBDC    0x4   Size:                          0x134     
+            0x5FBE0    0x8   CodePage:                      0x0       
+            0x5FBE4    0xC   Reserved:                      0x0       
+      Id: [0x9]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEA8    0x0   Name:                          0x9       
+      0x5EEAC    0x4   OffsetToData:                  0x800004C8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F2C8    0x0   Characteristics:               0x0       
+        0x5F2CC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F2D0    0x8   MajorVersion:                  0x0       
+        0x5F2D2    0xA   MinorVersion:                  0x0       
+        0x5F2D4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F2D6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F2D8    0x0   Name:                          0x0       
+          0x5F2DC    0x4   OffsetToData:                  0xDE8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FBE8    0x0   OffsetToData:                  0x110374  
+            0x5FBEC    0x4   Size:                          0x134     
+            0x5FBF0    0x8   CodePage:                      0x0       
+            0x5FBF4    0xC   Reserved:                      0x0       
+
+  Id: [0x2] (RT_BITMAP)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE18    0x0   Name:                          0x2       
+  0x5EE1C    0x4   OffsetToData:                  0x800000B0
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5EEB0    0x0   Characteristics:               0x0       
+    0x5EEB4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5EEB8    0x8   MajorVersion:                  0x0       
+    0x5EEBA    0xA   MinorVersion:                  0x0       
+    0x5EEBC    0xC   NumberOfNamedEntries:          0x2C      
+    0x5EEBE    0xE   NumberOfIdEntries:             0x0       
+      Name: [BBABORT]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEC0    0x0   Name:                          0x800013A8
+      0x5EEC4    0x4   OffsetToData:                  0x800004E0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F2E0    0x0   Characteristics:               0x0       
+        0x5F2E4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F2E8    0x8   MajorVersion:                  0x0       
+        0x5F2EA    0xA   MinorVersion:                  0x0       
+        0x5F2EC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F2EE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F2F0    0x0   Name:                          0x0       
+          0x5F2F4    0x4   OffsetToData:                  0xDF8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FBF8    0x0   OffsetToData:                  0x1104A8  
+            0x5FBFC    0x4   Size:                          0x1D0     
+            0x5FC00    0x8   CodePage:                      0x0       
+            0x5FC04    0xC   Reserved:                      0x0       
+      Name: [BBALL]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEC8    0x0   Name:                          0x800013B8
+      0x5EECC    0x4   OffsetToData:                  0x800004F8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F2F8    0x0   Characteristics:               0x0       
+        0x5F2FC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F300    0x8   MajorVersion:                  0x0       
+        0x5F302    0xA   MinorVersion:                  0x0       
+        0x5F304    0xC   NumberOfNamedEntries:          0x0       
+        0x5F306    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F308    0x0   Name:                          0x0       
+          0x5F30C    0x4   OffsetToData:                  0xE08     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC08    0x0   OffsetToData:                  0x110678  
+            0x5FC0C    0x4   Size:                          0x1E4     
+            0x5FC10    0x8   CodePage:                      0x0       
+            0x5FC14    0xC   Reserved:                      0x0       
+      Name: [BBCANCEL]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EED0    0x0   Name:                          0x800013C4
+      0x5EED4    0x4   OffsetToData:                  0x80000510
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F310    0x0   Characteristics:               0x0       
+        0x5F314    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F318    0x8   MajorVersion:                  0x0       
+        0x5F31A    0xA   MinorVersion:                  0x0       
+        0x5F31C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F31E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F320    0x0   Name:                          0x0       
+          0x5F324    0x4   OffsetToData:                  0xE18     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC18    0x0   OffsetToData:                  0x11085C  
+            0x5FC1C    0x4   Size:                          0x1D0     
+            0x5FC20    0x8   CodePage:                      0x0       
+            0x5FC24    0xC   Reserved:                      0x0       
+      Name: [BBCLOSE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EED8    0x0   Name:                          0x800013D6
+      0x5EEDC    0x4   OffsetToData:                  0x80000528
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F328    0x0   Characteristics:               0x0       
+        0x5F32C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F330    0x8   MajorVersion:                  0x0       
+        0x5F332    0xA   MinorVersion:                  0x0       
+        0x5F334    0xC   NumberOfNamedEntries:          0x0       
+        0x5F336    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F338    0x0   Name:                          0x0       
+          0x5F33C    0x4   OffsetToData:                  0xE28     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC28    0x0   OffsetToData:                  0x110A2C  
+            0x5FC2C    0x4   Size:                          0x1D0     
+            0x5FC30    0x8   CodePage:                      0x0       
+            0x5FC34    0xC   Reserved:                      0x0       
+      Name: [BBHELP]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEE0    0x0   Name:                          0x800013E6
+      0x5EEE4    0x4   OffsetToData:                  0x80000540
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F340    0x0   Characteristics:               0x0       
+        0x5F344    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F348    0x8   MajorVersion:                  0x0       
+        0x5F34A    0xA   MinorVersion:                  0x0       
+        0x5F34C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F34E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F350    0x0   Name:                          0x0       
+          0x5F354    0x4   OffsetToData:                  0xE38     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC38    0x0   OffsetToData:                  0x110BFC  
+            0x5FC3C    0x4   Size:                          0x1D0     
+            0x5FC40    0x8   CodePage:                      0x0       
+            0x5FC44    0xC   Reserved:                      0x0       
+      Name: [BBIGNORE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEE8    0x0   Name:                          0x800013F4
+      0x5EEEC    0x4   OffsetToData:                  0x80000558
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F358    0x0   Characteristics:               0x0       
+        0x5F35C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F360    0x8   MajorVersion:                  0x0       
+        0x5F362    0xA   MinorVersion:                  0x0       
+        0x5F364    0xC   NumberOfNamedEntries:          0x0       
+        0x5F366    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F368    0x0   Name:                          0x0       
+          0x5F36C    0x4   OffsetToData:                  0xE48     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC48    0x0   OffsetToData:                  0x110DCC  
+            0x5FC4C    0x4   Size:                          0x1D0     
+            0x5FC50    0x8   CodePage:                      0x0       
+            0x5FC54    0xC   Reserved:                      0x0       
+      Name: [BBNO]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEF0    0x0   Name:                          0x80001406
+      0x5EEF4    0x4   OffsetToData:                  0x80000570
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F370    0x0   Characteristics:               0x0       
+        0x5F374    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F378    0x8   MajorVersion:                  0x0       
+        0x5F37A    0xA   MinorVersion:                  0x0       
+        0x5F37C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F37E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F380    0x0   Name:                          0x0       
+          0x5F384    0x4   OffsetToData:                  0xE58     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC58    0x0   OffsetToData:                  0x110F9C  
+            0x5FC5C    0x4   Size:                          0x1D0     
+            0x5FC60    0x8   CodePage:                      0x0       
+            0x5FC64    0xC   Reserved:                      0x0       
+      Name: [BBOK]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EEF8    0x0   Name:                          0x80001410
+      0x5EEFC    0x4   OffsetToData:                  0x80000588
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F388    0x0   Characteristics:               0x0       
+        0x5F38C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F390    0x8   MajorVersion:                  0x0       
+        0x5F392    0xA   MinorVersion:                  0x0       
+        0x5F394    0xC   NumberOfNamedEntries:          0x0       
+        0x5F396    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F398    0x0   Name:                          0x0       
+          0x5F39C    0x4   OffsetToData:                  0xE68     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC68    0x0   OffsetToData:                  0x11116C  
+            0x5FC6C    0x4   Size:                          0x1D0     
+            0x5FC70    0x8   CodePage:                      0x0       
+            0x5FC74    0xC   Reserved:                      0x0       
+      Name: [BBRETRY]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF00    0x0   Name:                          0x8000141A
+      0x5EF04    0x4   OffsetToData:                  0x800005A0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F3A0    0x0   Characteristics:               0x0       
+        0x5F3A4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F3A8    0x8   MajorVersion:                  0x0       
+        0x5F3AA    0xA   MinorVersion:                  0x0       
+        0x5F3AC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F3AE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F3B0    0x0   Name:                          0x0       
+          0x5F3B4    0x4   OffsetToData:                  0xE78     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC78    0x0   OffsetToData:                  0x11133C  
+            0x5FC7C    0x4   Size:                          0x1D0     
+            0x5FC80    0x8   CodePage:                      0x0       
+            0x5FC84    0xC   Reserved:                      0x0       
+      Name: [BBYES]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF08    0x0   Name:                          0x8000142A
+      0x5EF0C    0x4   OffsetToData:                  0x800005B8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F3B8    0x0   Characteristics:               0x0       
+        0x5F3BC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F3C0    0x8   MajorVersion:                  0x0       
+        0x5F3C2    0xA   MinorVersion:                  0x0       
+        0x5F3C4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F3C6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F3C8    0x0   Name:                          0x0       
+          0x5F3CC    0x4   OffsetToData:                  0xE88     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC88    0x0   OffsetToData:                  0x11150C  
+            0x5FC8C    0x4   Size:                          0x1D0     
+            0x5FC90    0x8   CodePage:                      0x0       
+            0x5FC94    0xC   Reserved:                      0x0       
+      Name: [CDROM]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF10    0x0   Name:                          0x80001436
+      0x5EF14    0x4   OffsetToData:                  0x800005D0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F3D0    0x0   Characteristics:               0x0       
+        0x5F3D4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F3D8    0x8   MajorVersion:                  0x0       
+        0x5F3DA    0xA   MinorVersion:                  0x0       
+        0x5F3DC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F3DE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F3E0    0x0   Name:                          0x0       
+          0x5F3E4    0x4   OffsetToData:                  0xE98     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FC98    0x0   OffsetToData:                  0x1116DC  
+            0x5FC9C    0x4   Size:                          0xC0      
+            0x5FCA0    0x8   CodePage:                      0x0       
+            0x5FCA4    0xC   Reserved:                      0x0       
+      Name: [CLOSEDFOLDER]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF18    0x0   Name:                          0x80001442
+      0x5EF1C    0x4   OffsetToData:                  0x800005E8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F3E8    0x0   Characteristics:               0x0       
+        0x5F3EC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F3F0    0x8   MajorVersion:                  0x0       
+        0x5F3F2    0xA   MinorVersion:                  0x0       
+        0x5F3F4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F3F6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F3F8    0x0   Name:                          0x0       
+          0x5F3FC    0x4   OffsetToData:                  0xEA8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FCA8    0x0   OffsetToData:                  0x11179C  
+            0x5FCAC    0x4   Size:                          0xE0      
+            0x5FCB0    0x8   CodePage:                      0x0       
+            0x5FCB4    0xC   Reserved:                      0x0       
+      Name: [CURRENTFOLDER]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF20    0x0   Name:                          0x8000145C
+      0x5EF24    0x4   OffsetToData:                  0x80000600
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F400    0x0   Characteristics:               0x0       
+        0x5F404    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F408    0x8   MajorVersion:                  0x0       
+        0x5F40A    0xA   MinorVersion:                  0x0       
+        0x5F40C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F40E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F410    0x0   Name:                          0x0       
+          0x5F414    0x4   OffsetToData:                  0xEB8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FCB8    0x0   OffsetToData:                  0x11187C  
+            0x5FCBC    0x4   Size:                          0xE0      
+            0x5FCC0    0x8   CodePage:                      0x0       
+            0x5FCC4    0xC   Reserved:                      0x0       
+      Name: [EXECUTABLE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF28    0x0   Name:                          0x80001478
+      0x5EF2C    0x4   OffsetToData:                  0x80000618
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F418    0x0   Characteristics:               0x0       
+        0x5F41C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F420    0x8   MajorVersion:                  0x0       
+        0x5F422    0xA   MinorVersion:                  0x0       
+        0x5F424    0xC   NumberOfNamedEntries:          0x0       
+        0x5F426    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F428    0x0   Name:                          0x0       
+          0x5F42C    0x4   OffsetToData:                  0xEC8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FCC8    0x0   OffsetToData:                  0x11195C  
+            0x5FCCC    0x4   Size:                          0xE0      
+            0x5FCD0    0x8   CodePage:                      0x0       
+            0x5FCD4    0xC   Reserved:                      0x0       
+      Name: [FLOPPY]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF30    0x0   Name:                          0x8000148E
+      0x5EF34    0x4   OffsetToData:                  0x80000630
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F430    0x0   Characteristics:               0x0       
+        0x5F434    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F438    0x8   MajorVersion:                  0x0       
+        0x5F43A    0xA   MinorVersion:                  0x0       
+        0x5F43C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F43E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F440    0x0   Name:                          0x0       
+          0x5F444    0x4   OffsetToData:                  0xED8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FCD8    0x0   OffsetToData:                  0x111A3C  
+            0x5FCDC    0x4   Size:                          0xC0      
+            0x5FCE0    0x8   CodePage:                      0x0       
+            0x5FCE4    0xC   Reserved:                      0x0       
+      Name: [HARD]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF38    0x0   Name:                          0x8000149C
+      0x5EF3C    0x4   OffsetToData:                  0x80000648
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F448    0x0   Characteristics:               0x0       
+        0x5F44C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F450    0x8   MajorVersion:                  0x0       
+        0x5F452    0xA   MinorVersion:                  0x0       
+        0x5F454    0xC   NumberOfNamedEntries:          0x0       
+        0x5F456    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F458    0x0   Name:                          0x0       
+          0x5F45C    0x4   OffsetToData:                  0xEE8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FCE8    0x0   OffsetToData:                  0x111AFC  
+            0x5FCEC    0x4   Size:                          0xC0      
+            0x5FCF0    0x8   CodePage:                      0x0       
+            0x5FCF4    0xC   Reserved:                      0x0       
+      Name: [JVCUSTOMDATEEDITGLYPH]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF40    0x0   Name:                          0x800014A6
+      0x5EF44    0x4   OffsetToData:                  0x80000660
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F460    0x0   Characteristics:               0x0       
+        0x5F464    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F468    0x8   MajorVersion:                  0x0       
+        0x5F46A    0xA   MinorVersion:                  0x0       
+        0x5F46C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F46E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F470    0x0   Name:                          0x407     
+          0x5F474    0x4   OffsetToData:                  0xEF8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FCF8    0x0   OffsetToData:                  0x111BBC  
+            0x5FCFC    0x4   Size:                          0x128     
+            0x5FD00    0x8   CodePage:                      0x0       
+            0x5FD04    0xC   Reserved:                      0x0       
+      Name: [JVDIRECTORYEDITGLYPH]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF48    0x0   Name:                          0x800014D2
+      0x5EF4C    0x4   OffsetToData:                  0x80000678
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F478    0x0   Characteristics:               0x0       
+        0x5F47C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F480    0x8   MajorVersion:                  0x0       
+        0x5F482    0xA   MinorVersion:                  0x0       
+        0x5F484    0xC   NumberOfNamedEntries:          0x0       
+        0x5F486    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F488    0x0   Name:                          0x407     
+          0x5F48C    0x4   OffsetToData:                  0xF08     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD08    0x0   OffsetToData:                  0x111CE4  
+            0x5FD0C    0x4   Size:                          0xC8      
+            0x5FD10    0x8   CodePage:                      0x0       
+            0x5FD14    0xC   Reserved:                      0x0       
+      Name: [JVDIRECTORYEDITXPGLYPH]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF50    0x0   Name:                          0x800014FC
+      0x5EF54    0x4   OffsetToData:                  0x80000690
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F490    0x0   Characteristics:               0x0       
+        0x5F494    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F498    0x8   MajorVersion:                  0x0       
+        0x5F49A    0xA   MinorVersion:                  0x0       
+        0x5F49C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F49E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F4A0    0x0   Name:                          0x407     
+          0x5F4A4    0x4   OffsetToData:                  0xF18     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD18    0x0   OffsetToData:                  0x111DAC  
+            0x5FD1C    0x4   Size:                          0xC8      
+            0x5FD20    0x8   CodePage:                      0x0       
+            0x5FD24    0xC   Reserved:                      0x0       
+      Name: [JVFILENAMEEDITGLYPH]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF58    0x0   Name:                          0x8000152A
+      0x5EF5C    0x4   OffsetToData:                  0x800006A8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F4A8    0x0   Characteristics:               0x0       
+        0x5F4AC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F4B0    0x8   MajorVersion:                  0x0       
+        0x5F4B2    0xA   MinorVersion:                  0x0       
+        0x5F4B4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F4B6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F4B8    0x0   Name:                          0x407     
+          0x5F4BC    0x4   OffsetToData:                  0xF28     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD28    0x0   OffsetToData:                  0x111E74  
+            0x5FD2C    0x4   Size:                          0xC8      
+            0x5FD30    0x8   CodePage:                      0x0       
+            0x5FD34    0xC   Reserved:                      0x0       
+      Name: [JVFILENAMEEDITXPGLYPH]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF60    0x0   Name:                          0x80001552
+      0x5EF64    0x4   OffsetToData:                  0x800006C0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F4C0    0x0   Characteristics:               0x0       
+        0x5F4C4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F4C8    0x8   MajorVersion:                  0x0       
+        0x5F4CA    0xA   MinorVersion:                  0x0       
+        0x5F4CC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F4CE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F4D0    0x0   Name:                          0x407     
+          0x5F4D4    0x4   OffsetToData:                  0xF38     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD38    0x0   OffsetToData:                  0x111F3C  
+            0x5FD3C    0x4   Size:                          0xC8      
+            0x5FD40    0x8   CodePage:                      0x0       
+            0x5FD44    0xC   Reserved:                      0x0       
+      Name: [JVXPCHECKBOXCHECKBOX]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF68    0x0   Name:                          0x8000157E
+      0x5EF6C    0x4   OffsetToData:                  0x800006D8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F4D8    0x0   Characteristics:               0x0       
+        0x5F4DC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F4E0    0x8   MajorVersion:                  0x0       
+        0x5F4E2    0xA   MinorVersion:                  0x0       
+        0x5F4E4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F4E6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F4E8    0x0   Name:                          0x40C     
+          0x5F4EC    0x4   OffsetToData:                  0xF48     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD48    0x0   OffsetToData:                  0x112004  
+            0x5FD4C    0x4   Size:                          0x460     
+            0x5FD50    0x8   CodePage:                      0x0       
+            0x5FD54    0xC   Reserved:                      0x0       
+      Name: [JVXPCHECKBOXCHECKBOXGRAY]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF70    0x0   Name:                          0x800015A8
+      0x5EF74    0x4   OffsetToData:                  0x800006F0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F4F0    0x0   Characteristics:               0x0       
+        0x5F4F4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F4F8    0x8   MajorVersion:                  0x0       
+        0x5F4FA    0xA   MinorVersion:                  0x0       
+        0x5F4FC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F4FE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F500    0x0   Name:                          0x40C     
+          0x5F504    0x4   OffsetToData:                  0xF58     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD58    0x0   OffsetToData:                  0x112464  
+            0x5FD5C    0x4   Size:                          0x460     
+            0x5FD60    0x8   CodePage:                      0x0       
+            0x5FD64    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMTOOLBUTTONARROWLEFT]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF78    0x0   Name:                          0x800015DA
+      0x5EF7C    0x4   OffsetToData:                  0x80000708
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F508    0x0   Characteristics:               0x0       
+        0x5F50C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F510    0x8   MajorVersion:                  0x0       
+        0x5F512    0xA   MinorVersion:                  0x0       
+        0x5F514    0xC   NumberOfNamedEntries:          0x0       
+        0x5F516    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F518    0x0   Name:                          0x40C     
+          0x5F51C    0x4   OffsetToData:                  0xF68     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD68    0x0   OffsetToData:                  0x1128C4  
+            0x5FD6C    0x4   Size:                          0xB0      
+            0x5FD70    0x8   CodePage:                      0x0       
+            0x5FD74    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMTOOLBUTTONARROWRIGHT]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF80    0x0   Name:                          0x80001616
+      0x5EF84    0x4   OffsetToData:                  0x80000720
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F520    0x0   Characteristics:               0x0       
+        0x5F524    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F528    0x8   MajorVersion:                  0x0       
+        0x5F52A    0xA   MinorVersion:                  0x0       
+        0x5F52C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F52E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F530    0x0   Name:                          0x40C     
+          0x5F534    0x4   OffsetToData:                  0xF78     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD78    0x0   OffsetToData:                  0x112974  
+            0x5FD7C    0x4   Size:                          0xB0      
+            0x5FD80    0x8   CodePage:                      0x0       
+            0x5FD84    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMTOOLBUTTONCLOSE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF88    0x0   Name:                          0x80001654
+      0x5EF8C    0x4   OffsetToData:                  0x80000738
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F538    0x0   Characteristics:               0x0       
+        0x5F53C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F540    0x8   MajorVersion:                  0x0       
+        0x5F542    0xA   MinorVersion:                  0x0       
+        0x5F544    0xC   NumberOfNamedEntries:          0x0       
+        0x5F546    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F548    0x0   Name:                          0x40C     
+          0x5F54C    0x4   OffsetToData:                  0xF88     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD88    0x0   OffsetToData:                  0x112A24  
+            0x5FD8C    0x4   Size:                          0xB0      
+            0x5FD90    0x8   CodePage:                      0x0       
+            0x5FD94    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMTOOLBUTTONMAXIMIZE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF90    0x0   Name:                          0x80001688
+      0x5EF94    0x4   OffsetToData:                  0x80000750
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F550    0x0   Characteristics:               0x0       
+        0x5F554    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F558    0x8   MajorVersion:                  0x0       
+        0x5F55A    0xA   MinorVersion:                  0x0       
+        0x5F55C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F55E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F560    0x0   Name:                          0x40C     
+          0x5F564    0x4   OffsetToData:                  0xF98     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FD98    0x0   OffsetToData:                  0x112AD4  
+            0x5FD9C    0x4   Size:                          0xB0      
+            0x5FDA0    0x8   CodePage:                      0x0       
+            0x5FDA4    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMTOOLBUTTONMINIMIZE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EF98    0x0   Name:                          0x800016C2
+      0x5EF9C    0x4   OffsetToData:                  0x80000768
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F568    0x0   Characteristics:               0x0       
+        0x5F56C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F570    0x8   MajorVersion:                  0x0       
+        0x5F572    0xA   MinorVersion:                  0x0       
+        0x5F574    0xC   NumberOfNamedEntries:          0x0       
+        0x5F576    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F578    0x0   Name:                          0x40C     
+          0x5F57C    0x4   OffsetToData:                  0xFA8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FDA8    0x0   OffsetToData:                  0x112B84  
+            0x5FDAC    0x4   Size:                          0xB0      
+            0x5FDB0    0x8   CodePage:                      0x0       
+            0x5FDB4    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMTOOLBUTTONPOPUP]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFA0    0x0   Name:                          0x800016FC
+      0x5EFA4    0x4   OffsetToData:                  0x80000780
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F580    0x0   Characteristics:               0x0       
+        0x5F584    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F588    0x8   MajorVersion:                  0x0       
+        0x5F58A    0xA   MinorVersion:                  0x0       
+        0x5F58C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F58E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F590    0x0   Name:                          0x40C     
+          0x5F594    0x4   OffsetToData:                  0xFB8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FDB8    0x0   OffsetToData:                  0x112C34  
+            0x5FDBC    0x4   Size:                          0x78      
+            0x5FDC0    0x8   CodePage:                      0x0       
+            0x5FDC4    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMTOOLBUTTONRESTORE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFA8    0x0   Name:                          0x80001730
+      0x5EFAC    0x4   OffsetToData:                  0x80000798
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F598    0x0   Characteristics:               0x0       
+        0x5F59C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F5A0    0x8   MajorVersion:                  0x0       
+        0x5F5A2    0xA   MinorVersion:                  0x0       
+        0x5F5A4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F5A6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [12,1][LANG_FRENCH,SUBLANG_FRENCH]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F5A8    0x0   Name:                          0x40C     
+          0x5F5AC    0x4   OffsetToData:                  0xFC8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FDC8    0x0   OffsetToData:                  0x112CAC  
+            0x5FDCC    0x4   Size:                          0xB0      
+            0x5FDD0    0x8   CodePage:                      0x0       
+            0x5FDD4    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMWINXPBARCOLLAPSE0]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFB0    0x0   Name:                          0x80001768
+      0x5EFB4    0x4   OffsetToData:                  0x800007B0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F5B0    0x0   Characteristics:               0x0       
+        0x5F5B4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F5B8    0x8   MajorVersion:                  0x0       
+        0x5F5BA    0xA   MinorVersion:                  0x0       
+        0x5F5BC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F5BE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F5C0    0x0   Name:                          0x407     
+          0x5F5C4    0x4   OffsetToData:                  0xFD8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FDD8    0x0   OffsetToData:                  0x112D5C  
+            0x5FDDC    0x4   Size:                          0x418     
+            0x5FDE0    0x8   CodePage:                      0x0       
+            0x5FDE4    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMWINXPBARCOLLAPSE1]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFB8    0x0   Name:                          0x800017A0
+      0x5EFBC    0x4   OffsetToData:                  0x800007C8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F5C8    0x0   Characteristics:               0x0       
+        0x5F5CC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F5D0    0x8   MajorVersion:                  0x0       
+        0x5F5D2    0xA   MinorVersion:                  0x0       
+        0x5F5D4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F5D6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F5D8    0x0   Name:                          0x407     
+          0x5F5DC    0x4   OffsetToData:                  0xFE8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FDE8    0x0   OffsetToData:                  0x113174  
+            0x5FDEC    0x4   Size:                          0x418     
+            0x5FDF0    0x8   CodePage:                      0x0       
+            0x5FDF4    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMWINXPBARCOLLAPSE2]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFC0    0x0   Name:                          0x800017D8
+      0x5EFC4    0x4   OffsetToData:                  0x800007E0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F5E0    0x0   Characteristics:               0x0       
+        0x5F5E4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F5E8    0x8   MajorVersion:                  0x0       
+        0x5F5EA    0xA   MinorVersion:                  0x0       
+        0x5F5EC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F5EE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F5F0    0x0   Name:                          0x407     
+          0x5F5F4    0x4   OffsetToData:                  0xFF8     
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FDF8    0x0   OffsetToData:                  0x11358C  
+            0x5FDFC    0x4   Size:                          0x418     
+            0x5FE00    0x8   CodePage:                      0x0       
+            0x5FE04    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMWINXPBAREXPAND0]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFC8    0x0   Name:                          0x80001810
+      0x5EFCC    0x4   OffsetToData:                  0x800007F8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F5F8    0x0   Characteristics:               0x0       
+        0x5F5FC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F600    0x8   MajorVersion:                  0x0       
+        0x5F602    0xA   MinorVersion:                  0x0       
+        0x5F604    0xC   NumberOfNamedEntries:          0x0       
+        0x5F606    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F608    0x0   Name:                          0x407     
+          0x5F60C    0x4   OffsetToData:                  0x1008    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE08    0x0   OffsetToData:                  0x1139A4  
+            0x5FE0C    0x4   Size:                          0x418     
+            0x5FE10    0x8   CodePage:                      0x0       
+            0x5FE14    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMWINXPBAREXPAND1]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFD0    0x0   Name:                          0x80001844
+      0x5EFD4    0x4   OffsetToData:                  0x80000810
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F610    0x0   Characteristics:               0x0       
+        0x5F614    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F618    0x8   MajorVersion:                  0x0       
+        0x5F61A    0xA   MinorVersion:                  0x0       
+        0x5F61C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F61E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F620    0x0   Name:                          0x407     
+          0x5F624    0x4   OffsetToData:                  0x1018    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE18    0x0   OffsetToData:                  0x113DBC  
+            0x5FE1C    0x4   Size:                          0x418     
+            0x5FE20    0x8   CodePage:                      0x0       
+            0x5FE24    0xC   Reserved:                      0x0       
+      Name: [JVXPCUSTOMWINXPBAREXPAND2]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFD8    0x0   Name:                          0x80001878
+      0x5EFDC    0x4   OffsetToData:                  0x80000828
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F628    0x0   Characteristics:               0x0       
+        0x5F62C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F630    0x8   MajorVersion:                  0x0       
+        0x5F632    0xA   MinorVersion:                  0x0       
+        0x5F634    0xC   NumberOfNamedEntries:          0x0       
+        0x5F636    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F638    0x0   Name:                          0x407     
+          0x5F63C    0x4   OffsetToData:                  0x1028    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE28    0x0   OffsetToData:                  0x1141D4  
+            0x5FE2C    0x4   Size:                          0x1A0     
+            0x5FE30    0x8   CodePage:                      0x0       
+            0x5FE34    0xC   Reserved:                      0x0       
+      Name: [KNOWNFILE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFE0    0x0   Name:                          0x800018AC
+      0x5EFE4    0x4   OffsetToData:                  0x80000840
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F640    0x0   Characteristics:               0x0       
+        0x5F644    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F648    0x8   MajorVersion:                  0x0       
+        0x5F64A    0xA   MinorVersion:                  0x0       
+        0x5F64C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F64E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F650    0x0   Name:                          0x0       
+          0x5F654    0x4   OffsetToData:                  0x1038    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE38    0x0   OffsetToData:                  0x114374  
+            0x5FE3C    0x4   Size:                          0xE0      
+            0x5FE40    0x8   CodePage:                      0x0       
+            0x5FE44    0xC   Reserved:                      0x0       
+      Name: [NETWORK]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFE8    0x0   Name:                          0x800018C0
+      0x5EFEC    0x4   OffsetToData:                  0x80000858
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F658    0x0   Characteristics:               0x0       
+        0x5F65C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F660    0x8   MajorVersion:                  0x0       
+        0x5F662    0xA   MinorVersion:                  0x0       
+        0x5F664    0xC   NumberOfNamedEntries:          0x0       
+        0x5F666    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F668    0x0   Name:                          0x0       
+          0x5F66C    0x4   OffsetToData:                  0x1048    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE48    0x0   OffsetToData:                  0x114454  
+            0x5FE4C    0x4   Size:                          0xC0      
+            0x5FE50    0x8   CodePage:                      0x0       
+            0x5FE54    0xC   Reserved:                      0x0       
+      Name: [OPENFOLDER]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFF0    0x0   Name:                          0x800018D0
+      0x5EFF4    0x4   OffsetToData:                  0x80000870
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F670    0x0   Characteristics:               0x0       
+        0x5F674    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F678    0x8   MajorVersion:                  0x0       
+        0x5F67A    0xA   MinorVersion:                  0x0       
+        0x5F67C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F67E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F680    0x0   Name:                          0x0       
+          0x5F684    0x4   OffsetToData:                  0x1058    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE58    0x0   OffsetToData:                  0x114514  
+            0x5FE5C    0x4   Size:                          0xE0      
+            0x5FE60    0x8   CodePage:                      0x0       
+            0x5FE64    0xC   Reserved:                      0x0       
+      Name: [PREVIEWGLYPH]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5EFF8    0x0   Name:                          0x800018E6
+      0x5EFFC    0x4   OffsetToData:                  0x80000888
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F688    0x0   Characteristics:               0x0       
+        0x5F68C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F690    0x8   MajorVersion:                  0x0       
+        0x5F692    0xA   MinorVersion:                  0x0       
+        0x5F694    0xC   NumberOfNamedEntries:          0x0       
+        0x5F696    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F698    0x0   Name:                          0x0       
+          0x5F69C    0x4   OffsetToData:                  0x1068    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE68    0x0   OffsetToData:                  0x1145F4  
+            0x5FE6C    0x4   Size:                          0xE8      
+            0x5FE70    0x8   CodePage:                      0x0       
+            0x5FE74    0xC   Reserved:                      0x0       
+      Name: [RAM]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F000    0x0   Name:                          0x80001900
+      0x5F004    0x4   OffsetToData:                  0x800008A0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F6A0    0x0   Characteristics:               0x0       
+        0x5F6A4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F6A8    0x8   MajorVersion:                  0x0       
+        0x5F6AA    0xA   MinorVersion:                  0x0       
+        0x5F6AC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F6AE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F6B0    0x0   Name:                          0x0       
+          0x5F6B4    0x4   OffsetToData:                  0x1078    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE78    0x0   OffsetToData:                  0x1146DC  
+            0x5FE7C    0x4   Size:                          0xC0      
+            0x5FE80    0x8   CodePage:                      0x0       
+            0x5FE84    0xC   Reserved:                      0x0       
+      Name: [SPINDOWN]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F008    0x0   Name:                          0x80001908
+      0x5F00C    0x4   OffsetToData:                  0x800008B8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F6B8    0x0   Characteristics:               0x0       
+        0x5F6BC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F6C0    0x8   MajorVersion:                  0x0       
+        0x5F6C2    0xA   MinorVersion:                  0x0       
+        0x5F6C4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F6C6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F6C8    0x0   Name:                          0x0       
+          0x5F6CC    0x4   OffsetToData:                  0x1088    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE88    0x0   OffsetToData:                  0x11479C  
+            0x5FE8C    0x4   Size:                          0x98      
+            0x5FE90    0x8   CodePage:                      0x0       
+            0x5FE94    0xC   Reserved:                      0x0       
+      Name: [SPINUP]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F010    0x0   Name:                          0x8000191A
+      0x5F014    0x4   OffsetToData:                  0x800008D0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F6D0    0x0   Characteristics:               0x0       
+        0x5F6D4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F6D8    0x8   MajorVersion:                  0x0       
+        0x5F6DA    0xA   MinorVersion:                  0x0       
+        0x5F6DC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F6DE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F6E0    0x0   Name:                          0x0       
+          0x5F6E4    0x4   OffsetToData:                  0x1098    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FE98    0x0   OffsetToData:                  0x114834  
+            0x5FE9C    0x4   Size:                          0x98      
+            0x5FEA0    0x8   CodePage:                      0x0       
+            0x5FEA4    0xC   Reserved:                      0x0       
+      Name: [UNKNOWNFILE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F018    0x0   Name:                          0x80001928
+      0x5F01C    0x4   OffsetToData:                  0x800008E8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F6E8    0x0   Characteristics:               0x0       
+        0x5F6EC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F6F0    0x8   MajorVersion:                  0x0       
+        0x5F6F2    0xA   MinorVersion:                  0x0       
+        0x5F6F4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F6F6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F6F8    0x0   Name:                          0x0       
+          0x5F6FC    0x4   OffsetToData:                  0x10A8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FEA8    0x0   OffsetToData:                  0x1148CC  
+            0x5FEAC    0x4   Size:                          0xE0      
+            0x5FEB0    0x8   CodePage:                      0x0       
+            0x5FEB4    0xC   Reserved:                      0x0       
+
+  Id: [0x3] (RT_ICON)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE20    0x0   Name:                          0x3       
+  0x5EE24    0x4   OffsetToData:                  0x80000220
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5F020    0x0   Characteristics:               0x0       
+    0x5F024    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5F028    0x8   MajorVersion:                  0x0       
+    0x5F02A    0xA   MinorVersion:                  0x0       
+    0x5F02C    0xC   NumberOfNamedEntries:          0x0       
+    0x5F02E    0xE   NumberOfIdEntries:             0x1       
+      Id: [0x1]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F030    0x0   Name:                          0x1       
+      0x5F034    0x4   OffsetToData:                  0x80000900
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F700    0x0   Characteristics:               0x0       
+        0x5F704    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F708    0x8   MajorVersion:                  0x0       
+        0x5F70A    0xA   MinorVersion:                  0x0       
+        0x5F70C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F70E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [9,1][LANG_ENGLISH,SUBLANG_ENGLISH_US]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F710    0x0   Name:                          0x409     
+          0x5F714    0x4   OffsetToData:                  0x10B8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FEB8    0x0   OffsetToData:                  0x129570  
+            0x5FEBC    0x4   Size:                          0x8A8     
+            0x5FEC0    0x8   CodePage:                      0x0       
+            0x5FEC4    0xC   Reserved:                      0x0       
+
+  Id: [0x5] (RT_DIALOG)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE28    0x0   Name:                          0x5       
+  0x5EE2C    0x4   OffsetToData:                  0x80000238
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5F038    0x0   Characteristics:               0x0       
+    0x5F03C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5F040    0x8   MajorVersion:                  0x0       
+    0x5F042    0xA   MinorVersion:                  0x0       
+    0x5F044    0xC   NumberOfNamedEntries:          0x1       
+    0x5F046    0xE   NumberOfIdEntries:             0x0       
+      Name: [DLGTEMPLATE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F048    0x0   Name:                          0x80001940
+      0x5F04C    0x4   OffsetToData:                  0x80000918
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F718    0x0   Characteristics:               0x0       
+        0x5F71C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F720    0x8   MajorVersion:                  0x0       
+        0x5F722    0xA   MinorVersion:                  0x0       
+        0x5F724    0xC   NumberOfNamedEntries:          0x0       
+        0x5F726    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F728    0x0   Name:                          0x0       
+          0x5F72C    0x4   OffsetToData:                  0x10C8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FEC8    0x0   OffsetToData:                  0x115254  
+            0x5FECC    0x4   Size:                          0x52      
+            0x5FED0    0x8   CodePage:                      0x0       
+            0x5FED4    0xC   Reserved:                      0x0       
+
+  Id: [0x6] (RT_STRING)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE30    0x0   Name:                          0x6       
+  0x5EE34    0x4   OffsetToData:                  0x80000250
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5F050    0x0   Characteristics:               0x0       
+    0x5F054    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5F058    0x8   MajorVersion:                  0x0       
+    0x5F05A    0xA   MinorVersion:                  0x0       
+    0x5F05C    0xC   NumberOfNamedEntries:          0x0       
+    0x5F05E    0xE   NumberOfIdEntries:             0x1F      
+      Id: [0xFE2]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F060    0x0   Name:                          0xFE2     
+      0x5F064    0x4   OffsetToData:                  0x80000930
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F730    0x0   Characteristics:               0x0       
+        0x5F734    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F738    0x8   MajorVersion:                  0x0       
+        0x5F73A    0xA   MinorVersion:                  0x0       
+        0x5F73C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F73E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F740    0x0   Name:                          0x0       
+          0x5F744    0x4   OffsetToData:                  0x10D8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FED8    0x0   OffsetToData:                  0x1152A8  
+            0x5FEDC    0x4   Size:                          0xDC      
+            0x5FEE0    0x8   CodePage:                      0x0       
+            0x5FEE4    0xC   Reserved:                      0x0       
+      Id: [0xFE3]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F068    0x0   Name:                          0xFE3     
+      0x5F06C    0x4   OffsetToData:                  0x80000948
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F748    0x0   Characteristics:               0x0       
+        0x5F74C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F750    0x8   MajorVersion:                  0x0       
+        0x5F752    0xA   MinorVersion:                  0x0       
+        0x5F754    0xC   NumberOfNamedEntries:          0x0       
+        0x5F756    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F758    0x0   Name:                          0x0       
+          0x5F75C    0x4   OffsetToData:                  0x10E8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FEE8    0x0   OffsetToData:                  0x115384  
+            0x5FEEC    0x4   Size:                          0x514     
+            0x5FEF0    0x8   CodePage:                      0x0       
+            0x5FEF4    0xC   Reserved:                      0x0       
+      Id: [0xFE4]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F070    0x0   Name:                          0xFE4     
+      0x5F074    0x4   OffsetToData:                  0x80000960
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F760    0x0   Characteristics:               0x0       
+        0x5F764    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F768    0x8   MajorVersion:                  0x0       
+        0x5F76A    0xA   MinorVersion:                  0x0       
+        0x5F76C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F76E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F770    0x0   Name:                          0x0       
+          0x5F774    0x4   OffsetToData:                  0x10F8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FEF8    0x0   OffsetToData:                  0x115898  
+            0x5FEFC    0x4   Size:                          0x8B8     
+            0x5FF00    0x8   CodePage:                      0x0       
+            0x5FF04    0xC   Reserved:                      0x0       
+      Id: [0xFE5]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F078    0x0   Name:                          0xFE5     
+      0x5F07C    0x4   OffsetToData:                  0x80000978
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F778    0x0   Characteristics:               0x0       
+        0x5F77C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F780    0x8   MajorVersion:                  0x0       
+        0x5F782    0xA   MinorVersion:                  0x0       
+        0x5F784    0xC   NumberOfNamedEntries:          0x0       
+        0x5F786    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F788    0x0   Name:                          0x0       
+          0x5F78C    0x4   OffsetToData:                  0x1108    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF08    0x0   OffsetToData:                  0x116150  
+            0x5FF0C    0x4   Size:                          0x82C     
+            0x5FF10    0x8   CodePage:                      0x0       
+            0x5FF14    0xC   Reserved:                      0x0       
+      Id: [0xFE6]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F080    0x0   Name:                          0xFE6     
+      0x5F084    0x4   OffsetToData:                  0x80000990
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F790    0x0   Characteristics:               0x0       
+        0x5F794    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F798    0x8   MajorVersion:                  0x0       
+        0x5F79A    0xA   MinorVersion:                  0x0       
+        0x5F79C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F79E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F7A0    0x0   Name:                          0x0       
+          0x5F7A4    0x4   OffsetToData:                  0x1118    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF18    0x0   OffsetToData:                  0x11697C  
+            0x5FF1C    0x4   Size:                          0x9E4     
+            0x5FF20    0x8   CodePage:                      0x0       
+            0x5FF24    0xC   Reserved:                      0x0       
+      Id: [0xFE7]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F088    0x0   Name:                          0xFE7     
+      0x5F08C    0x4   OffsetToData:                  0x800009A8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F7A8    0x0   Characteristics:               0x0       
+        0x5F7AC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F7B0    0x8   MajorVersion:                  0x0       
+        0x5F7B2    0xA   MinorVersion:                  0x0       
+        0x5F7B4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F7B6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F7B8    0x0   Name:                          0x0       
+          0x5F7BC    0x4   OffsetToData:                  0x1128    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF28    0x0   OffsetToData:                  0x117360  
+            0x5FF2C    0x4   Size:                          0x360     
+            0x5FF30    0x8   CodePage:                      0x0       
+            0x5FF34    0xC   Reserved:                      0x0       
+      Id: [0xFE8]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F090    0x0   Name:                          0xFE8     
+      0x5F094    0x4   OffsetToData:                  0x800009C0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F7C0    0x0   Characteristics:               0x0       
+        0x5F7C4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F7C8    0x8   MajorVersion:                  0x0       
+        0x5F7CA    0xA   MinorVersion:                  0x0       
+        0x5F7CC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F7CE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F7D0    0x0   Name:                          0x0       
+          0x5F7D4    0x4   OffsetToData:                  0x1138    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF38    0x0   OffsetToData:                  0x1176C0  
+            0x5FF3C    0x4   Size:                          0x22C     
+            0x5FF40    0x8   CodePage:                      0x0       
+            0x5FF44    0xC   Reserved:                      0x0       
+      Id: [0xFE9]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F098    0x0   Name:                          0xFE9     
+      0x5F09C    0x4   OffsetToData:                  0x800009D8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F7D8    0x0   Characteristics:               0x0       
+        0x5F7DC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F7E0    0x8   MajorVersion:                  0x0       
+        0x5F7E2    0xA   MinorVersion:                  0x0       
+        0x5F7E4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F7E6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F7E8    0x0   Name:                          0x0       
+          0x5F7EC    0x4   OffsetToData:                  0x1148    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF48    0x0   OffsetToData:                  0x1178EC  
+            0x5FF4C    0x4   Size:                          0x254     
+            0x5FF50    0x8   CodePage:                      0x0       
+            0x5FF54    0xC   Reserved:                      0x0       
+      Id: [0xFEA]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0A0    0x0   Name:                          0xFEA     
+      0x5F0A4    0x4   OffsetToData:                  0x800009F0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F7F0    0x0   Characteristics:               0x0       
+        0x5F7F4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F7F8    0x8   MajorVersion:                  0x0       
+        0x5F7FA    0xA   MinorVersion:                  0x0       
+        0x5F7FC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F7FE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F800    0x0   Name:                          0x0       
+          0x5F804    0x4   OffsetToData:                  0x1158    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF58    0x0   OffsetToData:                  0x117B40  
+            0x5FF5C    0x4   Size:                          0x1B4     
+            0x5FF60    0x8   CodePage:                      0x0       
+            0x5FF64    0xC   Reserved:                      0x0       
+      Id: [0xFEB]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0A8    0x0   Name:                          0xFEB     
+      0x5F0AC    0x4   OffsetToData:                  0x80000A08
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F808    0x0   Characteristics:               0x0       
+        0x5F80C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F810    0x8   MajorVersion:                  0x0       
+        0x5F812    0xA   MinorVersion:                  0x0       
+        0x5F814    0xC   NumberOfNamedEntries:          0x0       
+        0x5F816    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F818    0x0   Name:                          0x0       
+          0x5F81C    0x4   OffsetToData:                  0x1168    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF68    0x0   OffsetToData:                  0x117CF4  
+            0x5FF6C    0x4   Size:                          0x140     
+            0x5FF70    0x8   CodePage:                      0x0       
+            0x5FF74    0xC   Reserved:                      0x0       
+      Id: [0xFEC]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0B0    0x0   Name:                          0xFEC     
+      0x5F0B4    0x4   OffsetToData:                  0x80000A20
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F820    0x0   Characteristics:               0x0       
+        0x5F824    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F828    0x8   MajorVersion:                  0x0       
+        0x5F82A    0xA   MinorVersion:                  0x0       
+        0x5F82C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F82E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F830    0x0   Name:                          0x0       
+          0x5F834    0x4   OffsetToData:                  0x1178    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF78    0x0   OffsetToData:                  0x117E34  
+            0x5FF7C    0x4   Size:                          0x110     
+            0x5FF80    0x8   CodePage:                      0x0       
+            0x5FF84    0xC   Reserved:                      0x0       
+      Id: [0xFED]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0B8    0x0   Name:                          0xFED     
+      0x5F0BC    0x4   OffsetToData:                  0x80000A38
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F838    0x0   Characteristics:               0x0       
+        0x5F83C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F840    0x8   MajorVersion:                  0x0       
+        0x5F842    0xA   MinorVersion:                  0x0       
+        0x5F844    0xC   NumberOfNamedEntries:          0x0       
+        0x5F846    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F848    0x0   Name:                          0x0       
+          0x5F84C    0x4   OffsetToData:                  0x1188    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF88    0x0   OffsetToData:                  0x117F44  
+            0x5FF8C    0x4   Size:                          0x308     
+            0x5FF90    0x8   CodePage:                      0x0       
+            0x5FF94    0xC   Reserved:                      0x0       
+      Id: [0xFEE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0C0    0x0   Name:                          0xFEE     
+      0x5F0C4    0x4   OffsetToData:                  0x80000A50
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F850    0x0   Characteristics:               0x0       
+        0x5F854    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F858    0x8   MajorVersion:                  0x0       
+        0x5F85A    0xA   MinorVersion:                  0x0       
+        0x5F85C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F85E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F860    0x0   Name:                          0x0       
+          0x5F864    0x4   OffsetToData:                  0x1198    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FF98    0x0   OffsetToData:                  0x11824C  
+            0x5FF9C    0x4   Size:                          0x4B0     
+            0x5FFA0    0x8   CodePage:                      0x0       
+            0x5FFA4    0xC   Reserved:                      0x0       
+      Id: [0xFEF]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0C8    0x0   Name:                          0xFEF     
+      0x5F0CC    0x4   OffsetToData:                  0x80000A68
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F868    0x0   Characteristics:               0x0       
+        0x5F86C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F870    0x8   MajorVersion:                  0x0       
+        0x5F872    0xA   MinorVersion:                  0x0       
+        0x5F874    0xC   NumberOfNamedEntries:          0x0       
+        0x5F876    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F878    0x0   Name:                          0x0       
+          0x5F87C    0x4   OffsetToData:                  0x11A8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FFA8    0x0   OffsetToData:                  0x1186FC  
+            0x5FFAC    0x4   Size:                          0x1D8     
+            0x5FFB0    0x8   CodePage:                      0x0       
+            0x5FFB4    0xC   Reserved:                      0x0       
+      Id: [0xFF0]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0D0    0x0   Name:                          0xFF0     
+      0x5F0D4    0x4   OffsetToData:                  0x80000A80
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F880    0x0   Characteristics:               0x0       
+        0x5F884    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F888    0x8   MajorVersion:                  0x0       
+        0x5F88A    0xA   MinorVersion:                  0x0       
+        0x5F88C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F88E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F890    0x0   Name:                          0x0       
+          0x5F894    0x4   OffsetToData:                  0x11B8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FFB8    0x0   OffsetToData:                  0x1188D4  
+            0x5FFBC    0x4   Size:                          0x198     
+            0x5FFC0    0x8   CodePage:                      0x0       
+            0x5FFC4    0xC   Reserved:                      0x0       
+      Id: [0xFF1]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0D8    0x0   Name:                          0xFF1     
+      0x5F0DC    0x4   OffsetToData:                  0x80000A98
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F898    0x0   Characteristics:               0x0       
+        0x5F89C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F8A0    0x8   MajorVersion:                  0x0       
+        0x5F8A2    0xA   MinorVersion:                  0x0       
+        0x5F8A4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F8A6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F8A8    0x0   Name:                          0x0       
+          0x5F8AC    0x4   OffsetToData:                  0x11C8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FFC8    0x0   OffsetToData:                  0x118A6C  
+            0x5FFCC    0x4   Size:                          0x174     
+            0x5FFD0    0x8   CodePage:                      0x0       
+            0x5FFD4    0xC   Reserved:                      0x0       
+      Id: [0xFF2]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0E0    0x0   Name:                          0xFF2     
+      0x5F0E4    0x4   OffsetToData:                  0x80000AB0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F8B0    0x0   Characteristics:               0x0       
+        0x5F8B4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F8B8    0x8   MajorVersion:                  0x0       
+        0x5F8BA    0xA   MinorVersion:                  0x0       
+        0x5F8BC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F8BE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F8C0    0x0   Name:                          0x0       
+          0x5F8C4    0x4   OffsetToData:                  0x11D8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FFD8    0x0   OffsetToData:                  0x118BE0  
+            0x5FFDC    0x4   Size:                          0x34C     
+            0x5FFE0    0x8   CodePage:                      0x0       
+            0x5FFE4    0xC   Reserved:                      0x0       
+      Id: [0xFF3]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0E8    0x0   Name:                          0xFF3     
+      0x5F0EC    0x4   OffsetToData:                  0x80000AC8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F8C8    0x0   Characteristics:               0x0       
+        0x5F8CC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F8D0    0x8   MajorVersion:                  0x0       
+        0x5F8D2    0xA   MinorVersion:                  0x0       
+        0x5F8D4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F8D6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F8D8    0x0   Name:                          0x0       
+          0x5F8DC    0x4   OffsetToData:                  0x11E8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FFE8    0x0   OffsetToData:                  0x118F2C  
+            0x5FFEC    0x4   Size:                          0xC8      
+            0x5FFF0    0x8   CodePage:                      0x0       
+            0x5FFF4    0xC   Reserved:                      0x0       
+      Id: [0xFF4]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0F0    0x0   Name:                          0xFF4     
+      0x5F0F4    0x4   OffsetToData:                  0x80000AE0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F8E0    0x0   Characteristics:               0x0       
+        0x5F8E4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F8E8    0x8   MajorVersion:                  0x0       
+        0x5F8EA    0xA   MinorVersion:                  0x0       
+        0x5F8EC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F8EE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F8F0    0x0   Name:                          0x0       
+          0x5F8F4    0x4   OffsetToData:                  0x11F8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x5FFF8    0x0   OffsetToData:                  0x118FF4  
+            0x5FFFC    0x4   Size:                          0xF8      
+            0x60000    0x8   CodePage:                      0x0       
+            0x60004    0xC   Reserved:                      0x0       
+      Id: [0xFF5]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F0F8    0x0   Name:                          0xFF5     
+      0x5F0FC    0x4   OffsetToData:                  0x80000AF8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F8F8    0x0   Characteristics:               0x0       
+        0x5F8FC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F900    0x8   MajorVersion:                  0x0       
+        0x5F902    0xA   MinorVersion:                  0x0       
+        0x5F904    0xC   NumberOfNamedEntries:          0x0       
+        0x5F906    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F908    0x0   Name:                          0x0       
+          0x5F90C    0x4   OffsetToData:                  0x1208    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60008    0x0   OffsetToData:                  0x1190EC  
+            0x6000C    0x4   Size:                          0x1A8     
+            0x60010    0x8   CodePage:                      0x0       
+            0x60014    0xC   Reserved:                      0x0       
+      Id: [0xFF6]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F100    0x0   Name:                          0xFF6     
+      0x5F104    0x4   OffsetToData:                  0x80000B10
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F910    0x0   Characteristics:               0x0       
+        0x5F914    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F918    0x8   MajorVersion:                  0x0       
+        0x5F91A    0xA   MinorVersion:                  0x0       
+        0x5F91C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F91E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F920    0x0   Name:                          0x0       
+          0x5F924    0x4   OffsetToData:                  0x1218    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60018    0x0   OffsetToData:                  0x119294  
+            0x6001C    0x4   Size:                          0x3D8     
+            0x60020    0x8   CodePage:                      0x0       
+            0x60024    0xC   Reserved:                      0x0       
+      Id: [0xFF7]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F108    0x0   Name:                          0xFF7     
+      0x5F10C    0x4   OffsetToData:                  0x80000B28
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F928    0x0   Characteristics:               0x0       
+        0x5F92C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F930    0x8   MajorVersion:                  0x0       
+        0x5F932    0xA   MinorVersion:                  0x0       
+        0x5F934    0xC   NumberOfNamedEntries:          0x0       
+        0x5F936    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F938    0x0   Name:                          0x0       
+          0x5F93C    0x4   OffsetToData:                  0x1228    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60028    0x0   OffsetToData:                  0x11966C  
+            0x6002C    0x4   Size:                          0x3D4     
+            0x60030    0x8   CodePage:                      0x0       
+            0x60034    0xC   Reserved:                      0x0       
+      Id: [0xFF8]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F110    0x0   Name:                          0xFF8     
+      0x5F114    0x4   OffsetToData:                  0x80000B40
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F940    0x0   Characteristics:               0x0       
+        0x5F944    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F948    0x8   MajorVersion:                  0x0       
+        0x5F94A    0xA   MinorVersion:                  0x0       
+        0x5F94C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F94E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F950    0x0   Name:                          0x0       
+          0x5F954    0x4   OffsetToData:                  0x1238    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60038    0x0   OffsetToData:                  0x119A40  
+            0x6003C    0x4   Size:                          0x39C     
+            0x60040    0x8   CodePage:                      0x0       
+            0x60044    0xC   Reserved:                      0x0       
+      Id: [0xFF9]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F118    0x0   Name:                          0xFF9     
+      0x5F11C    0x4   OffsetToData:                  0x80000B58
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F958    0x0   Characteristics:               0x0       
+        0x5F95C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F960    0x8   MajorVersion:                  0x0       
+        0x5F962    0xA   MinorVersion:                  0x0       
+        0x5F964    0xC   NumberOfNamedEntries:          0x0       
+        0x5F966    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F968    0x0   Name:                          0x0       
+          0x5F96C    0x4   OffsetToData:                  0x1248    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60048    0x0   OffsetToData:                  0x119DDC  
+            0x6004C    0x4   Size:                          0x398     
+            0x60050    0x8   CodePage:                      0x0       
+            0x60054    0xC   Reserved:                      0x0       
+      Id: [0xFFA]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F120    0x0   Name:                          0xFFA     
+      0x5F124    0x4   OffsetToData:                  0x80000B70
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F970    0x0   Characteristics:               0x0       
+        0x5F974    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F978    0x8   MajorVersion:                  0x0       
+        0x5F97A    0xA   MinorVersion:                  0x0       
+        0x5F97C    0xC   NumberOfNamedEntries:          0x0       
+        0x5F97E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F980    0x0   Name:                          0x0       
+          0x5F984    0x4   OffsetToData:                  0x1258    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60058    0x0   OffsetToData:                  0x11A174  
+            0x6005C    0x4   Size:                          0x34C     
+            0x60060    0x8   CodePage:                      0x0       
+            0x60064    0xC   Reserved:                      0x0       
+      Id: [0xFFB]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F128    0x0   Name:                          0xFFB     
+      0x5F12C    0x4   OffsetToData:                  0x80000B88
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F988    0x0   Characteristics:               0x0       
+        0x5F98C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F990    0x8   MajorVersion:                  0x0       
+        0x5F992    0xA   MinorVersion:                  0x0       
+        0x5F994    0xC   NumberOfNamedEntries:          0x0       
+        0x5F996    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F998    0x0   Name:                          0x0       
+          0x5F99C    0x4   OffsetToData:                  0x1268    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60068    0x0   OffsetToData:                  0x11A4C0  
+            0x6006C    0x4   Size:                          0xD8      
+            0x60070    0x8   CodePage:                      0x0       
+            0x60074    0xC   Reserved:                      0x0       
+      Id: [0xFFC]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F130    0x0   Name:                          0xFFC     
+      0x5F134    0x4   OffsetToData:                  0x80000BA0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F9A0    0x0   Characteristics:               0x0       
+        0x5F9A4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F9A8    0x8   MajorVersion:                  0x0       
+        0x5F9AA    0xA   MinorVersion:                  0x0       
+        0x5F9AC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F9AE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F9B0    0x0   Name:                          0x0       
+          0x5F9B4    0x4   OffsetToData:                  0x1278    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60078    0x0   OffsetToData:                  0x11A598  
+            0x6007C    0x4   Size:                          0xBC      
+            0x60080    0x8   CodePage:                      0x0       
+            0x60084    0xC   Reserved:                      0x0       
+      Id: [0xFFD]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F138    0x0   Name:                          0xFFD     
+      0x5F13C    0x4   OffsetToData:                  0x80000BB8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F9B8    0x0   Characteristics:               0x0       
+        0x5F9BC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F9C0    0x8   MajorVersion:                  0x0       
+        0x5F9C2    0xA   MinorVersion:                  0x0       
+        0x5F9C4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F9C6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F9C8    0x0   Name:                          0x0       
+          0x5F9CC    0x4   OffsetToData:                  0x1288    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60088    0x0   OffsetToData:                  0x11A654  
+            0x6008C    0x4   Size:                          0x3CC     
+            0x60090    0x8   CodePage:                      0x0       
+            0x60094    0xC   Reserved:                      0x0       
+      Id: [0xFFE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F140    0x0   Name:                          0xFFE     
+      0x5F144    0x4   OffsetToData:                  0x80000BD0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F9D0    0x0   Characteristics:               0x0       
+        0x5F9D4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F9D8    0x8   MajorVersion:                  0x0       
+        0x5F9DA    0xA   MinorVersion:                  0x0       
+        0x5F9DC    0xC   NumberOfNamedEntries:          0x0       
+        0x5F9DE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F9E0    0x0   Name:                          0x0       
+          0x5F9E4    0x4   OffsetToData:                  0x1298    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60098    0x0   OffsetToData:                  0x11AA20  
+            0x6009C    0x4   Size:                          0x46C     
+            0x600A0    0x8   CodePage:                      0x0       
+            0x600A4    0xC   Reserved:                      0x0       
+      Id: [0xFFF]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F148    0x0   Name:                          0xFFF     
+      0x5F14C    0x4   OffsetToData:                  0x80000BE8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5F9E8    0x0   Characteristics:               0x0       
+        0x5F9EC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5F9F0    0x8   MajorVersion:                  0x0       
+        0x5F9F2    0xA   MinorVersion:                  0x0       
+        0x5F9F4    0xC   NumberOfNamedEntries:          0x0       
+        0x5F9F6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5F9F8    0x0   Name:                          0x0       
+          0x5F9FC    0x4   OffsetToData:                  0x12A8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x600A8    0x0   OffsetToData:                  0x11AE8C  
+            0x600AC    0x4   Size:                          0x330     
+            0x600B0    0x8   CodePage:                      0x0       
+            0x600B4    0xC   Reserved:                      0x0       
+      Id: [0x1000]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F150    0x0   Name:                          0x1000    
+      0x5F154    0x4   OffsetToData:                  0x80000C00
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FA00    0x0   Characteristics:               0x0       
+        0x5FA04    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FA08    0x8   MajorVersion:                  0x0       
+        0x5FA0A    0xA   MinorVersion:                  0x0       
+        0x5FA0C    0xC   NumberOfNamedEntries:          0x0       
+        0x5FA0E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FA10    0x0   Name:                          0x0       
+          0x5FA14    0x4   OffsetToData:                  0x12B8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x600B8    0x0   OffsetToData:                  0x11B1BC  
+            0x600BC    0x4   Size:                          0x314     
+            0x600C0    0x8   CodePage:                      0x0       
+            0x600C4    0xC   Reserved:                      0x0       
+
+  Id: [0xA] (RT_RCDATA)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE38    0x0   Name:                          0xA       
+  0x5EE3C    0x4   OffsetToData:                  0x80000358
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5F158    0x0   Characteristics:               0x0       
+    0x5F15C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5F160    0x8   MajorVersion:                  0x0       
+    0x5F162    0xA   MinorVersion:                  0x0       
+    0x5F164    0xC   NumberOfNamedEntries:          0x3       
+    0x5F166    0xE   NumberOfIdEntries:             0x0       
+      Name: [DVCLAL]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F168    0x0   Name:                          0x80001958
+      0x5F16C    0x4   OffsetToData:                  0x80000C18
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FA18    0x0   Characteristics:               0x0       
+        0x5FA1C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FA20    0x8   MajorVersion:                  0x0       
+        0x5FA22    0xA   MinorVersion:                  0x0       
+        0x5FA24    0xC   NumberOfNamedEntries:          0x0       
+        0x5FA26    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FA28    0x0   Name:                          0x0       
+          0x5FA2C    0x4   OffsetToData:                  0x12C8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x600C8    0x0   OffsetToData:                  0x11B4D0  
+            0x600CC    0x4   Size:                          0x10      
+            0x600D0    0x8   CodePage:                      0x0       
+            0x600D4    0xC   Reserved:                      0x0       
+      Name: [PACKAGEINFO]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F170    0x0   Name:                          0x80001966
+      0x5F174    0x4   OffsetToData:                  0x80000C30
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FA30    0x0   Characteristics:               0x0       
+        0x5FA34    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FA38    0x8   MajorVersion:                  0x0       
+        0x5FA3A    0xA   MinorVersion:                  0x0       
+        0x5FA3C    0xC   NumberOfNamedEntries:          0x0       
+        0x5FA3E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FA40    0x0   Name:                          0x0       
+          0x5FA44    0x4   OffsetToData:                  0x12D8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x600D8    0x0   OffsetToData:                  0x11B4E0  
+            0x600DC    0x4   Size:                          0x798     
+            0x600E0    0x8   CodePage:                      0x0       
+            0x600E4    0xC   Reserved:                      0x0       
+      Name: [TFORM1]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F178    0x0   Name:                          0x8000197E
+      0x5F17C    0x4   OffsetToData:                  0x80000C48
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FA48    0x0   Characteristics:               0x0       
+        0x5FA4C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FA50    0x8   MajorVersion:                  0x0       
+        0x5FA52    0xA   MinorVersion:                  0x0       
+        0x5FA54    0xC   NumberOfNamedEntries:          0x0       
+        0x5FA56    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FA58    0x0   Name:                          0x0       
+          0x5FA5C    0x4   OffsetToData:                  0x12E8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x600E8    0x0   OffsetToData:                  0x11BC78  
+            0x600EC    0x4   Size:                          0xBC45    
+            0x600F0    0x8   CodePage:                      0x0       
+            0x600F4    0xC   Reserved:                      0x0       
+
+  Id: [0xC] (RT_GROUP_CURSOR)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE40    0x0   Name:                          0xC       
+  0x5EE44    0x4   OffsetToData:                  0x80000380
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5F180    0x0   Characteristics:               0x0       
+    0x5F184    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5F188    0x8   MajorVersion:                  0x0       
+    0x5F18A    0xA   MinorVersion:                  0x0       
+    0x5F18C    0xC   NumberOfNamedEntries:          0x2       
+    0x5F18E    0xE   NumberOfIdEntries:             0x7       
+      Name: [JVDRAGCURSOR]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F190    0x0   Name:                          0x8000198C
+      0x5F194    0x4   OffsetToData:                  0x80000C60
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FA60    0x0   Characteristics:               0x0       
+        0x5FA64    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FA68    0x8   MajorVersion:                  0x0       
+        0x5FA6A    0xA   MinorVersion:                  0x0       
+        0x5FA6C    0xC   NumberOfNamedEntries:          0x0       
+        0x5FA6E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FA70    0x0   Name:                          0x407     
+          0x5FA74    0x4   OffsetToData:                  0x12F8    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x600F8    0x0   OffsetToData:                  0x1278C0  
+            0x600FC    0x4   Size:                          0x14      
+            0x60100    0x8   CodePage:                      0x0       
+            0x60104    0xC   Reserved:                      0x0       
+      Name: [JVHANDCURSOR]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F198    0x0   Name:                          0x800019A6
+      0x5F19C    0x4   OffsetToData:                  0x80000C78
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FA78    0x0   Characteristics:               0x0       
+        0x5FA7C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FA80    0x8   MajorVersion:                  0x0       
+        0x5FA82    0xA   MinorVersion:                  0x0       
+        0x5FA84    0xC   NumberOfNamedEntries:          0x0       
+        0x5FA86    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [7,1][LANG_GERMAN,SUBLANG_GERMAN]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FA88    0x0   Name:                          0x407     
+          0x5FA8C    0x4   OffsetToData:                  0x1308    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60108    0x0   OffsetToData:                  0x1278D4  
+            0x6010C    0x4   Size:                          0x14      
+            0x60110    0x8   CodePage:                      0x0       
+            0x60114    0xC   Reserved:                      0x0       
+      Id: [0x7FF9]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1A0    0x0   Name:                          0x7FF9    
+      0x5F1A4    0x4   OffsetToData:                  0x80000C90
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FA90    0x0   Characteristics:               0x0       
+        0x5FA94    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FA98    0x8   MajorVersion:                  0x0       
+        0x5FA9A    0xA   MinorVersion:                  0x0       
+        0x5FA9C    0xC   NumberOfNamedEntries:          0x0       
+        0x5FA9E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FAA0    0x0   Name:                          0x0       
+          0x5FAA4    0x4   OffsetToData:                  0x1318    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60118    0x0   OffsetToData:                  0x1278E8  
+            0x6011C    0x4   Size:                          0x14      
+            0x60120    0x8   CodePage:                      0x0       
+            0x60124    0xC   Reserved:                      0x0       
+      Id: [0x7FFA]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1A8    0x0   Name:                          0x7FFA    
+      0x5F1AC    0x4   OffsetToData:                  0x80000CA8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FAA8    0x0   Characteristics:               0x0       
+        0x5FAAC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FAB0    0x8   MajorVersion:                  0x0       
+        0x5FAB2    0xA   MinorVersion:                  0x0       
+        0x5FAB4    0xC   NumberOfNamedEntries:          0x0       
+        0x5FAB6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FAB8    0x0   Name:                          0x0       
+          0x5FABC    0x4   OffsetToData:                  0x1328    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60128    0x0   OffsetToData:                  0x1278FC  
+            0x6012C    0x4   Size:                          0x14      
+            0x60130    0x8   CodePage:                      0x0       
+            0x60134    0xC   Reserved:                      0x0       
+      Id: [0x7FFB]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1B0    0x0   Name:                          0x7FFB    
+      0x5F1B4    0x4   OffsetToData:                  0x80000CC0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FAC0    0x0   Characteristics:               0x0       
+        0x5FAC4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FAC8    0x8   MajorVersion:                  0x0       
+        0x5FACA    0xA   MinorVersion:                  0x0       
+        0x5FACC    0xC   NumberOfNamedEntries:          0x0       
+        0x5FACE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FAD0    0x0   Name:                          0x0       
+          0x5FAD4    0x4   OffsetToData:                  0x1338    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60138    0x0   OffsetToData:                  0x127910  
+            0x6013C    0x4   Size:                          0x14      
+            0x60140    0x8   CodePage:                      0x0       
+            0x60144    0xC   Reserved:                      0x0       
+      Id: [0x7FFC]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1B8    0x0   Name:                          0x7FFC    
+      0x5F1BC    0x4   OffsetToData:                  0x80000CD8
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FAD8    0x0   Characteristics:               0x0       
+        0x5FADC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FAE0    0x8   MajorVersion:                  0x0       
+        0x5FAE2    0xA   MinorVersion:                  0x0       
+        0x5FAE4    0xC   NumberOfNamedEntries:          0x0       
+        0x5FAE6    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FAE8    0x0   Name:                          0x0       
+          0x5FAEC    0x4   OffsetToData:                  0x1348    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60148    0x0   OffsetToData:                  0x127924  
+            0x6014C    0x4   Size:                          0x14      
+            0x60150    0x8   CodePage:                      0x0       
+            0x60154    0xC   Reserved:                      0x0       
+      Id: [0x7FFD]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1C0    0x0   Name:                          0x7FFD    
+      0x5F1C4    0x4   OffsetToData:                  0x80000CF0
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FAF0    0x0   Characteristics:               0x0       
+        0x5FAF4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FAF8    0x8   MajorVersion:                  0x0       
+        0x5FAFA    0xA   MinorVersion:                  0x0       
+        0x5FAFC    0xC   NumberOfNamedEntries:          0x0       
+        0x5FAFE    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FB00    0x0   Name:                          0x0       
+          0x5FB04    0x4   OffsetToData:                  0x1358    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60158    0x0   OffsetToData:                  0x127938  
+            0x6015C    0x4   Size:                          0x14      
+            0x60160    0x8   CodePage:                      0x0       
+            0x60164    0xC   Reserved:                      0x0       
+      Id: [0x7FFE]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1C8    0x0   Name:                          0x7FFE    
+      0x5F1CC    0x4   OffsetToData:                  0x80000D08
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FB08    0x0   Characteristics:               0x0       
+        0x5FB0C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FB10    0x8   MajorVersion:                  0x0       
+        0x5FB12    0xA   MinorVersion:                  0x0       
+        0x5FB14    0xC   NumberOfNamedEntries:          0x0       
+        0x5FB16    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FB18    0x0   Name:                          0x0       
+          0x5FB1C    0x4   OffsetToData:                  0x1368    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60168    0x0   OffsetToData:                  0x12794C  
+            0x6016C    0x4   Size:                          0x14      
+            0x60170    0x8   CodePage:                      0x0       
+            0x60174    0xC   Reserved:                      0x0       
+      Id: [0x7FFF]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1D0    0x0   Name:                          0x7FFF    
+      0x5F1D4    0x4   OffsetToData:                  0x80000D20
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FB20    0x0   Characteristics:               0x0       
+        0x5FB24    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FB28    0x8   MajorVersion:                  0x0       
+        0x5FB2A    0xA   MinorVersion:                  0x0       
+        0x5FB2C    0xC   NumberOfNamedEntries:          0x0       
+        0x5FB2E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FB30    0x0   Name:                          0x0       
+          0x5FB34    0x4   OffsetToData:                  0x1378    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60178    0x0   OffsetToData:                  0x127960  
+            0x6017C    0x4   Size:                          0x14      
+            0x60180    0x8   CodePage:                      0x0       
+            0x60184    0xC   Reserved:                      0x0       
+
+  Id: [0xE] (RT_GROUP_ICON)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE48    0x0   Name:                          0xE       
+  0x5EE4C    0x4   OffsetToData:                  0x800003D8
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5F1D8    0x0   Characteristics:               0x0       
+    0x5F1DC    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5F1E0    0x8   MajorVersion:                  0x0       
+    0x5F1E2    0xA   MinorVersion:                  0x0       
+    0x5F1E4    0xC   NumberOfNamedEntries:          0x1       
+    0x5F1E6    0xE   NumberOfIdEntries:             0x0       
+      Name: [MAINICON]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F1E8    0x0   Name:                          0x800019C0
+      0x5F1EC    0x4   OffsetToData:                  0x80000D38
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FB38    0x0   Characteristics:               0x0       
+        0x5FB3C    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FB40    0x8   MajorVersion:                  0x0       
+        0x5FB42    0xA   MinorVersion:                  0x0       
+        0x5FB44    0xC   NumberOfNamedEntries:          0x0       
+        0x5FB46    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [9,1][LANG_ENGLISH,SUBLANG_ENGLISH_US]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FB48    0x0   Name:                          0x409     
+          0x5FB4C    0x4   OffsetToData:                  0x1388    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60188    0x0   OffsetToData:                  0x12955C  
+            0x6018C    0x4   Size:                          0x14      
+            0x60190    0x8   CodePage:                      0x0       
+            0x60194    0xC   Reserved:                      0x0       
+
+  Id: [0x18] (RT_MANIFEST)
+  [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+  0x5EE50    0x0   Name:                          0x18      
+  0x5EE54    0x4   OffsetToData:                  0x800003F0
+    [IMAGE_RESOURCE_DIRECTORY]
+    0x5F1F0    0x0   Characteristics:               0x0       
+    0x5F1F4    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+    0x5F1F8    0x8   MajorVersion:                  0x0       
+    0x5F1FA    0xA   MinorVersion:                  0x0       
+    0x5F1FC    0xC   NumberOfNamedEntries:          0x0       
+    0x5F1FE    0xE   NumberOfIdEntries:             0x1       
+      Id: [0x1]
+      [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+      0x5F200    0x0   Name:                          0x1       
+      0x5F204    0x4   OffsetToData:                  0x80000D50
+        [IMAGE_RESOURCE_DIRECTORY]
+        0x5FB50    0x0   Characteristics:               0x0       
+        0x5FB54    0x4   TimeDateStamp:                 0x3A2B8989 [Mon Dec  4 12:09:45 2000 UTC]
+        0x5FB58    0x8   MajorVersion:                  0x0       
+        0x5FB5A    0xA   MinorVersion:                  0x0       
+        0x5FB5C    0xC   NumberOfNamedEntries:          0x0       
+        0x5FB5E    0xE   NumberOfIdEntries:             0x1       
+        \--- LANG [0,0][LANG_NEUTRAL,SUBLANG_NEUTRAL]
+          [IMAGE_RESOURCE_DIRECTORY_ENTRY]
+          0x5FB60    0x0   Name:                          0x0       
+          0x5FB64    0x4   OffsetToData:                  0x1398    
+            [IMAGE_RESOURCE_DATA_ENTRY]
+            0x60198    0x0   OffsetToData:                  0x129314  
+            0x6019C    0x4   Size:                          0x245     
+            0x601A0    0x8   CodePage:                      0x0       
+            0x601A4    0xC   Reserved:                      0x0       
+
+
+----------TLS----------
+
+[IMAGE_TLS_DIRECTORY]
+0x66B3C    0x0   StartAddressOfRawData:         0x4FC000  
+0x66B40    0x4   EndAddressOfRawData:           0x4FC010  
+0x66B44    0x8   AddressOfIndex:                0x4E90C4  
+0x66B48    0xC   AddressOfCallBacks:            0x4FD010  
+0x66B4C    0x10  SizeOfZeroFill:                0x0       
+0x66B50    0x14  Characteristics:               0x0       
+
+----------Base relocations----------
+
+[IMAGE_BASE_RELOCATION]
+0x66B54    0x0   VirtualAddress:                0x0       
+0x66B58    0x4   SizeOfBlock:                   0x8       
+

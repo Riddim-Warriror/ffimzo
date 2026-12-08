@@ -1,0 +1,8 @@
+    Checking omziff-core v0.1.0 (<repo>/crates/omziff-core)
+    Checking omziff-legacy v0.1.0 (<repo>/crates/omziff-legacy)
+    Checking omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+    Checking omziff-files v0.1.0 (<repo>/crates/omziff-files)
+    Checking omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    Checking omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 17.61s
+EXIT_CODE=0

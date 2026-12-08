@@ -1,0 +1,30 @@
+   Compiling omziff-fuzz v0.0.0 (<repo>/fuzz)
+    Finished `release` profile [optimized + debuginfo] target(s) in 1.83s
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.16s
+     Running `fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_legacy_stub -artifact_prefix=<repo>/fuzz/artifacts/fuzz_legacy_stub/ -max_total_time=120 -print_final_stats=1 -rss_limit_mb=1536 <repo>/fuzz/corpus/fuzz_legacy_stub`
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 95738391
+INFO: Loaded 1 modules   (177 inline 8-bit counters): 177 [0x558eeb0c10, 0x558eeb0cc1), 
+INFO: Loaded 1 PC tables (177 PCs): 177 [0x558eeb0cc8,0x558eeb17d8), 
+INFO:        1 files found in <repo>/fuzz/corpus/fuzz_legacy_stub
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4096 bytes
+INFO: seed corpus: files: 1 min: 15b max: 15b total: 15b rss: 29Mb
+#2	INITED cov: 6 ft: 7 corp: 1/15b exec/s: 0 rss: 29Mb
+#8	REDUCE cov: 6 ft: 7 corp: 1/3b lim: 15 exec/s: 0 rss: 29Mb L: 3/3 MS: 1 CrossOver-
+#15	REDUCE cov: 6 ft: 7 corp: 1/2b lim: 15 exec/s: 0 rss: 29Mb L: 2/2 MS: 2 ChangeByte-EraseBytes-
+#21	REDUCE cov: 6 ft: 7 corp: 1/1b lim: 15 exec/s: 0 rss: 29Mb L: 1/1 MS: 1 EraseBytes-
+#2097152	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 699050 rss: 29Mb
+#4194304	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 599186 rss: 29Mb
+#8388608	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 524288 rss: 29Mb
+#16777216	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 541200 rss: 29Mb
+#33554432	pulse  cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 524288 rss: 29Mb
+#66479694	DONE   cov: 6 ft: 7 corp: 1/1b lim: 4096 exec/s: 549418 rss: 29Mb
+Done 66479694 runs in 121 second(s)
+stat::number_of_executed_units: 66479694
+stat::average_exec_per_sec:     549418
+stat::new_units_added:          3
+stat::slowest_unit_time_sec:    0
+stat::peak_rss_mb:              29

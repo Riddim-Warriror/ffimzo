@@ -1,0 +1,33 @@
+UTC 2026-11-03T22:37:43.595682+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/24_sourceforge.headers', '-o', '<repo>/vendor/omziff/research/24_sourceforge.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://sourceforge.net/directory/?q=omziff']
+exit_code=0
+
+http_code=403
+effective_url=https://sourceforge.net/directory/?q=omziff
+content_type=text/plain
+size_download=2
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100     2  100     2    0     0     18      0 --:--:-- --:--:-- --:--:--    18
+
+HEADERS:
+HTTP/2 403 
+date: Tue, 03 Nov 2026 22:37:43 GMT
+content-type: text/plain
+content-length: 2
+cache-control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+expires: Thu, 01 Jan 1970 00:00:01 GMT
+referrer-policy: same-origin
+x-frame-options: SAMEORIGIN
+set-cookie: __cf_bm=9qf8TYabwytBcjhuCdZ8tpB_0fnjHXI.vq6dprrd8.0-1793745463.576517-1.0.1.1-PwaHFoSzBB0ovlAH9xrEN23vyuRkM6kbhJ7c6Od.0.e3g5RXI2kAGUh.921cbXHFGufhTkS6e8nU.pkWKjgF4o3rm73WG97QkpLK3mBDg8cfPVr8b1cJ.XOD1MK2f_aG; HttpOnly; SameSite=None; Secure; Path=/; Domain=sourceforge.net; Expires=Tue, 03 Nov 2026 23:07:43 GMT
+server: cloudflare
+cf-ray: a54edd7b5faffc81-MIA
+alt-svc: h3=":443"; ma=86400
+
+
+sha256=9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59
+BODY (text only; binary preserved at vendor/omziff/research/24_sourceforge.body):
+no

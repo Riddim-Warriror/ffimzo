@@ -1,0 +1,70 @@
+UTC=2026-11-04T18:10:23.124272+00:00
+cargo-audit-audit 0.22.2
+RustSec database: https://github.com/RustSec/advisory-db.git
+Freshly cloned database revision: 965bf9ad083b58e6340d65829d85217b18be9290
+Cargo.lock SHA256: fb7b56e51ef8c3f67ae6d37245dcda34c8091b104d4e771e28e5563ebf73a24c
+$ cargo audit --db <repo>/target/wo23-advisory-db --no-fetch --file Cargo.lock --color never
+      Loaded 1403 security advisories (from <repo>/target/wo23-advisory-db)
+    Scanning Cargo.lock for vulnerabilities (459 crate dependencies)
+Crate:     quick-xml
+Version:   0.38.4
+Title:     Unbounded namespace-declaration allocation in `NsReader` enables memory-exhaustion denial of service
+Date:      2026-06-29
+ID:        RUSTSEC-2026-0195
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0195
+Severity:  7.5 (high)
+Solution:  Upgrade to >=0.41.0
+
+Crate:     quick-xml
+Version:   0.38.4
+Title:     Quadratic run time when checking a start tag for duplicate attribute names
+Date:      2026-06-29
+ID:        RUSTSEC-2026-0194
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0194
+Severity:  7.5 (high)
+Solution:  Upgrade to >=0.41.0
+
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+
+Crate:     ttf-parser
+Version:   0.25.1
+Warning:   unmaintained
+Title:     `ttf-parser` is unmaintained
+Date:      2026-06-28
+ID:        RUSTSEC-2026-0192
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0192
+
+Crate:     zbus_names
+Version:   4.3.1
+Warning:   unmaintained
+Title:     `zbus_names` is unmaintained
+Date:      2026-10-16
+ID:        RUSTSEC-2026-0371
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0371
+
+Crate:     zvariant
+Version:   5.9.2
+Warning:   unmaintained
+Title:     `zvariant` is unmaintained
+Date:      2026-10-16
+ID:        RUSTSEC-2026-0370
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0370
+
+Crate:     zvariant_derive
+Version:   5.9.2
+Warning:   unmaintained
+Title:     `zvariant_derive` is unmaintained
+Date:      2026-10-16
+ID:        RUSTSEC-2026-0372
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0372
+
+error: 2 vulnerabilities found!
+warning: 5 allowed warnings found
+
+EXIT_CODE=1

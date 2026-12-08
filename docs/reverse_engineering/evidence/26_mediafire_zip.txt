@@ -1,0 +1,31 @@
+UTC 2026-11-03T22:38:54.447511+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/26_mediafire_zip.headers', '-o', '<repo>/vendor/omziff/research/26_mediafire_zip.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://download1348.mediafire.com/om88jke6q5vgw6d1pUYzr5pNu7ZKJjL9521toy8yD0kCrbJkhbD6cbyDkZAj4cV62PQr7s74DnWGtMDCBYmhBdVVCqkbW4to8pD6qbLOV9PHKT8yEx5FhNDxMqlG0WIa4maFzHF0gxiH1lAYu4TttzV9TzMd6LbJsMKAmSfdEMhk/m0ln0jma3iq/omziff.zip']
+exit_code=0
+
+http_code=200
+effective_url=https://download1348.mediafire.com/om88jke6q5vgw6d1pUYzr5pNu7ZKJjL9521toy8yD0kCrbJkhbD6cbyDkZAj4cV62PQr7s74DnWGtMDCBYmhBdVVCqkbW4to8pD6qbLOV9PHKT8yEx5FhNDxMqlG0WIa4maFzHF0gxiH1lAYu4TttzV9TzMd6LbJsMKAmSfdEMhk/m0ln0jma3iq/omziff.zip
+content_type=application/zip
+size_download=417130
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100  407k  100  407k    0     0   915k      0 --:--:-- --:--:-- --:--:--  917k
+
+HEADERS:
+HTTP/1.1 200 OK
+server: bd-0.1.31
+content-type: application/zip
+accept-ranges: bytes
+connection: close
+cache-control: no-store
+x-robots-tag: noindex, nofollow
+content-disposition: attachment; filename="omziff.zip"
+content-length: 417130
+date: Tue, 03 Nov 2026 22:38:54 GMT
+
+
+sha256=f46bd6234cf96c11fe24e0d5d89408a717ca84ba266dfc7d3bf3202ffdfea640
+BODY (text only; binary preserved at vendor/omziff/research/26_mediafire_zip.body):
+[binary omitted]

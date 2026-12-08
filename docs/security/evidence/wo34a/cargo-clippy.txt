@@ -1,0 +1,4 @@
+$ cargo clippy --workspace --all-targets -- -D warnings
+    Checking ffimzo-cli v0.1.0 (<repo>/crates/ffimzo-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.00s
+EXIT_CODE=0

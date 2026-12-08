@@ -1,0 +1,101 @@
+{
+  "time_utc": "2026-11-04T22:27:48.452719+00:00",
+  "platform": "Linux aarch64 (Raspberry Pi); any Windows PE is cross-compiled and never executed",
+  "host": {
+    "date -u": "2026-11-04T22:07:46Z",
+    "uname -a": "Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux",
+    "kernel": "6.18.33+rpt-rpi-v8",
+    "arch": "aarch64",
+    "nproc": "4",
+    "meminfo": "MemTotal:        3886904 kB",
+    "df -h /": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/mmcblk0p2  117G   74G   39G  66% /"
+  },
+  "cargo_home": "target/wo24-cargo",
+  "results": [
+    {
+      "name": "rustc",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo",
+      "exit_code": 0
+    },
+    {
+      "name": "clippy-version",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-test",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-test-ignored",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-fmt",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-clippy",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-build-release",
+      "exit_code": 0
+    },
+    {
+      "name": "cli-acceptance",
+      "exit_code": 0
+    },
+    {
+      "name": "encrypt-aes256gcm",
+      "exit_code": 0
+    },
+    {
+      "name": "interop-aes256gcm",
+      "exit_code": 0
+    },
+    {
+      "name": "encrypt-xchacha20poly1305",
+      "exit_code": 0
+    },
+    {
+      "name": "interop-xchacha20poly1305",
+      "exit_code": 0
+    },
+    {
+      "name": "cargo-audit",
+      "exit_code": 0,
+      "rustsec_db_revision": "965bf9ad083b58e6340d65829d85217b18be9290"
+    },
+    {
+      "name": "gui-shots",
+      "exit_code": 0
+    },
+    {
+      "name": "pe-check-omziff-cli-x86_64-gnu.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "pe-check-omziff-cli-x86_64-msvc.exe",
+      "exit_code": 0
+    },
+    {
+      "name": "pe-check-omziff-gui-x86_64-msvc.exe",
+      "exit_code": 0
+    }
+  ],
+  "test_totals": {
+    "passed": 224,
+    "failed": 0,
+    "ignored": 3
+  },
+  "release_binaries": {
+    "omziff": {
+      "path": "target/release/omziff",
+      "size_bytes": 2164336,
+      "sha256": "cfe69c7f42fa0a5a7b21d39752d1ac0fcdb3d898fe260b77ea9d965efe9f4671"
+    }
+  }
+}

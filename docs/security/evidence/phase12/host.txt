@@ -1,0 +1,8 @@
+host: Linux 6.18.33+rpt-rpi-v8 aarch64
+nproc: 4
+mem: Mem:           3.7Gi       1.7Gi        84Mi        47Mi       2.1Gi       2.0Gi
+disk: /dev/mmcblk0p2  117G   64G   49G  57% /
+rustc: rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)
+cargo: cargo 1.85.1 (d73d2caf9 2024-12-31)
+clippy-driver: clippy 0.1.85
+date: Wed Nov  4 06:07:06 AM UTC 2026

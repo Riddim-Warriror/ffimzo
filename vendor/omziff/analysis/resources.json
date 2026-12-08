@@ -1,0 +1,502 @@
+[
+ {
+  "path": "/ID1/ID1/ID1031",
+  "rva": "0x10f9d4",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID2/ID0",
+  "rva": "0x10fb08",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID3/ID0",
+  "rva": "0x10fc3c",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID4/ID0",
+  "rva": "0x10fd70",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID5/ID0",
+  "rva": "0x10fea4",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID6/ID0",
+  "rva": "0x10ffd8",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID7/ID0",
+  "rva": "0x11010c",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID8/ID1031",
+  "rva": "0x110240",
+  "size": 308
+ },
+ {
+  "path": "/ID1/ID9/ID0",
+  "rva": "0x110374",
+  "size": 308
+ },
+ {
+  "path": "/ID2/BBABORT/ID0",
+  "rva": "0x1104a8",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBALL/ID0",
+  "rva": "0x110678",
+  "size": 484
+ },
+ {
+  "path": "/ID2/BBCANCEL/ID0",
+  "rva": "0x11085c",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBCLOSE/ID0",
+  "rva": "0x110a2c",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBHELP/ID0",
+  "rva": "0x110bfc",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBIGNORE/ID0",
+  "rva": "0x110dcc",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBNO/ID0",
+  "rva": "0x110f9c",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBOK/ID0",
+  "rva": "0x11116c",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBRETRY/ID0",
+  "rva": "0x11133c",
+  "size": 464
+ },
+ {
+  "path": "/ID2/BBYES/ID0",
+  "rva": "0x11150c",
+  "size": 464
+ },
+ {
+  "path": "/ID2/CDROM/ID0",
+  "rva": "0x1116dc",
+  "size": 192
+ },
+ {
+  "path": "/ID2/CLOSEDFOLDER/ID0",
+  "rva": "0x11179c",
+  "size": 224
+ },
+ {
+  "path": "/ID2/CURRENTFOLDER/ID0",
+  "rva": "0x11187c",
+  "size": 224
+ },
+ {
+  "path": "/ID2/EXECUTABLE/ID0",
+  "rva": "0x11195c",
+  "size": 224
+ },
+ {
+  "path": "/ID2/FLOPPY/ID0",
+  "rva": "0x111a3c",
+  "size": 192
+ },
+ {
+  "path": "/ID2/HARD/ID0",
+  "rva": "0x111afc",
+  "size": 192
+ },
+ {
+  "path": "/ID2/JVCUSTOMDATEEDITGLYPH/ID1031",
+  "rva": "0x111bbc",
+  "size": 296
+ },
+ {
+  "path": "/ID2/JVDIRECTORYEDITGLYPH/ID1031",
+  "rva": "0x111ce4",
+  "size": 200
+ },
+ {
+  "path": "/ID2/JVDIRECTORYEDITXPGLYPH/ID1031",
+  "rva": "0x111dac",
+  "size": 200
+ },
+ {
+  "path": "/ID2/JVFILENAMEEDITGLYPH/ID1031",
+  "rva": "0x111e74",
+  "size": 200
+ },
+ {
+  "path": "/ID2/JVFILENAMEEDITXPGLYPH/ID1031",
+  "rva": "0x111f3c",
+  "size": 200
+ },
+ {
+  "path": "/ID2/JVXPCHECKBOXCHECKBOX/ID1036",
+  "rva": "0x112004",
+  "size": 1120
+ },
+ {
+  "path": "/ID2/JVXPCHECKBOXCHECKBOXGRAY/ID1036",
+  "rva": "0x112464",
+  "size": 1120
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMTOOLBUTTONARROWLEFT/ID1036",
+  "rva": "0x1128c4",
+  "size": 176
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMTOOLBUTTONARROWRIGHT/ID1036",
+  "rva": "0x112974",
+  "size": 176
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMTOOLBUTTONCLOSE/ID1036",
+  "rva": "0x112a24",
+  "size": 176
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMTOOLBUTTONMAXIMIZE/ID1036",
+  "rva": "0x112ad4",
+  "size": 176
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMTOOLBUTTONMINIMIZE/ID1036",
+  "rva": "0x112b84",
+  "size": 176
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMTOOLBUTTONPOPUP/ID1036",
+  "rva": "0x112c34",
+  "size": 120
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMTOOLBUTTONRESTORE/ID1036",
+  "rva": "0x112cac",
+  "size": 176
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMWINXPBARCOLLAPSE0/ID1031",
+  "rva": "0x112d5c",
+  "size": 1048
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMWINXPBARCOLLAPSE1/ID1031",
+  "rva": "0x113174",
+  "size": 1048
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMWINXPBARCOLLAPSE2/ID1031",
+  "rva": "0x11358c",
+  "size": 1048
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMWINXPBAREXPAND0/ID1031",
+  "rva": "0x1139a4",
+  "size": 1048
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMWINXPBAREXPAND1/ID1031",
+  "rva": "0x113dbc",
+  "size": 1048
+ },
+ {
+  "path": "/ID2/JVXPCUSTOMWINXPBAREXPAND2/ID1031",
+  "rva": "0x1141d4",
+  "size": 416
+ },
+ {
+  "path": "/ID2/KNOWNFILE/ID0",
+  "rva": "0x114374",
+  "size": 224
+ },
+ {
+  "path": "/ID2/NETWORK/ID0",
+  "rva": "0x114454",
+  "size": 192
+ },
+ {
+  "path": "/ID2/OPENFOLDER/ID0",
+  "rva": "0x114514",
+  "size": 224
+ },
+ {
+  "path": "/ID2/PREVIEWGLYPH/ID0",
+  "rva": "0x1145f4",
+  "size": 232
+ },
+ {
+  "path": "/ID2/RAM/ID0",
+  "rva": "0x1146dc",
+  "size": 192
+ },
+ {
+  "path": "/ID2/SPINDOWN/ID0",
+  "rva": "0x11479c",
+  "size": 152
+ },
+ {
+  "path": "/ID2/SPINUP/ID0",
+  "rva": "0x114834",
+  "size": 152
+ },
+ {
+  "path": "/ID2/UNKNOWNFILE/ID0",
+  "rva": "0x1148cc",
+  "size": 224
+ },
+ {
+  "path": "/ID3/ID1/ID1033",
+  "rva": "0x129570",
+  "size": 2216
+ },
+ {
+  "path": "/ID5/DLGTEMPLATE/ID0",
+  "rva": "0x115254",
+  "size": 82
+ },
+ {
+  "path": "/ID6/ID4066/ID0",
+  "rva": "0x1152a8",
+  "size": 220
+ },
+ {
+  "path": "/ID6/ID4067/ID0",
+  "rva": "0x115384",
+  "size": 1300
+ },
+ {
+  "path": "/ID6/ID4068/ID0",
+  "rva": "0x115898",
+  "size": 2232
+ },
+ {
+  "path": "/ID6/ID4069/ID0",
+  "rva": "0x116150",
+  "size": 2092
+ },
+ {
+  "path": "/ID6/ID4070/ID0",
+  "rva": "0x11697c",
+  "size": 2532
+ },
+ {
+  "path": "/ID6/ID4071/ID0",
+  "rva": "0x117360",
+  "size": 864
+ },
+ {
+  "path": "/ID6/ID4072/ID0",
+  "rva": "0x1176c0",
+  "size": 556
+ },
+ {
+  "path": "/ID6/ID4073/ID0",
+  "rva": "0x1178ec",
+  "size": 596
+ },
+ {
+  "path": "/ID6/ID4074/ID0",
+  "rva": "0x117b40",
+  "size": 436
+ },
+ {
+  "path": "/ID6/ID4075/ID0",
+  "rva": "0x117cf4",
+  "size": 320
+ },
+ {
+  "path": "/ID6/ID4076/ID0",
+  "rva": "0x117e34",
+  "size": 272
+ },
+ {
+  "path": "/ID6/ID4077/ID0",
+  "rva": "0x117f44",
+  "size": 776
+ },
+ {
+  "path": "/ID6/ID4078/ID0",
+  "rva": "0x11824c",
+  "size": 1200
+ },
+ {
+  "path": "/ID6/ID4079/ID0",
+  "rva": "0x1186fc",
+  "size": 472
+ },
+ {
+  "path": "/ID6/ID4080/ID0",
+  "rva": "0x1188d4",
+  "size": 408
+ },
+ {
+  "path": "/ID6/ID4081/ID0",
+  "rva": "0x118a6c",
+  "size": 372
+ },
+ {
+  "path": "/ID6/ID4082/ID0",
+  "rva": "0x118be0",
+  "size": 844
+ },
+ {
+  "path": "/ID6/ID4083/ID0",
+  "rva": "0x118f2c",
+  "size": 200
+ },
+ {
+  "path": "/ID6/ID4084/ID0",
+  "rva": "0x118ff4",
+  "size": 248
+ },
+ {
+  "path": "/ID6/ID4085/ID0",
+  "rva": "0x1190ec",
+  "size": 424
+ },
+ {
+  "path": "/ID6/ID4086/ID0",
+  "rva": "0x119294",
+  "size": 984
+ },
+ {
+  "path": "/ID6/ID4087/ID0",
+  "rva": "0x11966c",
+  "size": 980
+ },
+ {
+  "path": "/ID6/ID4088/ID0",
+  "rva": "0x119a40",
+  "size": 924
+ },
+ {
+  "path": "/ID6/ID4089/ID0",
+  "rva": "0x119ddc",
+  "size": 920
+ },
+ {
+  "path": "/ID6/ID4090/ID0",
+  "rva": "0x11a174",
+  "size": 844
+ },
+ {
+  "path": "/ID6/ID4091/ID0",
+  "rva": "0x11a4c0",
+  "size": 216
+ },
+ {
+  "path": "/ID6/ID4092/ID0",
+  "rva": "0x11a598",
+  "size": 188
+ },
+ {
+  "path": "/ID6/ID4093/ID0",
+  "rva": "0x11a654",
+  "size": 972
+ },
+ {
+  "path": "/ID6/ID4094/ID0",
+  "rva": "0x11aa20",
+  "size": 1132
+ },
+ {
+  "path": "/ID6/ID4095/ID0",
+  "rva": "0x11ae8c",
+  "size": 816
+ },
+ {
+  "path": "/ID6/ID4096/ID0",
+  "rva": "0x11b1bc",
+  "size": 788
+ },
+ {
+  "path": "/ID10/DVCLAL/ID0",
+  "rva": "0x11b4d0",
+  "size": 16
+ },
+ {
+  "path": "/ID10/PACKAGEINFO/ID0",
+  "rva": "0x11b4e0",
+  "size": 1944
+ },
+ {
+  "path": "/ID10/TFORM1/ID0",
+  "rva": "0x11bc78",
+  "size": 48197
+ },
+ {
+  "path": "/ID12/JVDRAGCURSOR/ID1031",
+  "rva": "0x1278c0",
+  "size": 20
+ },
+ {
+  "path": "/ID12/JVHANDCURSOR/ID1031",
+  "rva": "0x1278d4",
+  "size": 20
+ },
+ {
+  "path": "/ID12/ID32761/ID0",
+  "rva": "0x1278e8",
+  "size": 20
+ },
+ {
+  "path": "/ID12/ID32762/ID0",
+  "rva": "0x1278fc",
+  "size": 20
+ },
+ {
+  "path": "/ID12/ID32763/ID0",
+  "rva": "0x127910",
+  "size": 20
+ },
+ {
+  "path": "/ID12/ID32764/ID0",
+  "rva": "0x127924",
+  "size": 20
+ },
+ {
+  "path": "/ID12/ID32765/ID0",
+  "rva": "0x127938",
+  "size": 20
+ },
+ {
+  "path": "/ID12/ID32766/ID0",
+  "rva": "0x12794c",
+  "size": 20
+ },
+ {
+  "path": "/ID12/ID32767/ID0",
+  "rva": "0x127960",
+  "size": 20
+ },
+ {
+  "path": "/ID14/MAINICON/ID1033",
+  "rva": "0x12955c",
+  "size": 20
+ },
+ {
+  "path": "/ID24/ID1/ID0",
+  "rva": "0x129314",
+  "size": 581
+ }
+]

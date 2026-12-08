@@ -1,0 +1,4 @@
+$ target/release/omziff encrypt target/wo29-tmp/interop.779276/plain.bin --cipher xchacha20poly1305 --chunk-size 65536 --password-file target/wo29-tmp/interop.779276/pw.txt -o target/wo29-tmp/interop.779276/xchacha20poly1305.omziff
+Encrypted target/wo29-tmp/interop.779276/plain.bin -> target/wo29-tmp/interop.779276/xchacha20poly1305.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 300000 bytes
+EXIT_CODE=0

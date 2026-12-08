@@ -1,0 +1,12 @@
+# Phase 9 host + toolchain
+Wed Nov  4 05:36:36 AM UTC 2026
+Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux
+rustc: rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)
+cargo: cargo 1.85.1 (d73d2caf9 2024-12-31)
+clippy-driver: clippy 0.1.85
+compositor: 1049 /usr/bin/labwc -m
+WAYLAND_DISPLAY=wayland-0 XDG_RUNTIME_DIR=/run/user/1000
+name = "eframe"
+version = "0.32.3"
+name = "egui"
+version = "0.32.3"

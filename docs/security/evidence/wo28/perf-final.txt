@@ -1,0 +1,24 @@
+# omziff-modern performance — measured on this host by scripts/measure_perf.py
+# binary: target/release/omziff (2164336 bytes)
+# peak RSS method: fork()+execve(), /proc/<pid>/status VmHWM sampled only after exec
+
+# harness self-check — the peak-RSS number below must be the child's, not this harness's
+#   interpreter own RSS: 10748 KiB (pid 725119)
+#   child `sleep` idle:            VmHWM     1.84 MiB  (fork+exec + VmHWM; exit 0)
+#   child `sleep` idle:            ru_maxrss   266.28 MiB  (legacy posix_spawn+wait4)
+#   parent now holds 128 MiB; same child: VmHWM     1.84 MiB  (exit 0)
+#   parent now holds 128 MiB; same child: ru_maxrss   266.28 MiB  (legacy)
+#   => VmHWM is stable as the parent grows; the legacy metric is not. OK.
+
+# hash a 256 MiB file
+hash sha256: 1.79 s   143.25 MiB/s  sampled peak RSS(VmHWM) 2.7 MiB  exit 0
+hash sha512: 1.25 s   204.19 MiB/s  sampled peak RSS(VmHWM) 2.7 MiB  exit 0
+hash blake3: 0.85 s   299.47 MiB/s  sampled peak RSS(VmHWM) 2.7 MiB  exit 0
+
+# encrypt/decrypt a 64 MiB file (AES-256-GCM, 1 MiB chunks, default Argon2id 64 MiB/t=3/p=4)
+encrypt: 7.47 s     8.57 MiB/s  sampled peak RSS(VmHWM) 66.7 MiB  exit 0
+decrypt: 7.47 s     8.56 MiB/s  sampled peak RSS(VmHWM) 66.8 MiB  exit 0
+
+# split/merge a 256 MiB file (8 MiB parts; SHA-256 per part + whole)
+split: 22.73 s    11.26 MiB/s  sampled peak RSS(VmHWM) 2.8 MiB  exit 0
+merge: 26.78 s     9.56 MiB/s  sampled peak RSS(VmHWM) 2.9 MiB  exit 0

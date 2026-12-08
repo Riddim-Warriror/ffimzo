@@ -1,0 +1,2 @@
+$ unzip -q -o dist/omziff-0.1.0-x86_64-msvc-portable.zip -d target/wo29-tmp/portable-extract
+EXIT_CODE=0

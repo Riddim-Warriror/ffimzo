@@ -1,0 +1,87 @@
+Archive:  vendor/omziff/omziff.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+   424960  2009-01-11 17:12   Omziff.exe
+     6657  2009-01-11 17:17   readme.txt
+---------                     -------
+   431617                     2 files
+Archive:  vendor/omziff/omziff.zip
+There is no zipfile comment.
+
+End-of-central-directory record:
+-------------------------------
+
+  Zip archive file size:                    417130 (0000000000065D6Ah)
+  Actual end-cent-dir record offset:        417108 (0000000000065D54h)
+  Expected end-cent-dir record offset:      417108 (0000000000065D54h)
+  (based on the length of the central directory and its expected offset)
+
+  This zipfile constitutes the sole disk of a single-part archive; its
+  central directory contains 2 entries.
+  The central directory is 112 (0000000000000070h) bytes long,
+  and its (expected) offset in bytes from the beginning of the zipfile
+  is 416996 (0000000000065CE4h).
+
+
+Central directory entry #1:
+---------------------------
+
+  Omziff.exe
+
+  offset of local header from start of archive:   0
+                                                  (0000000000000000h) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   2.0
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   2.0
+  compression method:                             deflated
+  compression sub-type (deflation):               normal
+  file security status:                           not encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2009 Jan 11 17:12:20
+  32-bit CRC value (hex):                         e93182f5
+  compressed size:                                414372 bytes
+  uncompressed size:                              424960 bytes
+  length of filename:                             10 characters
+  length of extra field:                          0 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  There is no file comment.
+
+Central directory entry #2:
+---------------------------
+
+  readme.txt
+
+  offset of local header from start of archive:   414412
+                                                  (00000000000652CCh) bytes
+  file system or operating system of origin:      MS-DOS, OS/2 or NT FAT
+  version of encoding software:                   2.0
+  minimum file system compatibility required:     MS-DOS, OS/2 or NT FAT
+  minimum software version required to extract:   2.0
+  compression method:                             deflated
+  compression sub-type (deflation):               normal
+  file security status:                           not encrypted
+  extended local header:                          no
+  file last modified on (DOS date/time):          2009 Jan 11 17:17:58
+  32-bit CRC value (hex):                         c043c5fc
+  compressed size:                                2544 bytes
+  uncompressed size:                              6657 bytes
+  length of filename:                             10 characters
+  length of extra field:                          0 bytes
+  length of file comment:                         0 characters
+  disk number on which file begins:               disk 1
+  apparent file type:                             binary
+  non-MSDOS external file attributes:             000000 hex
+  MS-DOS file attributes (20 hex):                arc 
+
+  There is no file comment.
+
+Archive:  vendor/omziff/omziff.zip
+    testing: Omziff.exe               OK
+    testing: readme.txt               OK
+No errors detected in compressed data of vendor/omziff/omziff.zip.

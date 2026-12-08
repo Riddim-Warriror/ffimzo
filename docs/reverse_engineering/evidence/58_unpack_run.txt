@@ -1,0 +1,33 @@
+Command: .venv/bin/python scripts/unpack_aspack.py
+Method: Unicorn x86-32 emulation of the ASPack stub; emulation stops when the stub
+        transfers control to the recovered OEP. No native/Windows execution.
+
+source                 vendor/omziff/original/Omziff.exe
+source_sha256          780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7
+image_base             0x400000
+packed_entry_point_va  0x528001
+oep_va                 0x4e8abc
+oep_rva                0xe8abc
+oep_detection          control transferred to recovered CODE at 0x4e8abc
+instructions_emulated  52000000
+dump                   vendor/omziff/analysis/Omziff.unpacked.mem
+dump_sha256            bfaae4811cb1056a96a5ec60f62a35c340ba6e718844db7661e052a467b16354
+dump_size              1224704
+pe_file                vendor/omziff/analysis/Omziff.unpacked.pe
+pe_file_sha256         452aeb2c8f2304c784e3b9df07f8c9694465a2f5374684dd68cc59c9151ff33c
+pe_file_size           1212416
+
+decompressed blocks (from the stub's own block table at VA 0x52857C):
+  block 0  dest_rva=0x1000 dest_va=0x401000 uncompressed_size=0xe7c00  section=CODE
+  block 1  dest_rva=0xe9000 dest_va=0x4e9000 uncompressed_size=0xb800  section=DATA
+  block 2  dest_rva=0xf9000 dest_va=0x4f9000 uncompressed_size=0x2c00  section=.idata
+  block 3  dest_rva=0x10f9d4 dest_va=0x50f9d4 uncompressed_size=0x1822c  section=.rsrc
+
+VirtualAlloc calls the packer stub made (synthetic heap):
+  addr=0x60000000 size=0x1800  return_to=0x5280c1
+  addr=0x60002000 size=0xe7d0e  return_to=0x5280df
+  addr=0x600ea000 size=0xb90e  return_to=0x5280df
+  addr=0x600f6000 size=0x2d0e  return_to=0x5280df
+  addr=0x600f9000 size=0x1833a  return_to=0x5280df
+
+API calls serviced by synthetic thunks: 495

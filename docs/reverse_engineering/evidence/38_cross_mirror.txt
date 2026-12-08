@@ -1,0 +1,13 @@
+exe_cmp_exit=0
+readme_cmp_exit=0
+f46bd6234cf96c11fe24e0d5d89408a717ca84ba266dfc7d3bf3202ffdfea640  vendor/omziff/omziff.zip
+5e40af705c1eb95774b8ad4369fdd0322506c74c7fc5b23948fe0b625f4d9965  vendor/omziff/Omziff_3.3.lks
+780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7  vendor/omziff/original/Omziff.exe
+4e4aa53d1e961c73e46495f6d2e40489612cb9e764d9355bca9ea8a1931bb624  vendor/omziff/original/readme.txt
+4f84bf9ccc02019a8adcb8a70af44b3ecd7523c4  vendor/omziff/omziff.zip
+1cf7763386e4ce9d452b8b665d310f78608eef78  vendor/omziff/original/Omziff.exe
+8ee0a4b2af336c4414a6a0041a4dce167c964601  vendor/omziff/original/readme.txt
+03b91db6f0b32cd9b54b3930c2dbf7e7  vendor/omziff/omziff.zip
+917543beafa46bdc9aa79d3b4efaa905  vendor/omziff/original/Omziff.exe
+6e90c22fa52299e756a1f0ab50deb527  vendor/omziff/original/readme.txt
+vendor/omziff/original/Omziff.exe: PE32 executable for MS Windows 4.00 (GUI), Intel i386, 10 sections

@@ -1,0 +1,36 @@
+$ sha256sum -c docs/security/evidence/wo32a/fixtures.sha256
+docs/security/evidence/wo32a/fixtures/README.md: OK
+docs/security/evidence/wo32a/fixtures/append/carrier.bin: OK
+docs/security/evidence/wo32a/fixtures/append/list.txt: OK
+docs/security/evidence/wo32a/fixtures/append/one.txt: OK
+docs/security/evidence/wo32a/fixtures/append/two.bin: OK
+docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-65536.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-plus-1.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/aes256gcm/empty.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/aes256gcm/multi-chunk.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/aes256gcm/one-byte.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-65536.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-plus-1.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/empty.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/multi-chunk.omziff: OK
+docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/one-byte.omziff: OK
+docs/security/evidence/wo32a/fixtures/decoy/decoys.decoy-manifest: OK
+docs/security/evidence/wo32a/fixtures/decoy/decoys/0q09pgq7fka3o.img: OK
+docs/security/evidence/wo32a/fixtures/decoy/decoys/8c7m52uiy.tmp: OK
+docs/security/evidence/wo32a/fixtures/decoy/decoys/d1slq2aimfi9xs.cache: OK
+docs/security/evidence/wo32a/fixtures/decoy/decoys/divev5jnf3.bak: OK
+docs/security/evidence/wo32a/fixtures/negatives/aes256gcm-multi-chunk.tampered.omziff: OK
+docs/security/evidence/wo32a/fixtures/negatives/xchacha20poly1305-multi-chunk.tampered.omziff: OK
+docs/security/evidence/wo32a/fixtures/plain/chunk-65536.bin: OK
+docs/security/evidence/wo32a/fixtures/plain/chunk-plus-1.bin: OK
+docs/security/evidence/wo32a/fixtures/plain/empty.bin: OK
+docs/security/evidence/wo32a/fixtures/plain/multi-chunk.bin: OK
+docs/security/evidence/wo32a/fixtures/plain/one-byte.bin: OK
+docs/security/evidence/wo32a/fixtures/pw.txt: OK
+docs/security/evidence/wo32a/fixtures/split/split-in.bin: OK
+docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf: OK
+docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf.part001: OK
+docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf.part002: OK
+docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf.part003: OK
+docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf.part004: OK
+EXIT_CODE=0

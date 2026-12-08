@@ -1,0 +1,10 @@
+$ env -u PYTHONPATH .venv/bin/python scripts/interop_check_python.py target/wo29-tmp/interop.779276/aes256gcm.omziff target/wo29-tmp/interop.779276/plain.bin target/wo29-tmp/interop.779276/pw.txt
+container: v1 cipher_id=1 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=12 chunk=65536 plaintext_len=300000 header_len=64
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: AES-256-GCM (OpenSSL AESGCM)
+chunks decrypted: 5
+bytes consumed: 300160 of 300160 -> exact
+plaintext match: True (300000 bytes)
+
+VERDICT: INTEROP PASS
+EXIT_CODE=0

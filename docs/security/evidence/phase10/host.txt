@@ -1,0 +1,20 @@
+$ uname -a; rustc --version; cargo --version; df -h .; free -h; git rev-parse HEAD; git status --short
+Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux
+rustc 1.85.1 (4eb161250 2025-03-15) (built from a source tarball)
+cargo 1.85.1 (d73d2caf9 2024-12-31)
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/mmcblk0p2  117G   59G   55G  52% /
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       1.8Gi       254Mi        81Mi       1.8Gi       2.0Gi
+Swap:          2.0Gi       1.0Gi       1.0Gi
+HEAD=afd406a9190604896179bab9bce3108446f2933c
+ M Cargo.lock
+ M PROGRESS.md
+ M SECURITY.md
+ M TASKS.md
+ M crates/omziff-files/Cargo.toml
+?? crates/omziff-cli/tests/adversarial.rs
+?? crates/omziff-files/tests/adversarial.rs
+?? docs/security/08_fuzzing_approach.md
+?? docs/security/evidence/phase10/
+?? scripts/adversarial_parsers.py

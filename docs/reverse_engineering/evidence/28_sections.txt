@@ -1,0 +1,93 @@
+Command: .venv/bin/python scripts/inspect_static.py vendor/omziff/original/Omziff.exe
+[
+  {
+    "name": "CODE",
+    "rva": "0x1000",
+    "virtual_size": 950272,
+    "raw_offset": "0x400",
+    "raw_size": 353792,
+    "characteristics": "0xc0000040",
+    "entropy": 7.999365728080126
+  },
+  {
+    "name": "DATA",
+    "rva": "0xe9000",
+    "virtual_size": 49152,
+    "raw_offset": "0x56a00",
+    "raw_size": 29184,
+    "characteristics": "0xc0000040",
+    "entropy": 7.9804428629266955
+  },
+  {
+    "name": "BSS",
+    "rva": "0xf5000",
+    "virtual_size": 16384,
+    "raw_offset": "0x5dc00",
+    "raw_size": 0,
+    "characteristics": "0xc0000040",
+    "entropy": 0.0
+  },
+  {
+    "name": ".idata",
+    "rva": "0xf9000",
+    "virtual_size": 12288,
+    "raw_offset": "0x5dc00",
+    "raw_size": 4096,
+    "characteristics": "0xc0000040",
+    "entropy": 7.741324117356701
+  },
+  {
+    "name": ".tls",
+    "rva": "0xfc000",
+    "virtual_size": 4096,
+    "raw_offset": "0x5ec00",
+    "raw_size": 0,
+    "characteristics": "0xc0000040",
+    "entropy": 0.0
+  },
+  {
+    "name": ".rdata",
+    "rva": "0xfd000",
+    "virtual_size": 4096,
+    "raw_offset": "0x5ec00",
+    "raw_size": 512,
+    "characteristics": "0xc0000040",
+    "entropy": 0.2069200177871819
+  },
+  {
+    "name": ".reloc",
+    "rva": "0xfe000",
+    "virtual_size": 65536,
+    "raw_offset": "0x5ee00",
+    "raw_size": 0,
+    "characteristics": "0xc0000040",
+    "entropy": 0.0
+  },
+  {
+    "name": ".rsrc",
+    "rva": "0x10e000",
+    "virtual_size": 106496,
+    "raw_offset": "0x5ee00",
+    "raw_size": 28160,
+    "characteristics": "0xc0000040",
+    "entropy": 7.35919171079367
+  },
+  {
+    "name": ".aspack",
+    "rva": "0x128000",
+    "virtual_size": 8192,
+    "raw_offset": "0x65c00",
+    "raw_size": 8192,
+    "characteristics": "0xc0000040",
+    "entropy": 5.530013560019616
+  },
+  {
+    "name": ".adata",
+    "rva": "0x12a000",
+    "virtual_size": 4096,
+    "raw_offset": "0x67c00",
+    "raw_size": 0,
+    "characteristics": "0xc0000040",
+    "entropy": 0.0
+  }
+]

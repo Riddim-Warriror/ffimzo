@@ -1,0 +1,9 @@
+$ cargo clippy --workspace --all-targets -- -D warnings
+    Checking ffimzo-core v0.1.0 (<repo>/crates/ffimzo-core)
+    Checking ffimzo-legacy v0.1.0 (<repo>/crates/ffimzo-legacy)
+    Checking ffimzo-crypto v0.1.0 (<repo>/crates/ffimzo-crypto)
+    Checking ffimzo-files v0.1.0 (<repo>/crates/ffimzo-files)
+    Checking ffimzo-gui v0.1.0 (<repo>/crates/ffimzo-gui)
+    Checking ffimzo-cli v0.1.0 (<repo>/crates/ffimzo-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 15.98s
+EXIT_CODE=0

@@ -1,0 +1,6 @@
+$ <home>/.cargo/bin/cargo-xwin xwin build --frozen --release -p omziff-cli -p omziff-gui --target x86_64-pc-windows-msvc
+error: failed to download `accesskit_windows v0.27.0`
+
+Caused by:
+  attempting to make an HTTP request, but --frozen was specified
+EXIT_CODE=101

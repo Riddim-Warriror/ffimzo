@@ -1,0 +1,43 @@
+UTC 2026-11-03T22:37:01.032532+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/13_forum.headers', '-o', '<repo>/vendor/omziff/research/13_forum.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.portablefreeware.com/forums/viewtopic.php?t=771']
+exit_code=0
+
+http_code=403
+effective_url=https://www.portablefreeware.com/forums/viewtopic.php?t=771
+content_type=text/html; charset=UTF-8
+size_download=5433
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100  5433  100  5433    0     0  39671      0 --:--:-- --:--:-- --:--:-- 39948
+
+HEADERS:
+HTTP/2 403 
+date: Tue, 03 Nov 2026 22:37:01 GMT
+content-type: text/html; charset=UTF-8
+content-length: 5433
+accept-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+cf-mitigated: challenge
+content-security-policy: default-src 'none'; script-src 'nonce-kqZVjpQ3iIjeANMpIDaX0Y' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'
+server: cloudflare
+critical-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+cross-origin-embedder-policy: require-corp
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+origin-agent-cluster: ?1
+permissions-policy: accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+referrer-policy: same-origin
+server-timing: chlray;desc="a54edc714d8f28d5"
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yA458nw75BwR4dKtq92zrSewuvMNdE5vfz9jfUniEaazCvycKFRwllwz8cffC9bSfFWWczLk%2BmIkWsmRZYoYOy2dWM25Os5YulQRhw2ivwoYdJ8WDAiMHqczMsPnmOin7gMELPdd2O5PFW%2BhLXDNCJOcetGMC3U%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a54edc714d8f28d5-MIA
+alt-svc: h3=":443"; ma=86400
+
+
+sha256=69c3e04b0ccbff6d4c6d0de804eb2c72a111f54ef2410b41a1e6eb07cf816ebb
+BODY (text only; binary preserved at vendor/omziff/research/13_forum.body):
+<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-kqZVjpQ3iIjeANMpIDaX0Y&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv="refresh" content="360"></head><body><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce="kqZVjpQ3iIjeANMpIDaX0Y">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: '4SejU7hGUcWh4.so1ePSF1hmXAZHRT0e4N_UA4ccAII-1793745421-1.2.1.1-7l95TerR7RUuGHVGGydpoJDJvSWm9nBdzTsoPbinMj2BHpo5D.kNtyrGdz3gLxLU',cITimeS: '1793745421',cN: 'kqZVjpQ3iIjeANMpIDaX0Y',cRay: 'a54edc714d8f28d5',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/forums/viewtopic.php?t=771\u0026__cf_chl_tk=CHTGSJkzcY1ZMzP82A8BEKPTrQeQwSEDgeZHYehl73g-1793745421-1.0.1.1-jFCITfA0myzUco9BXbhHyO56ZHxiZ34bkMPpfCAtaDk",cvId: '3',cZone: 'www.portablefreeware.com',fa:"/forums/viewtopic.php?t=771\u0026__cf_chl_f_tk=CHTGSJkzcY1ZMzP82A8BEKPTrQeQwSEDgeZHYehl73g-1793745421-1.0.1.1-jFCITfA0myzUco9BXbhHyO56ZHxiZ34bkMPpfCAtaDk",md: 'BI.SAeP3Jx2IHT_j9fh0PsyGGfaKnurl3ulKHqfg6js-1793745421-1.2.1.1-v17sHO6WzSmJzZmj48F5WWU_IiMzNGxgxeqkzNLJUnhuUtpVzHqxofL6cMmg6wDyEQcRrbQYgzdHUaE2GS4io8YohQSclXIQtbXGEvnWmoyG2LNSWwpseNRgHNCDnFLYKKFzCTjABn6Z1sN4aMIXLGgKwQZWOREENnjnwVb9GcPit6dSnh6ADTL2upe_sTG.gwK_LJtgXRBvaNHarl4tW3NGJYhMGA80O4TI_ZCZYdS1luSqTtZVVs7o8O5HxNV0FQT4pcUS5uNFviXeUdALhLg0Zqdo5DXcD4WghOmCQzx_rvC2lHKr_4YN1A_RboAOqJ6KWuQz_XNrvcaiokhzHjYM6yRR.DcKq_ZXHv722QLJbi.0uN2O.Jvt5RDCNUJWdikXEISIGOMhI5mhzw4HnPA1E4mx8TjMxJxoWpLiMcBIy2r_w0IgVme8XrkFgFhMyhALj07Qb1a4h5XnIdg0LZ00aT82rzRkTMbge4WAnWD9L5JFNFpVCBDOT9PeMxdf7qhZBMPwbEBEQn20l.qfUPNyoPqflaAKN4Z3wS2RvoL0tzxoztC_lpK7gjJCVmVYIRAkFdtj3uM6cBGPbfwvRe.WbE4zZTTBxUNsRilyUn9gPTqDAkqSqhVWJnUaKuw5XeVCfHpxnWY1wtyxVe6Cd4maDD475bRSxbIRKY2Bxa7PKo16TiEjVmcGr2JCQptfPAiWkqYi9nFfo_7F8LlQCAT8MKu9ZfhGrZNUcO7bC4DXnThw_KzVGiQ64LNN4UoyPctOSd6gWEW3PIqMlkdOoMDb3qcMFPYK9oynsU7AvVZCBmQwURamHxiZaBq.WtMIxdjf6Ck7GgtkuU3RlfnZzVKTA4xcRXbbT0gWUXQa2xPP0wRmROzpczd1o1ktdcYWJiqXhL5MwieLnnLBQO9Dh8NRvPRfHlsgVkOrxhcSsnbANeY9PdMCFrZxM19xc4HnkwG5vTz_QxvUmYuaoOnYpX_OIDlUZquYWRrv5CABIXnH1fLbwp2H.SM0fefoZUucE5WRuV3oOJJ9kLkoX2HX9Q',mdrd: 'qG6rOkvcce.KXxjr9TOtFUC1_t1aXy8hzpvnJ7CDX04-1793745421-1.2.1.1-6omN6RvImwWpS00VlVeERnuLy_bYwc1tkfgt.SiQByTNW8dg0vHkrUnz4PbXjoGmIZ5NgTuIfQMQe6PWnGnG6rbKvGHSiCmqrDhFa8dj2z_kao9KeO77tewbwptoqZ9I0dXJPtltd73CmuWBER3PiLH.tnqyU6ZtTTxoNCnlyPx0PomYsC1fH3zNMhamC8esMyx_zNFcq.AoeUy4IpvxoPu3qQOLhpT5wUeEuRtpxoU',};var a = document.createElement('script');a.nonce = 'kqZVjpQ3iIjeANMpIDaX0Y';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a54edc714d8f28d5';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/forums/viewtopic.php?t=771\u0026__cf_chl_rt_tk=CHTGSJkzcY1ZMzP82A8BEKPTrQeQwSEDgeZHYehl73g-1793745421-1.0.1.1-jFCITfA0myzUco9BXbhHyO56ZHxiZ34bkMPpfCAtaDk"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>

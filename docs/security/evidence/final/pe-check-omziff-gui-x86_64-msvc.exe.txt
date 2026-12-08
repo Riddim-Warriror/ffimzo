@@ -1,0 +1,125 @@
+$ env -u PYTHONPATH .venv/bin/python scripts/pe_signature_check.py <repo>/dist/omziff-gui-x86_64-msvc.exe
+{
+  "path": "omziff-gui-x86_64-msvc.exe",
+  "size_bytes": 6184960,
+  "sha256": "b4158df316894be536be76f7b7709e6b812bcee901415b9c0a2d719cbaa34f3a",
+  "file_output": "PE32+ executable for MS Windows 6.00 (console), x86-64, 6 sections",
+  "pe": {
+    "machine": "0x8664",
+    "optional_header_magic": "0x20b",
+    "pe_kind": "PE32+",
+    "subsystem": 3,
+    "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+    "is_console_subsystem": true,
+    "dll_characteristics": "0x8160",
+    "number_of_sections": 6,
+    "size_of_optional_header": 240,
+    "characteristics": "0x22",
+    "characteristics_IMAGE_FILE_DLL": false,
+    "timestamp": 1793824581,
+    "number_of_rva_and_sizes": 16,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 3563430,
+        "virtual_address": 4096,
+        "raw_size": 3563520,
+        "raw_pointer": 1024
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 2474360,
+        "virtual_address": 3567616,
+        "raw_size": 2474496,
+        "raw_pointer": 3564544
+      },
+      {
+        "name": ".data",
+        "virtual_size": 5768,
+        "virtual_address": 6045696,
+        "raw_size": 5120,
+        "raw_pointer": 6039040
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 128640,
+        "virtual_address": 6053888,
+        "raw_size": 129024,
+        "raw_pointer": 6044160
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 409,
+        "virtual_address": 6184960,
+        "raw_size": 512,
+        "raw_pointer": 6173184
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 11124,
+        "virtual_address": 6189056,
+        "raw_size": 11264,
+        "raw_pointer": 6173696
+      }
+    ]
+  },
+  "security": {
+    "security_directory_index": 4,
+    "win_certificate_file_offset": 0,
+    "certificate_table_size": 0,
+    "embedded_authenticode_present": false,
+    "note": "Zero security directory: the image embeds NO Authenticode certificate table. This is not a statement about trustworthiness and says nothing about any external catalog/overlay signing."
+  },
+  "imports_parsed_from_bytes": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "user32.dll",
+    "KERNEL32.dll",
+    "GDI32.dll",
+    "ntdll.dll",
+    "ole32.dll",
+    "shell32.dll",
+    "advapi32.dll",
+    "OPENGL32.dll",
+    "uiautomationcore.dll",
+    "oleaut32.dll",
+    "imm32.dll",
+    "dwmapi.dll",
+    "uxtheme.dll",
+    "shlwapi.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ],
+  "imports_objdump_DLL_Names": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "user32.dll",
+    "KERNEL32.dll",
+    "GDI32.dll",
+    "ntdll.dll",
+    "ole32.dll",
+    "shell32.dll",
+    "advapi32.dll",
+    "OPENGL32.dll",
+    "uiautomationcore.dll",
+    "oleaut32.dll",
+    "imm32.dll",
+    "dwmapi.dll",
+    "uxtheme.dll",
+    "shlwapi.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ]
+}
+
+EXIT_CODE=0

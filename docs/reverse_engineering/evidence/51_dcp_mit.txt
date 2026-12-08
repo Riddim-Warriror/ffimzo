@@ -1,0 +1,66 @@
+UTC 2026-11-03T22:42:35.272301+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/51_dcp_mit.headers', '-o', '<repo>/vendor/omziff/research/51_dcp_mit.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://raw.githubusercontent.com/CHERTS/DCPcrypt/d0d893a334da860beb01141df6126ce8f369b4ff/Docs/MIT_license.txt']
+exit_code=0
+
+http_code=200
+effective_url=https://raw.githubusercontent.com/CHERTS/DCPcrypt/d0d893a334da860beb01141df6126ce8f369b4ff/Docs/MIT_license.txt
+content_type=text/plain; charset=utf-8
+size_download=1094
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100  1094  100  1094    0     0   3712      0 --:--:-- --:--:-- --:--:--  3721
+
+HEADERS:
+HTTP/2 200 
+cache-control: max-age=300
+content-security-policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+content-type: text/plain; charset=utf-8
+etag: "00ce36fb3c845cb948cd5a2f1dca26f8ef4641900a3a91d24a8d0b5dff17b708"
+strict-transport-security: max-age=31536000
+x-content-type-options: nosniff
+x-frame-options: deny
+x-xss-protection: 1; mode=block
+x-github-request-id: 1D46:327872:630B5:79E3F:6AEA635B
+x-github-edge-region: iad
+accept-ranges: bytes
+date: Tue, 03 Nov 2026 22:42:35 GMT
+via: 1.1 varnish
+x-served-by: cache-mia-kfll1870050-MIA
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1793745755.059933,VS0,VE198
+vary: Authorization,Accept-Encoding
+access-control-allow-origin: *
+cross-origin-resource-policy: cross-origin
+x-fastly-request-id: f6838aafedf41b0a4c9bf4216292b87693f2561b
+expires: Tue, 03 Nov 2026 22:47:35 GMT
+source-age: 0
+content-length: 1094
+
+
+sha256=f6611bc8472460a913abf2b778e293f15dce2238c6cc4484fffaec55da2057a9
+BODY (text only; binary preserved at vendor/omziff/research/51_dcp_mit.body):
+The MIT License
+
+Copyright (c) <year> <copyright holders>
+
+Permission is hereby granted, free of charge, to any person obtaining a 
+copy of this software and associated documentation files (the "Software"), 
+to deal in the Software without restriction, including without limitation 
+the rights to use, copy, modify, merge, publish, distribute, sublicense, 
+and/or sell copies of the Software, and to permit persons to whom the 
+Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in 
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL 
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING 
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER 
+DEALINGS IN THE SOFTWARE.

@@ -1,0 +1,5 @@
+$ cargo build --locked --offline -p ffimzo-gui
+
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.54s
+
+EXIT=0

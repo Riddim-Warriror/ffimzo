@@ -1,0 +1,7 @@
+omziff-modern split manifest v1
+name plain
+size 4096
+part-size 1024
+part-count 4
+whole-sha256 6a1959eb5be859f57d3056f1c511be066b7466e6f4e1b863fdacea694e07ad6a
+part 1 1024 900946df1062770fdart 3 12910207e1b3dcec3b2480b85a6

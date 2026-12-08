@@ -1,0 +1,137 @@
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/empty.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/empty.omziff --cipher aes256gcm --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/empty.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/empty.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 0 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/empty.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/empty.omziff --cipher xchacha20poly1305 --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/empty.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/empty.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 0 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/one-byte.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/one-byte.omziff --cipher aes256gcm --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/one-byte.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/one-byte.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 1 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/one-byte.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/one-byte.omziff --cipher xchacha20poly1305 --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/one-byte.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/one-byte.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 1 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-65536.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-65536.omziff --cipher aes256gcm --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-65536.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-65536.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 65536 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-65536.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-65536.omziff --cipher xchacha20poly1305 --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-65536.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-65536.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 65536 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-plus-1.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-plus-1.omziff --cipher aes256gcm --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-plus-1.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-plus-1.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 65537 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-plus-1.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-plus-1.omziff --cipher xchacha20poly1305 --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/chunk-plus-1.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-plus-1.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 65537 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/multi-chunk.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/multi-chunk.omziff --cipher aes256gcm --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/multi-chunk.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/multi-chunk.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 262151 bytes
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff encrypt <repo>/docs/security/evidence/wo32a/fixtures/plain/multi-chunk.bin -o <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/multi-chunk.omziff --cipher xchacha20poly1305 --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+Encrypted <repo>/docs/security/evidence/wo32a/fixtures/plain/multi-chunk.bin -> <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/multi-chunk.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 262151 bytes
+EXIT_CODE=0
+
+## decrypt round-trip (must be byte-identical)
+
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/empty.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/aes256gcm-empty.out (0 bytes, AES-256-GCM)
+PASS decrypt round-trip aes256gcm/empty
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/one-byte.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/aes256gcm-one-byte.out (1 bytes, AES-256-GCM)
+PASS decrypt round-trip aes256gcm/one-byte
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-65536.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/aes256gcm-chunk-65536.out (65536 bytes, AES-256-GCM)
+PASS decrypt round-trip aes256gcm/chunk-65536
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/chunk-plus-1.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/aes256gcm-chunk-plus-1.out (65537 bytes, AES-256-GCM)
+PASS decrypt round-trip aes256gcm/chunk-plus-1
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/multi-chunk.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/aes256gcm-multi-chunk.out (262151 bytes, AES-256-GCM)
+PASS decrypt round-trip aes256gcm/multi-chunk
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/empty.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/xchacha20poly1305-empty.out (0 bytes, XChaCha20-Poly1305)
+PASS decrypt round-trip xchacha20poly1305/empty
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/one-byte.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/xchacha20poly1305-one-byte.out (1 bytes, XChaCha20-Poly1305)
+PASS decrypt round-trip xchacha20poly1305/one-byte
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-65536.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/xchacha20poly1305-chunk-65536.out (65536 bytes, XChaCha20-Poly1305)
+PASS decrypt round-trip xchacha20poly1305/chunk-65536
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/chunk-plus-1.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/xchacha20poly1305-chunk-plus-1.out (65537 bytes, XChaCha20-Poly1305)
+PASS decrypt round-trip xchacha20poly1305/chunk-plus-1
+Decrypted <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/multi-chunk.omziff -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/xchacha20poly1305-multi-chunk.out (262151 bytes, XChaCha20-Poly1305)
+PASS decrypt round-trip xchacha20poly1305/multi-chunk
+
+## negative cases (must exit 2 and publish nothing)
+
+$ <repo>/target/release/omziff decrypt <repo>/docs/security/evidence/wo32a/fixtures/containers/aes256gcm/multi-chunk.omziff -o <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/wrong.out --password-file <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/wrong.txt
+error: wrong password or corrupted/tampered file (no output written)
+EXIT_CODE=2
+
+$ <repo>/target/release/omziff decrypt <repo>/docs/security/evidence/wo32a/fixtures/negatives/aes256gcm-multi-chunk.tampered.omziff -o <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/tam.out --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+error: wrong password or corrupted/tampered file (no output written)
+EXIT_CODE=2
+
+$ <repo>/target/release/omziff decrypt <repo>/docs/security/evidence/wo32a/fixtures/containers/xchacha20poly1305/multi-chunk.omziff -o <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/wrong.out --password-file <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/wrong.txt
+error: wrong password or corrupted/tampered file (no output written)
+EXIT_CODE=2
+
+$ <repo>/target/release/omziff decrypt <repo>/docs/security/evidence/wo32a/fixtures/negatives/xchacha20poly1305-multi-chunk.tampered.omziff -o <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/tam.out --password-file <repo>/docs/security/evidence/wo32a/fixtures/pw.txt
+error: wrong password or corrupted/tampered file (no output written)
+EXIT_CODE=2
+
+$ <repo>/target/release/omziff split <repo>/docs/security/evidence/wo32a/fixtures/split/split-in.bin --part-size 32K
+Split <repo>/docs/security/evidence/wo32a/fixtures/split/split-in.bin -> <repo>/docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf (4 parts of 32768 bytes; whole-file sha256 4b85777072308f9661cc7912c60217d5aa2e5bcccd8754257fd6605c6913be5c)
+  original: 100000 bytes | manifest format: omsf v1 (omziff-modern's own split format; NOT compatible with the legacy .oss/.omf layout) | verify with `omziff merge`
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff merge <repo>/docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf -o <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/split-out.bin --force
+Merged <repo>/docs/security/evidence/wo32a/fixtures/split/split-in.bin.omsf -> <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/split-out.bin (4 parts, 100000 bytes verified; whole-file sha256 4b85777072308f9661cc7912c60217d5aa2e5bcccd8754257fd6605c6913be5c)
+EXIT_CODE=0
+
+PASS merge round-trip (omsf)
+$ <repo>/target/release/omziff append <repo>/docs/security/evidence/wo32a/fixtures/append/carrier.bin <repo>/docs/security/evidence/wo32a/fixtures/append/one.txt <repo>/docs/security/evidence/wo32a/fixtures/append/two.bin
+Appended 2 file(s) to <repo>/docs/security/evidence/wo32a/fixtures/append/carrier.bin (4957 new bytes; target now 4983 bytes)
+  #1   one.txt  13 bytes at offset 26  sha256 a8d214217b7512a6a9130fcc72643c30abd9b646411179296c31d333886fbd2b
+  #2   two.bin  4096 bytes at offset 463  sha256 6feb9078b63fcdb6333abf48ddb225969a89965f799713457b458f84e91e0ca0
+  original payload: 26 bytes (unchanged at offset 0, sha256 verified on the next read)
+  chain a58589f676d0ed03dbe2853fa216f811 | record format: oapx v1 (omziff-modern's own append framing; NOT compatible with Omziff's appending feature)
+  verify or recover with `omziff append --list <repo>/docs/security/evidence/wo32a/fixtures/append/carrier.bin`
+EXIT_CODE=0
+
+$ omziff append --list fixtures/append/carrier.bin > fixtures/append/list.txt
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff append <repo>/docs/security/evidence/wo32a/fixtures/append/carrier.bin --extract --original -o <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/ap-orig --force
+Extracted 26 bytes to <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/ap-orig (sha256 24563583e3533b7edc32cd4edcb4817c33a68b0c9e7b1d50f4673455ca307328 verified)
+EXIT_CODE=0
+
+$ <repo>/target/release/omziff append <repo>/docs/security/evidence/wo32a/fixtures/append/carrier.bin --extract --index 1 -o <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/ap-1 --force
+Extracted 13 bytes to <home>/.hermes/profiles/ffimzo-worker/cache/scratch/wo32a-fixgen.dgdmte/ap-1 (sha256 a8d214217b7512a6a9130fcc72643c30abd9b646411179296c31d333886fbd2b verified)
+EXIT_CODE=0
+
+PASS append extract original + record 1 byte-exact
+$ <repo>/target/release/omziff decoy --root <repo>/docs/security/evidence/wo32a/fixtures/decoy/decoys --count 4 --min-size 1K --max-size 2K --manifest <repo>/docs/security/evidence/wo32a/fixtures/decoy/decoys.decoy-manifest --yes
+note: decoy generation is obfuscation, not encryption and not a security control; the filler is random bytes, which is itself a signature. Use `omziff encrypt` for confidentiality.
+Plan: 4 file(s) in <repo>/docs/security/evidence/wo32a/fixtures/decoy/decoys (5673 bytes total)
+Manifest: <repo>/docs/security/evidence/wo32a/fixtures/decoy/decoys.decoy-manifest
+  8c7m52uiy.tmp            1415 bytes
+  divev5jnf3.bak           1185 bytes
+  d1slq2aimfi9xs.cache     1106 bytes
+  0q09pgq7fka3o.img        1967 bytes
+
+Wrote 4 filler file(s) (5673 bytes) into <repo>/docs/security/evidence/wo32a/fixtures/decoy/decoys
+Manifest written to <repo>/docs/security/evidence/wo32a/fixtures/decoy/decoys.decoy-manifest (4 digests).
+Remove the set with `omziff decoy --remove <repo>/docs/security/evidence/wo32a/fixtures/decoy/decoys.decoy-manifest`
+EXIT_CODE=0
+
+fixtures written under <repo>/docs/security/evidence/wo32a/fixtures

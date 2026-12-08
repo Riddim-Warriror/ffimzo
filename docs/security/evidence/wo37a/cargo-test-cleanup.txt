@@ -1,0 +1,35 @@
+$ cargo test -p ffimzo-files --test cleanup
+   Compiling ffimzo-files v0.1.0 (<repo>/crates/ffimzo-files)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.52s
+     Running tests/cleanup.rs (target/debug/deps/cleanup-1af2692387b54abb)
+
+running 25 tests
+test c10_quarantine_restore_refuses_unsafe_recovery ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test c11_disk_full_cancellation_and_kill_are_reconciled_against_the_journal ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test c1_dry_run_makes_no_successful_mutating_syscall ... ignored, needs WO37b scanner AND strace; SKIPPED if strace is absent
+test c1_dry_run_writes_nothing ... ignored, needs WO37b scanner; asserts fail-closed until then
+test c1_strace_harness_positive_control ... ignored, positive control for the strace dry-run harness (must observe a deliberate mutation)
+test c1_strace_helper_mutates ... ignored, strace positive-control helper for c1_strace_harness_positive_control
+test c1_strace_helper_scan_only ... ignored, strace helper for c1_dry_run_makes_no_successful_mutating_syscall
+test c2_outside_canary_is_untouched_by_apply ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test c4_hard_link_to_an_outside_canary_is_never_overwritten ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test c5_directory_raced_mid_walk_never_touches_new_files ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test c6_nested_and_bind_mounts_are_refused ... ignored, needs WO37c destructive backend; also needs a mount sandbox (unshare -rm) — record SKIP if unavailable
+test c7_trash_versus_unlink_modes_are_distinct ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test c8_partial_failure_is_reconciled_against_the_journal ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test c9_locked_disappearing_and_log_failures_fail_closed ... ignored, needs WO37c destructive backend; asserts fail-closed until then
+test apply_refuses_without_a_matching_consent_token ... ok
+test admit_rejects_outside_prefix_siblings_and_the_root_itself ... ok
+test cleanup_media_caveat_is_shreds_caveat_verbatim ... ok
+test cleanup_packages_need_provenance_and_a_licence ... ok
+test consent_token_is_bound_to_the_plan_and_the_mode ... ok
+test identity_snapshot_compares_inode_not_existence ... ok
+test c3_parent_swapped_for_a_symlink_between_plan_and_apply_is_refused ... ok
+test member_policy_refuses_symlinks_hardlinks_and_special_objects ... ok
+test parent_swapped_for_a_symlink_after_the_plan_invalidates_it ... ok
+test root_authority_refuses_system_home_relative_and_dotdot_roots ... ok
+test plan_staleness_is_detected_by_identity_not_existence ... ok
+
+test result: ok. 11 passed; 0 failed; 14 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+EXIT_CODE=0

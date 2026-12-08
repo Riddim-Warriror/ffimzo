@@ -1,0 +1,162 @@
+UTC 2026-11-03T22:36:40.798301+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/07_download3k.headers', '-o', '<repo>/vendor/omziff/research/07_download3k.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://www.download3k.com/Install-Omziff.html']
+exit_code=0
+
+http_code=200
+effective_url=https://www.download3k.com/Install-Omziff.html
+content_type=text/html; charset=UTF-8
+size_download=30336
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100  8192    0  8192    0     0   9222      0 --:--:-- --:--:-- --:--:--  9214
+100 30336    0 30336    0     0  33358      0 --:--:-- --:--:-- --:--:-- 33336
+
+HEADERS:
+HTTP/1.1 200 OK
+Date: Tue, 03 Nov 2026 22:36:40 GMT
+Server: Apache/2.4.37 (AlmaLinux) OpenSSL/1.1.1k
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: PHPSESSID=t7e1rj114elu12qo3lk14lkgvl; path=/
+Set-Cookie: download3k_file=70451b1101110a1ef5ae811aeb90b11c
+Vary: Accept-Encoding
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=UTF-8
+
+
+sha256=cecbd81af8873e33368ca54295da78f9951e295cd4d38e69ac9b463b25b146cb
+BODY (text only; binary preserved at vendor/omziff/research/07_download3k.body):
+<!doctype html> <html xmlns:fb="http://www.facebook.com/2008/fbml" xmlns:og="http://opengraphprotocol.org/schema/" lang="en"> <head> <TITLE>Omziff 3.3 (omziff.zip) Windows Download</TITLE> <META NAME="DESCRIPTION" CONTENT="Download locations for Omziff 3.3, Downloads: 635, Size: 407.00 KB. A straightforward encryption utility."> <META NAME="KEYWORDS" CONTENT="Download omziff.zip Free - Omziff 3.3 install file"> <meta property="og:image" content="https://www.download3k.com/icons/Omziff-215229.png"/> <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">    <link rel="preload" href="/modal-screenshot/modal.css" as="style" onload="this.onload=null;this.rel='stylesheet'"> <noscript><link rel="stylesheet" href="/modal-screenshot/modal.css"></noscript> <link href="/assets/css/r2style.css?v=5" rel="stylesheet" type="text/css" media="screen" /> <link rel="shortcut icon" href="/images/favicons/favicon.ico?v=5" type="image/x-icon" /> <link rel="apple-touch-icon" href="/images/favicons/apple-touch-icon.png?v=5" /> <link rel="apple-touch-icon" sizes="152x152" href="/images/favicons/apple-touch-icon-152x152.png?v=5" /> <meta name="apple-mobile-web-app-title" content="Download3k"> <link rel="search" type="application/opensearchdescription+xml" title="Download3k" href="/search-plugin.xml" /> <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=4, user-scalable=yes"> <!--[if lt IE 8]> <link href="/assets/ie7/ie7.css?v=5" rel="stylesheet" type="text/css" media="screen" /> <![endif]--> </head> <body> <div id="page"> <div id="header" style="height: auto !important;"> <div id="topbar"> <ul id="bigsearch"> </ul> </div> <div class="clear"></div> <ul id="menu"> <li> <a class="logo" href="https://www.download3k.com/" title="Homepage"><img src="/images/download3klogo-white.png?v=2" width="240" height="54" alt="Download3k Logo"></a> <a id="mobile_logo" href="https://www.download3k.com/" title="Homepage"><img src="/images/favicons/apple-touch-icon.png?v=2" width="200" height="200" alt="Download3k Icon"></a> </li> <li><a href="https://www.download3k.com/weekly" title="Browse Software"><i class="fa fa-download"></i>Software</a></li> <li><a href="https://www.download3k.com/articles" title="Browse Articles"><i class="fa fa-file-text"></i>Articles</a></li> <li><a href="https://converter.download3k.com/" title="Convert Files Online"><i class="fa fa-refresh"></i>Converter</a></li> <script>var small_search_id="small_search_window",small_search_width=null;function resizeSmallSearch(){small_search_width!=window.innerWidth&&closeSmallSearch()}function closeSmallSearch(){var e,l,r,t=document.querySelector("#"+small_search_id);null!=t&&(e=t.parentElement,l=document.querySelector(".big_search"),r=document.querySelector("#big_search"),t.removeChild(l),r.appendChild(l),e.firstElementChild.firstElementChild.className="fa fa-search fa-lg",null!=t&&e.removeChild(t),window.removeEventListener("resize",resizeSmallSearch),small_search_width=null)}function openSmallSearch(e){var l=document.querySelector("#"+small_search_id);if(null!=l)return closeSmallSearch(),!1;var r=e.parentElement,t=e.getBoundingClientRect();(l=document.createElement("div")).id=small_search_id,l.style.background="#006870",l.style.padding="10px",l.style.color="white",l.style.position="absolute",l.style.overflow="visible",l.style.zIndex="2",l.style.top=t.bottom+4+"px",l.style.right="0px",l.style.borderBottomLeftRadius="5px",l.style.borderBottomRightRadius="5px";t=document.querySelector(".big_search");return t.parentElement.removeChild(t),l.appendChild(t),r.appendChild(l),e.firstElementChild.className="fa fa-close fa-lg",small_search_width=window.innerWidth,window.addEventListener("resize",resizeSmallSearch),!1}</script> <li class="menu_right"> <div id="big_search"> <div class="big_search"> <form name="search" action="/search.php" method="post"> <input class="input_text ui-autocomplete-input defaultTextActive" id="search" type="text" name="q" title="Search for something ..." value="" autocomplete="off"><span role="status" aria-live="polite" class="ui-helper-hidden-accessible"></span><input id="search_options" type="hidden" name="search_options" value=""><button type="submit" value="Search" aria-label="Search"><a href="javascript:document.search.submit()" aria-label="Click to search"><i class="fa fa-search fa-lg"></i></a></button> </form> </div> </div> <div class="small_search"> <a onclick="openSmallSearch(this)"><i class="fa fa-search fa-lg"></i></a> </div> </li> </ul> <div id="google_top"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1313561196971557"
+     crossorigin="anonymous"></script>
+<!-- top -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1313561196971557"
+     data-ad-slot="5301779213"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div> </div>
+
+
+ <div id="content"> <div id="path">  <div class="path_bit"> <a href="./">Home</a> <i class="fa fa-caret-right"></i> </div>  <div class="path_bit"> <a href="https://www.download3k.com/Security">Security</a> <i class="fa fa-caret-right"></i> </div>  <div class="path_bit"> <a href="https://www.download3k.com/Security/Encrypting-Tools">Encrypting Tools</a> <i class="fa fa-caret-right"></i> </div>  <div class="path_bit"> <a href="https://www.download3k.com/Install-Omziff.html">Omziff</a> <i class="fa fa-caret-right"></i> </div>  <div class="path_name">Download</div> <div class="clear"></div> </div>
+ <div id="dl_main_container" itemscope itemtype="http://schema.org/SoftwareApplication"> <div id="dl_main_container_content"> <div id="dl_title"> <img itemprop="image" src="https://www.download3k.com/icons/Omziff-215229.png?v=5" width="32" height="32" alt="Omziff Icon"> <h1><span itemprop="name">Omziff</span> <span itemprop="softwareVersion">3.3</span> </h1> </div> <div id="dl_description"> <div class="info">
+				Developed by <a itemprop="url" href="https://www.download3k.com/Publisher-Omziff.html" target="_blank" rel="nofollow"><span itemprop="name"><b>xtort.net</b></span></a>
+				- 
+				Windows
+				- 
+				setup file <b>omziff.zip (407.00 KB)</b>
+				-
+				<span class="val">Freeware</span> </div>   <div id="dl_mirrors"> <div class="content"> <div class="mirrors"> <div> 							Select a download mirror:
+							 </div> <ul>  <span itemprop="offers" itemscope itemtype="http://schema.org/Offer"> <meta itemprop="priceCurrency" content="USD">  <meta itemprop="price" content="0" />  </span>  <li> <a class="link" href="http://www.download3k.com/DownloadLink1-Omziff.html" target="_blank" rel="nofollow"> <i class="fa fa-download"></i>Developer Link 1 </a>  <span class="version">
+											(<span style="color: orange; font-size: 12px">non https</span> omziff.zip)
+										</span>  </li>  </ul> <p style="overflow-wrap: break-word; word-break: break-word;">  </p> <p><i class="fa fa-exclamation-triangle"></i>All files are original. Download3K does not repack or modify downloads in any way. Check MD5 for confirmation.
+						</p> </div> </div> </div> <div id="dl_google_mirrors"> <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1313561196971557"
+     crossorigin="anonymous"></script>
+<!-- mirrors 1 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1313561196971557"
+     data-ad-slot="7057714013"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script> </div> <div class="clearleft"></div> <div class="description_text space" id="about"> <h2> <i class="fa fa-star-o"></i> Quick Review
+					 </h2> <p> <i>&quot;<span itemprop="description">A straightforward encryption utility.</span>&quot;</i> </p>  <span><p>Certain files or folders may be more important to you than others, and therefore may require extra means of security, such as encryption. Omziff is a very lightweight, very easy to use, and very inexpensive (spoiler alert: it's FREE!), program that can be used to encrypt files and folders by a variety of different means and algorithms. Blowfish, Twofish, Gost, Cast128, IDEA, Mysty1, and AES are all supported by Omziff. This program also works to generate completely random passwords, splits up files, and performs various "file shredding" actions as per DOD standards. Best of all, Omziff is portable, meaning you can put it on a USB drive and run it completely off of that flash media.</p>
+<p>Key Features of Omziff:</p>
+<ul>
+<li>Free to use, very small, and extremely efficient file/folder encryption tool</li>
+<li>Supports Blowfish, Twofish, Gost, Cast128, IDEA, Misty1, and AES</li>
+<li>Generates completely random passwords and performs DOD standardized file shredding actions</li>
+<li>Portable (meaning it can be run solely off of a USB drive)</li>
+</ul></span>    <div class="clear"></div> </div> <div id="dl_antivir_info" class="sub_box"> <h3>Antivirus information</h3> <div class="content">  <div class="description">Download3K did not scan Omziff for viruses, adware, spyware or other badware. For your own safety, we recommend that you <u>always</u> have an antivirus, with virus definitions up to date, installed on your computer when downloading and installing programs from the web.</div>  </div> </div> <div id="dl_contacts"> <ul class="left"> <li> <a class="link" href="javascript:show_form('dl_email_updates')" rel="nofollow"> <i class="fa fa-envelope fa-lg"></i>Email me updates
+					</a> </li> <li> <a class="link" href="javascript:show_form('dl_broken_links')" rel="nofollow"> <i class="fa fa-chain-broken fa-lg"></i>Report broken link
+					</a> </li> </ul> <ul class="right"> <li> <a class="link" href="javascript:show_form('dl_spam')" rel="nofollow"> <i class="fa fa-bug fa-lg"></i>Report spam
+					</a> </li> <li> <a class="link" href="javascript:show_form('dl_new_version')" rel="nofollow"> <i class="fa fa-refresh fa-lg"></i>Report new version
+					</a> </li> </ul> </div> <script>function show_form(e){null==document.getElementById("recaptcha-script-tag")&&((l=document.createElement("script")).setAttribute("id","recaptcha-script-tag"),l.src="https://www.google.com/recaptcha/api.js",document.head.appendChild(l));var t=document.getElementById("dl_email_updates"),n=document.getElementById("dl_broken_links"),d=document.getElementById("dl_spam"),l=document.getElementById("dl_new_version"),e=document.getElementById(e);t.style.display="none",n.style.display="none",d.style.display="none",l.style.display="none",e.style.display="block"}</script> <div id="dl_email_updates" class="sub_box" style="display: none"> <script>
+
+			function isValidEmail(str) {
+			   return (str.indexOf(".") > 2) && (str.indexOf("@") > 0);
+			 
+			}
+
+			function notify_user(){
+				document.email.email_action.value = "notify_user";
+				document.email.submit();
+			}
+			
+			function unsubscribe_notify(){
+				if (confirm("Are you sure ?")){
+					document.location.href = '';
+				}
+				return(false);
+			} </script> <form method="post" action="/email_updates.php" name="email"> <input type="hidden" name="email_action"> <input type="hidden" name="id" value="215229"> <input type="hidden" name="program_name" value="Omziff"> <h3>Email me updates</h3> <div class="content">  <div class="message">
+						You need to <a href="/login.php?redir=yes" title="Login or Register">log in</a> before you can access this feature.
+					</div>  </div> </form> </div> <div id="dl_broken_links" class="sub_box" style="display: none"> <script>function report_broken_link(){document.broken_links.email_action.value="report_broken_link",document.broken_links.submit()}</script> <form method="post" action="/email_updates.php" name="broken_links"> <input type="hidden" name="email_action"> <input type="hidden" name="id" value="215229"> <input type="hidden" name="program_name" value="Omziff"> <h3>Report broken link</h3> <div class="content"> <div class="working_download">
+					Working download URL, if you have any:<br /> <input class="defaultText" type="text" name="working_download" value="http://"> </div> <div class="user_email">
+					Your email (optional, used for replies):<br /> <input class="defaultText" type="text" name="user_email" value=""> </div> <div class="button"> <button id="send_broken_links" class="g-recaptcha" 
+						data-sitekey="6Lfs-MkZAAAAAHPAgPWNDwAEC3QY2efMTjFnyYDz" 
+						data-callback='report_broken_link' 
+						data-action='submit'>Send</button> </div> </div> </form> </div> <div id="dl_spam" class="sub_box" style="display: none"> <script>function report_spam(){document.spam.email_action.value="report_spam",document.spam.submit()}</script> <form method="post" action="/email_updates.php" name="spam"> <input type="hidden" name="email_action"> <input type="hidden" name="id" value="215229"> <input type="hidden" name="program_name" value="Omziff"> <h3>Report spam</h3> <div class="content"> <div class="comments">
+					Comments:<br /> <textarea class="defaultText" name="comments"></textarea> </div> <div class="user_email">
+					Your email (optional, used for replies):<br /> <input class="defaultText" type="text" name="user_email" value=""> </div> <div class="button"> <button id="send_spam" class="g-recaptcha" 
+						data-sitekey="6Lfs-MkZAAAAAHPAgPWNDwAEC3QY2efMTjFnyYDz" 
+						data-callback='report_spam' 
+						data-action='submit'>Send</button> </div> </div> </form> </div> <div id="dl_new_version" class="sub_box" style="display: none"> <script>function report_new_version(){document.new_version.email_action.value="report_new_version",document.new_version.submit()}</script> <form method="post" action="/email_updates.php" name="new_version"> <input type="hidden" name="email_action"> <input type="hidden" name="id" value="215229"> <input type="hidden" name="program_name" value="Omziff"> <h3>Report new version</h3> <div class="content"> <div class="working_download">
+					Working download URL, if you have any:<br /> <input class="defaultText" type="text" name="working_download" value="http://"> </div> <div class="comments">
+					Comments:<br /> <textarea class="defaultText" name="comments"></textarea> </div> <div class="user_email">
+					Your email (optional, used for replies):<br /> <input class="defaultText" type="text" name="user_email" value=""> </div> <div class="button"> <button id="send_new_version" class="g-recaptcha" 
+						data-sitekey="6Lfs-MkZAAAAAHPAgPWNDwAEC3QY2efMTjFnyYDz" 
+						data-callback='report_new_version' 
+						data-action='submit'>Send</button> </div> </div> </form> </div> <div class="clear"></div> <div class="centered"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1313561196971557"
+     crossorigin="anonymous"></script>
+<!-- mirrors 2 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-1313561196971557"
+     data-ad-slot="2487913615"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>  </div>  <div id="dl_popular" class="list_box"> <h3>Popular downloads in Security</h3> <div class="content"> <ul>  <li> <span class="description"> <a href="https://www.download3k.com/Install-Freegate-Professional.html" title="Freegate Professional 7.90 - Anti-censorship software."> <img src="icons/Freegate-Professional-391043.png?v=5" alt="Freegate Professional 7.90 32x32 pixels icon" title="Freegate Professional 7.90 - Anti-censorship software." width="32" height="32"> Freegate Professional 7.90 </a> <br /> Anti-censorship software. </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>   <i class="fa fa-star-half-empty"></i>   </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-MessenPass.html" title="MessenPass 1.42 - Recovers instant messenger passwords"> <img src="icons/MessenPass-176867.png?v=5" alt="MessenPass 1.42 32x32 pixels icon" title="MessenPass 1.42 - Recovers instant messenger passwords" width="32" height="32"> MessenPass 1.42 </a> <br /> Recovers instant messenger passwords </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>   <i class="fa fa-star-half-empty"></i>   <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-AnchorFree-Hotspot-Shield.html" title="Hotspot Shield 12.9.7 - Secure your wi-fi connection from hackers"> <img src="images/icon.gif?v=5" alt="Hotspot Shield 12.9.7 32x32 pixels icon" title="Hotspot Shield 12.9.7 - Secure your wi-fi connection from hackers" width="32" height="32"> Hotspot Shield 12.9.7 </a> <br /> Secure your wi-fi connection from hackers </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>    <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-Asterisk-Key.html" title="Asterisk Key 10.0 Build 3538 - Uncover passwords hidden behind asterisks."> <img src="icons/Asterisk-Key-225218.png?v=5" alt="Asterisk Key 10.0 Build 3538 32x32 pixels icon" title="Asterisk Key 10.0 Build 3538 - Uncover passwords hidden behind asterisks." width="32" height="32"> Asterisk Key 10.0 Build 3538 </a> <br /> Uncover passwords hidden behind asterisks. </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>    <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-CmosPwd.html" title="CmosPwd 5.0 - A cmos/bios password recovery application"> <img src="icons/CmosPwd-192280.png?v=5" alt="CmosPwd 5.0 32x32 pixels icon" title="CmosPwd 5.0 - A cmos/bios password recovery application" width="32" height="32"> CmosPwd 5.0 </a> <br /> A cmos/bios password recovery application </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>    <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-Windows-Installer-CleanUp-Utility.html" title="Windows Installer CleanUp Utility 2.5.0.1 - Remove Windows Installer settings."> <img src="icons/Windows-Installer-CleanUp-Utility-392044.png?v=5" alt="Windows Installer CleanUp Utility 2.5.0.1 32x32 pixels icon" title="Windows Installer CleanUp Utility 2.5.0.1 - Remove Windows Installer settings." width="32" height="32"> Windows Installer CleanUp Utility 2.5.0.1 </a> <br /> Remove Windows Installer settings. </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>   <i class="fa fa-star-half-empty"></i>   <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-Protected-Storage-PassView.html" title="Protected Storage PassView 1.63 - recovers the Protected Storage passwords."> <img src="icons/Protected-Storage-PassView-176857.png?v=5" alt="Protected Storage PassView 1.63 32x32 pixels icon" title="Protected Storage PassView 1.63 - recovers the Protected Storage passwords." width="32" height="32"> Protected Storage PassView 1.63 </a> <br /> recovers the Protected Storage passwords. </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>    <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-Cain-Abel.html" title="Cain &amp; Abel 4.9.56 - Password recovery tool."> <img src="icons/Cain-Abel-390904.png?v=5" alt="Cain &amp; Abel 4.9.56 32x32 pixels icon" title="Cain &amp; Abel 4.9.56 - Password recovery tool." width="32" height="32"> Cain &amp; Abel 4.9.56 </a> <br /> Password recovery tool. </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>    <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-HideWindowPlus.html" title="Hide Window Plus 4 - Hide programs from taskbar and tray"> <img src="images/icon.gif?v=5" alt="Hide Window Plus 4 32x32 pixels icon" title="Hide Window Plus 4 - Hide programs from taskbar and tray" width="32" height="32"> Hide Window Plus 4 </a> <br /> Hide programs from taskbar and tray </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>    <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  </span>  </li>  <li> <span class="description"> <a href="https://www.download3k.com/Install-Asterisk-Logger.html" title="Asterisk Logger 1.04 - Reveals the passwords behind asterisks."> <img src="icons/Asterisk-Logger-176891.png?v=5" alt="Asterisk Logger 1.04 32x32 pixels icon" title="Asterisk Logger 1.04 - Reveals the passwords behind asterisks." width="32" height="32"> Asterisk Logger 1.04 </a> <br /> Reveals the passwords behind asterisks. </span>  <span class="rating">  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>  <i class="fa fa-star"></i>    <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  </span>  </li>  </ul> </div> </div> 
+  <div class="google_search centered"> <!-- Google CSE Search Box Begins  -->
+<form action="https://www.download3k.com/googlesearch.php" id="cse-search-box">
+	<span style="font-size:15px; font-weight:bold;">
+		Google Search:
+	</span>
+	<span style="display: inline-block;">
+		<input type="hidden" name="cx" value="partner-pub-1313561196971557:nu5jwy-kvsz" />
+		<input type="hidden" name="cof" value="FORID:11" />
+		<input type="hidden" name="ie" value="ISO-8859-1" />
+		<input type="text" name="q" size="30" />
+		<input type="submit" name="sa" value="Search" />
+	</span>
+</form>
+<script type="text/javascript" src="https://www.google.com/cse/brand?form=cse-search-box&amp;lang=en"></script>
+<!-- Google CSE Search Box Ends --> </div> </div> <div id="dl_main_container_sidebar">  <div id="dl_user_rating" class="centered"> <div class="title">User rating</div> <div class="content" > <div>    <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  <i class="fa fa-star-o"></i>  </div>  <div><span >0</span>/<span >5</span> (<span >0</span> votes)</div> <div><b></b></div> </div> <div id="your_rating">   <div class="title2">Your rating</div>  <div class="content"> <form method="POST" action="/Rating-215229"> <input type="hidden" name="id" value="215229"> <select name="rating"> <option value="0">Bad</option> <option value="1">Poor</option> <option value="2">Medium</option> <option value="3">Good</option> <option value="4">Very good</option> <option selected value="5">Excellent</option> </select> <input type="submit" value="Rate"> </form> </div> </div> </div>     <div id="dl_details" class="side_box"> <ul> <li> <h4>OS</h4> <span class="val" itemprop="operatingSystems"><b>Windows All</b></span> </li> <li> <h4>License</h4> <span class="val"><b>Freeware</b></span>   <span itemprop="offers" itemscope itemtype="http://schema.org/Offer"> <meta itemprop="priceCurrency" content="USD"> <meta itemprop="price" content="0" /> </span>   </li>  <li> <h4>Updated</h4> <span class="val"><b>12/17/2012</b></span> </li> <li> <h4>Downloads</h4> <span class="val"><meta itemprop="interactionCount" content="UserDownloads:635"><b>635 (1 last week)</b></span> </li> <li> <h4>Size</h4> <span class="val"><b><meta itemprop="fileSize" content="416768">407.00 KB</b></span> </li>   <li style="border-bottom:0px;" itemprop="author" itemscope itemtype="http://schema.org/Organization"> <h4>Developer</h4> <span class="val"> <a itemprop="url" href="https://www.download3k.com/Publisher-Omziff.html" target="_blank" rel="nofollow"><span itemprop="name"><b>xtort.net</b></span></a>   </span> </li> </ul> </div>  </div> <div class="clear"></div> </div> </div> </div> 
+<div id="footer"> <div class="page"> <div id="newsletter"> <form action="https://download3k.us20.list-manage.com/subscribe/post?u=fa684bb78af2c98b1505a57c6&amp;id=dbacba8668" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate> <div id="newsletter_scroll"> <h2>Subscribe to our mailing list</h2> <div id="subscribeFormWelcome">
+					Enter your <b>Email Address</b> below and click Subscribe.
+					<b>Once a week</b>, we send a recap of our best articles and, if we host a Giveaway, you'll be the first to know!
+				</div> <div class="mc-field-group"> <label for="mce-EMAIL"><input type="email" value="" name="EMAIL" placeholder="Enter your Email Address here" class="required email" id="mce-EMAIL"></label> </div> <div id="mce-responses" class="clear"> <div class="response" id="mce-error-response" style="display:none"></div> <div class="response" id="mce-success-response" style="display:none"></div> </div> <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_fa684bb78af2c98b1505a57c6_dbacba8668" tabindex="-1" value=""></div> <div class="clear"><input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button"></div> </div> </form> </div> <div class="links"> <ul>     <li><a href="https://www.download3k.com/submit.php">Submit</a></li> <li>-</li>    <li><a href="https://www.download3k.com/top100.php">Top</a></li> <li>-</li>    <li><a href="https://www.download3k.com/contactus.php">Contact</a></li> <li>-</li>    <li><a href="https://www.download3k.com/help.php">Help</a></li> <li>-</li>   <li> <a href="https://www.download3k.com/download_1.html">Software archive</a> </li> <li>-</li> <li><a href="https://converter.download3k.com/">Online File Converter</a></li> </ul> <ul> <li>
+					Copyright (c) 2005-2026 <a href="https://www.download3k.com/">Download3K.com</a> All rights reserved
+				</li> <li>-</li> <li><a rel="nofollow" href="https://www.download3k.com/terms.php">Terms of use</a></li> <li>-</li> <li><a rel="nofollow" href="https://www.download3k.com/privacy.php">Privacy Policy</a></li> <li>-</li> <li><a href="//www.download3k.fr">Fr</a></li> <li><a href="//www.download3k.de">De</a></li> <li><a href="//www.download3k.es">Es</a></li> </ul> <ul> <li><a rel="nofollow" href="https://www.facebook.com/download3k" target="_blank" title="Connect on Facebook"><i class="fa fa-facebook fa-2x"></i></a></li> <li><a rel="nofollow" href="https://twitter.com/download3k" target="_blank" title="Connect on Twitter"><i class="fa fa-twitter fa-2x"></i></a></li> <li><a rel="nofollow" href="https://www.download3k.com/rssfeed.php" title="RSS Feeds"><i class="fa fa-rss fa-2x"></i></a></li> </ul> <ul> <li><a rel="nofollow" href="#page" title="Go Up"><i class="fa fa-caret-up"></i>Go back to Top</a></li> </ul> </div> </div> </div> <div id="sharebar" class="centered"> <ul id="socialSharebar"> <li class="bottom"><b>Share</b></li> <li class="bottom"> <a class="social-facebook" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.download3k.com%3A443%2FInstall-Omziff.html" rel="nofollow" title="Share on Facebook" target="_blank"><i class="fa fa-facebook"></i></a> </li> <li class="bottom"> <a class="social-twitter" href="https://twitter.com/intent/tweet?text=Download+omziff.zip+Free+-+Omziff+3.3+install+file&url=https%3A%2F%2Fwww.download3k.com%3A443%2FInstall-Omziff.html&via=download3k" rel="nofollow" title="Share on Twitter" target="_blank"><i class="fa fa-twitter"></i></a> </li> <li id="social-reddit" class="bottom"> <a href="https://www.reddit.com/submit?url=https%3A%2F%2Fwww.download3k.com%3A443%2FInstall-Omziff.html&title=Download+omziff.zip+Free+-+Omziff+3.3+install+file" rel="nofollow" title="Share on Reddit" target="_blank"><i class="fa fa-reddit"></i></a> </li> <li> <a class="social-email" href="mailto:?subject=Download+omziff.zip+Free+-+Omziff+3.3+install+file&body=https%3A%2F%2Fwww.download3k.com%3A443%2FInstall-Omziff.html" title="Send via Email" target="_blank"><i class="fa fa-envelope"></i></a> </li> <li id="social-up"> <a href="https://www.download3k.com:443/Install-Omziff.html#page" title="Go Up"><i class="fa fa-caret-up fa-3x"></i><br/><b>Up</b></a> </li> </ul> </div>  <script type="text/javascript">
+var sc_project=989917; 
+var sc_invisible=1; 
+var sc_security="eb392c75"; 
+</script> <script type="text/javascript"
+src="https://www.statcounter.com/counter/counter.js"
+async></script> <noscript><div class="statcounter"><a title="Web Analytics
+Made Easy - Statcounter" href="https://statcounter.com/"
+target="_blank"><img class="statcounter"
+src="https://c.statcounter.com/989917/0/eb392c75/1/"
+alt="Web Analytics Made Easy - Statcounter"
+referrerPolicy="no-referrer-when-downgrade"></a></div></noscript> <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y9JN03M2FG"></script> <script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-Y9JN03M2FG");</script> <script src="/includes/sharebar.js?v=5" type="text/javascript" async></script> <script>window.onload=function(){setTimeout(function(){var e=document.querySelector("ins.adsbygoogle");e&&0==e.innerHTML.replace(/\s/g,"").length&&(e.style.cssText="text-decoration: none; background-color:#00828c; padding: 10px 0; color:#fff; font-size:22px; display:block !important",e.innerHTML='<div class="centered">Using an Ad Blocker? Ads help us keep the website alive so please consider whitelisting *.download3k.com in your Ad Blocker, or <a rel="nofollow" style="color:#ff0;" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=FQR4UA5GWENAL">make a small donation</a> to keep us going.</div>')},6e3)};</script> <!--[if lt IE 8]> <script src="/assets/ie7/ie7.js?v=5"></script> <![endif]-->
+
+ <div id="myModal" class="modal"> <span class="close">&times;</span> <img class="modal-content" id="img01"> </div> <script src="/modal-screenshot/modal.js"></script> </body> </html>

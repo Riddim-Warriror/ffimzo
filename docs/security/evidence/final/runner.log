@@ -1,0 +1,1596 @@
+$ rustc --version
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+
+EXIT_CODE=0
+
+$ cargo --version
+cargo 1.99.1 (5f94df478 2026-08-27)
+
+EXIT_CODE=0
+
+$ cargo clippy --version
+clippy 0.1.99 (58cf8f9c35 2026-10-13)
+
+EXIT_CODE=0
+
+$ cargo test --workspace
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling cfg-if v1.0.5
+   Compiling libc v0.2.191
+   Compiling syn v3.0.9
+   Compiling syn v2.0.119
+   Compiling bitflags v2.13.2
+   Compiling once_cell v1.21.4
+   Compiling rustix v1.1.6
+   Compiling linux-raw-sys v0.12.1
+   Compiling shlex v2.0.1
+   Compiling find-msvc-tools v0.1.15
+   Compiling cc v1.11.0
+   Compiling getrandom v0.4.3
+   Compiling rand_core v0.10.1
+   Compiling typenum v1.20.1
+   Compiling hybrid-array v0.4.15
+   Compiling log v0.4.35
+   Compiling crypto-common v0.2.2
+   Compiling fastrand v2.5.0
+   Compiling cmov v0.5.4
+   Compiling ctutils v0.4.8
+   Compiling block-buffer v0.12.1
+   Compiling smallvec v1.16.4
+   Compiling pin-project-lite v0.2.17
+   Compiling serde_core v1.0.229
+   Compiling thiserror v2.0.21
+   Compiling hex v0.4.3
+   Compiling zeroize_derive v1.5.0
+   Compiling thiserror-impl v2.0.21
+   Compiling zeroize v1.9.1
+   Compiling inout v0.2.5
+   Compiling serde v1.0.229
+   Compiling pkg-config v0.3.34
+   Compiling serde_derive v1.0.229
+   Compiling cipher v0.5.2
+   Compiling universal-hash v0.6.1
+   Compiling cpufeatures v0.3.1
+   Compiling libloading v0.8.9
+   Compiling winnow v1.0.4
+   Compiling autocfg v1.5.1
+   Compiling cpubits v0.1.1
+   Compiling slab v0.4.12
+   Compiling arrayvec v0.7.8
+   Compiling const-oid v0.10.2
+   Compiling digest v0.11.3
+   Compiling equivalent v1.0.3
+   Compiling base64ct v1.8.3
+   Compiling hashbrown v0.17.1
+   Compiling phc v0.6.1
+   Compiling indexmap v2.14.2
+   Compiling polyval v0.7.3
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling dlib v0.5.3
+   Compiling wayland-sys v0.31.11
+   Compiling aead v0.6.1
+   Compiling polling v3.11.0
+   Compiling toml_datetime v1.1.2+spec-1.1.0
+   Compiling toml_edit v0.25.18+spec-1.1.0
+   Compiling ghash v0.6.0
+   Compiling password-hash v0.6.1
+   Compiling blake2 v0.11.0
+   Compiling aes v0.9.4
+   Compiling poly1305 v0.9.1
+   Compiling chacha20 v0.10.2
+   Compiling ctr v0.10.1
+   Compiling omziff-core v0.1.0 (<repo>/crates/omziff-core)
+   Compiling aes-gcm v0.11.1
+   Compiling chacha20poly1305 v0.11.0
+   Compiling proc-macro-crate v3.5.0
+   Compiling argon2 v0.6.0
+   Compiling zvariant_utils v4.2.0
+   Compiling wayland-backend v0.3.17
+   Compiling enumflags2_derive v0.7.12
+   Compiling parking v2.2.1
+   Compiling zvariant_derive v5.15.1
+   Compiling enumflags2 v0.7.12
+   Compiling zcheapstr v1.2.0
+   Compiling downcast-rs v1.2.1
+   Compiling scoped-tls v1.0.1
+   Compiling memchr v2.8.3
+   Compiling endi v1.1.1
+   Compiling futures-core v0.3.34
+   Compiling quick-xml v0.41.0
+   Compiling omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+   Compiling blake3 v1.8.7
+   Compiling synstructure v0.14.0
+   Compiling anyhow v1.0.104
+   Compiling wayland-client v0.31.15
+   Compiling crossbeam-utils v0.8.23
+   Compiling wayland-scanner v0.31.11
+   Compiling constant_time_eq v0.4.2
+   Compiling zerofrom-derive v0.1.8
+   Compiling sha2 v0.11.1
+   Compiling tempfile v3.27.0
+   Compiling tracing-core v0.1.36
+   Compiling tracing-attributes v0.1.31
+   Compiling futures-io v0.3.34
+   Compiling zerofrom v0.1.8
+   Compiling concurrent-queue v2.5.0
+   Compiling yoke-derive v0.8.4
+   Compiling tracing v0.1.44
+   Compiling event-listener v5.4.2
+   Compiling bytemuck_derive v1.12.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling yoke v0.8.4
+   Compiling event-listener-strategy v0.5.4
+   Compiling futures-lite v2.6.1
+   Compiling omziff-files v0.1.0 (<repo>/crates/omziff-files)
+   Compiling bytemuck v1.25.2
+   Compiling zvariant v5.15.1
+   Compiling zbus_names v4.3.5
+   Compiling async-io v2.6.0
+   Compiling zerovec-derive v0.11.7
+   Compiling zerovec v0.11.9
+   Compiling wayland-protocols v0.32.12
+   Compiling displaydoc v0.2.7
+   Compiling errno v0.3.14
+   Compiling thiserror v1.0.69
+   Compiling async-task v4.7.1
+   Compiling signal-hook-registry v1.4.8
+   Compiling async-channel v2.5.0
+   Compiling thiserror-impl v1.0.69
+   Compiling khronos_api v3.1.0
+   Compiling atomic-waker v1.1.2
+   Compiling cfg_aliases v0.2.2
+   Compiling winnow v0.7.15
+   Compiling piper v0.2.5
+   Compiling async-signal v0.2.14
+   Compiling zbus_xml v5.2.1
+   Compiling zvariant_utils v3.3.0
+   Compiling async-lock v3.5.0
+   Compiling getrandom v0.3.4
+   Compiling rustix v0.38.44
+   Compiling zerocopy v0.8.63
+   Compiling version_check v0.9.5
+   Compiling ttf-parser v0.25.1
+   Compiling ahash v0.8.12
+   Compiling async-process v2.5.0
+   Compiling zbus_macros v5.13.2
+   Compiling owned_ttf_parser v0.25.1
+   Compiling zbus-lockstep v0.5.2
+   Compiling blocking v1.7.0
+   Compiling async-executor v1.14.1
+   Compiling tinystr v0.8.5
+   Compiling async-broadcast v0.7.2
+   Compiling ordered-stream v0.2.0
+   Compiling uuid v1.26.1
+   Compiling serde_repr v0.1.21
+   Compiling async-trait v0.1.92
+   Compiling getrandom v0.2.17
+   Compiling litemap v0.8.3
+   Compiling xkeysym v0.2.1
+   Compiling ab_glyph_rasterizer v0.1.10
+   Compiling linux-raw-sys v0.4.15
+   Compiling xml-rs v0.8.29
+   Compiling xcursor v0.3.11
+   Compiling writeable v0.6.4
+   Compiling cursor-icon v1.2.0
+   Compiling icu_locale_core v2.1.1
+   Compiling wayland-csd-frame v0.3.0
+   Compiling gl_generator v0.14.0
+   Compiling wayland-cursor v0.31.14
+   Compiling ab_glyph v0.2.32
+   Compiling zbus v5.13.2
+   Compiling rand_core v0.6.4
+   Compiling zbus-lockstep-macros v0.5.2
+   Compiling wayland-protocols-wlr v0.3.12
+   Compiling zerotrie v0.2.5
+   Compiling potential_utf v0.1.6
+   Compiling x11-dl v2.21.0
+   Compiling memmap2 v0.9.12
+   Compiling icu_normalizer_data v2.1.1
+   Compiling percent-encoding v2.3.2
+   Compiling icu_properties_data v2.1.2
+   Compiling parking_lot_core v0.9.12
+   Compiling static_assertions v1.1.0
+   Compiling simd-adler32 v0.3.10
+   Compiling atspi-common v0.9.0
+   Compiling icu_collections v2.1.1
+   Compiling icu_provider v2.1.1
+   Compiling rand v0.8.8
+   Compiling calloop v0.13.0
+   Compiling smithay-client-toolkit v0.19.2
+   Compiling crc32fast v1.5.4
+   Compiling arrayref v0.3.9
+   Compiling accesskit v0.19.0
+   Compiling strict-num v0.1.1
+   Compiling scopeguard v1.2.0
+   Compiling adler2 v2.0.1
+   Compiling lock_api v0.4.14
+   Compiling tiny-skia-path v0.11.4
+   Compiling calloop-wayland-source v0.3.0
+   Compiling quickcheck v1.0.3
+   Compiling num-traits v0.2.19
+   Compiling gethostname v1.1.0
+   Compiling foldhash v0.1.5
+   Compiling x11rb-protocol v0.13.2
+   Compiling as-raw-xcb-connection v1.0.1
+   Compiling hashbrown v0.15.5
+   Compiling parking_lot v0.12.5
+   Compiling icu_properties v2.1.2
+   Compiling icu_normalizer v2.1.1
+   Compiling tiny-skia v0.11.4
+   Compiling miniz_oxide v0.9.1
+   Compiling x11rb v0.13.2
+   Compiling atspi-proxies v0.9.0
+   Compiling winit v0.30.13
+   Compiling emath v0.32.3
+   Compiling raw-window-handle v0.6.2
+   Compiling utf_types v1.0.0
+   Compiling utf8_iter v1.1.0
+   Compiling ecolor v0.32.3
+   Compiling atspi-connection v0.9.0
+   Compiling flate2 v1.1.10
+   Compiling sctk-adwaita v0.10.1
+   Compiling idna_adapter v1.2.1
+   Compiling accesskit_consumer v0.28.0
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling glutin_glx_sys v0.6.1
+   Compiling glutin_egl_sys v0.7.1
+   Compiling xkbcommon-dl v0.4.2
+   Compiling wayland-protocols-plasma v0.3.12
+   Compiling calloop v0.14.4
+   Compiling futures-macro v0.3.34
+   Compiling smol_str v0.2.2
+   Compiling pxfm v0.1.30
+   Compiling futures-task v0.3.34
+   Compiling epaint_default_fonts v0.32.3
+   Compiling nohash-hasher v0.2.0
+   Compiling utf8parse v0.2.2
+   Compiling dpi v0.1.2
+   Compiling smithay-client-toolkit v0.20.0
+   Compiling profiling v1.0.18
+   Compiling epaint v0.32.3
+   Compiling moxcms v0.7.11
+   Compiling anstyle-parse v1.0.0
+   Compiling futures-util v0.3.34
+   Compiling calloop-wayland-source v0.4.1
+   Compiling png v0.18.1
+   Compiling accesskit_atspi_common v0.12.0
+   Compiling idna v1.1.0
+   Compiling atspi v0.25.0
+   Compiling form_urlencoded v1.2.2
+   Compiling glutin v0.32.3
+   Compiling wayland-protocols-misc v0.3.12
+   Compiling wayland-protocols-experimental v20250721.0.1
+   Compiling memoffset v0.9.1
+   Compiling anstyle-query v1.1.5
+   Compiling byteorder-lite v0.1.0
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling unicode-segmentation v1.13.3
+   Compiling colorchoice v1.0.5
+   Compiling anstyle v1.0.14
+   Compiling anstream v1.0.0
+   Compiling egui v0.32.3
+   Compiling image v0.25.9
+   Compiling url v2.5.8
+   Compiling accesskit_unix v0.15.0
+   Compiling glutin-winit v0.5.0
+   Compiling clap_lex v1.1.1
+   Compiling heck v0.5.0
+   Compiling strsim v0.11.1
+   Compiling clap_builder v4.6.7
+   Compiling accesskit_winit v0.27.0
+   Compiling clap_derive v4.6.7
+   Compiling webbrowser v1.2.6
+   Compiling smithay-clipboard v0.7.3
+   Compiling arboard v3.7.0
+   Compiling rtoolbox v0.0.6
+   Compiling web-time v1.1.0
+   Compiling glow v0.16.0
+   Compiling litrs v1.0.1
+   Compiling document-features v0.2.12
+   Compiling egui_glow v0.32.3
+   Compiling egui-winit v0.32.3
+   Compiling rpassword v7.5.4
+   Compiling clap v4.6.7
+   Compiling subtle v2.6.1
+   Compiling eframe v0.32.3
+   Compiling omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+   Compiling omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11m 07s
+     Running unittests src/main.rs (target/debug/deps/omziff-b54311f15ec0b459)
+
+running 7 tests
+test genpass::tests::entropy_of_full_alnum_passphrase_is_meaningful ... ok
+test genpass::tests::exclude_ambiguous_removes_lookalikes ... ok
+test genpass::tests::generated_password_uses_only_alphabet ... ok
+test genpass::tests::two_symbol_alphabet_produces_both_symbols ... ok
+test genpass::tests::zero_length_is_rejected ... ok
+test genpass::tests::public_generate_reaches_every_symbol_for_power_of_two_plus_one_sizes ... ok
+test genpass::tests::every_index_is_reachable_for_alphabet_sizes_2_to_256 ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.78s
+
+     Running tests/adversarial.rs (target/debug/deps/adversarial-77a4246e00340acc)
+
+running 2 tests
+test default_policy_header_mutations ... ignored, slower: header mutation sweep with default KDF ceilings, not test ceilings
+test bounded_header_mutations_and_default_policy_resource_refusals ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 12.43s
+
+     Running tests/cli.rs (target/debug/deps/cli-bd1773c85e786514)
+
+running 33 tests
+test cli_append_mode_validation ... ok
+test cli_decoy_dry_run_then_write ... ok
+test cli_append_round_trips_and_lists ... ok
+test cli_decrypts_a_container_from_a_fifo ... ok
+test cli_genpass_length_and_entropy_report ... ok
+test cli_has_no_password_argument ... ok
+test cli_hash_known_answer ... ok
+test cli_help_states_the_exit_code_contract_and_the_stream_caveat ... ok
+test cli_decrypts_a_container_from_a_pipe ... ok
+test cli_info_reports_a_healthy_container ... ok
+test cli_encrypt_then_decrypt_roundtrip ... ok
+test cli_merge_missing_part_fails_with_no_output ... ok
+test cli_info_survives_and_flags_a_crafted_header ... ok
+test cli_randbytes_base64_length_and_padding ... ok
+test cli_merge_tampered_part_fails_naming_the_part ... ok
+test cli_randbytes_defaults_to_stdout ... ok
+test cli_randbytes_count_writes_indexed_files ... ok
+test cli_allow_kdf_cost_opts_out_and_then_fails_authentication ... ok
+test cli_randbytes_enforces_the_caps ... ok
+test cli_randbytes_hex_length_charset_and_two_runs_differ ... ok
+test cli_piped_input_still_refuses_a_wrong_password_a_tamper_and_a_hostile_cost ... ok
+test cli_randbytes_raw_file_writes_atomically_and_refuses_to_clobber ... ok
+test cli_refuses_an_output_the_destination_cannot_hold ... ok
+test cli_refuses_over_policy_kdf_cost_and_names_the_override ... ok
+test cli_refuses_over_policy_memory_cost ... ok
+test cli_refuses_to_overwrite_without_force ... ok
+test cli_split_floor_and_overwrite_guard ... ok
+test cli_split_then_merge_round_trips ... ok
+test cli_work_budget_bounds_what_max_kdf_memory_alone_cannot_raise ... ok
+test cli_wrong_password_exits_2_and_writes_nothing ... ok
+test cli_xchacha_roundtrip_and_info ... ok
+test cli_sigterm_removes_the_fallback_temp_directory ... ok
+test cli_sigkill_mid_stream_leaves_no_directory_entry ... ok
+
+test result: ok. 33 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 20.10s
+
+     Running tests/shred.rs (target/debug/deps/shred-51efa667107047c8)
+
+running 4 tests
+test dry_run_overrides_yes_and_json_does_not_leak_contents ... ok
+test without_yes_is_refused_not_implicitly_confirmed ... ok
+test required_root_and_media_help ... ok
+test yes_performs_single_pass_verified_deletion ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_core-047150f41887c71e)
+
+running 16 tests
+test algorithm::tests::cipher_wire_values_are_stable ... ok
+test algorithm::tests::nonce_and_tag_lengths ... ok
+test format::tests::rejects_bad_chunk_size ... ok
+test format::tests::rejects_bad_magic ... ok
+test format::tests::rejects_truncated ... ok
+test format::tests::rejects_unknown_cipher_and_kdf ... ok
+test format::tests::roundtrip_aes ... ok
+test format::tests::roundtrip_xchacha ... ok
+test format::tests::rejects_nonce_len_mismatch ... ok
+test format::tests::size_formula_never_panics_nor_wraps_on_a_hostile_length ... ok
+test policy::tests::default_policy_accepts_the_tool_defaults ... ok
+test policy::tests::messages_name_the_value_and_the_limit ... ok
+test policy::tests::total_work_budget_catches_values_the_individual_limits_allow ... ok
+test policy::tests::default_policy_rejects_hostile_values ... ok
+test policy::tests::unlimited_policy_accepts_anything_and_reports_itself ... ok
+test format::tests::rejects_version_bump ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_crypto-a270ce6ca51f9288)
+
+running 5 tests
+test aead::tests::nonce_counter_is_big_endian_in_last_8_bytes ... ok
+test aead::tests::seal_open_roundtrip_both_ciphers ... ok
+test kdf::tests::deterministic_for_same_inputs ... ok
+test kdf::tests::salt_changes_key ... ok
+test aead::tests::nonce_counter_differs_for_every_counter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/kat.rs (target/debug/deps/kat-7ef06c25b5adbcf6)
+
+running 4 tests
+test aes256gcm_kat_against_nist_cavp ... ok
+test xchacha20poly1305_kat_against_draft_vector ... ok
+test argon2id_kat_is_sensitive_to_parameters ... ok
+test argon2id_kat_against_rfc9106 ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_files-876e8d962f34d277)
+
+running 40 tests
+test append::tests::sanitize_name_keeps_one_component ... ok
+test container::tests::free_space_guard_boundary_is_exact_on_a_zero_free_filesystem ... ok
+test append::tests::trailer_round_trips_and_detects_tampering ... ok
+test container::tests::free_space_guard_refuses_what_cannot_fit ... ok
+test container::tests::unknown_free_space_skips_the_guard ... ok
+test decoy::tests::limits_are_enforced ... ok
+test decoy::tests::names_and_sizes_come_from_entropy ... ok
+test decoy::tests::write_requires_confirmation_and_never_overwrites ... ok
+test info::tests::hostile_kdf_costs_are_reported_without_deriving_a_key ... ok
+test info::tests::honest_header_is_consistent ... ok
+test info::tests::plaintext_len_just_above_the_file_size_is_reported_as_not_fitting ... ok
+test info::tests::hostile_plaintext_len_neither_panics_nor_wraps ... ok
+test randbytes::tests::base64_matches_the_rfc4648_examples ... ok
+test randbytes::tests::caps_are_enforced ... ok
+test randbytes::tests::encoded_lengths_are_exact ... ok
+test randbytes::tests::generated_bytes_vary_within_one_call ... ok
+test randbytes::tests::generated_outputs_have_the_expected_length ... ok
+test randbytes::tests::hex_is_the_lowercase_digest_of_the_bytes ... ok
+test randbytes::tests::two_runs_differ ... ok
+test randbytes::tests::indexed_output_names_by_count ... ok
+test shred::platform::tests::actual_mount_boundary_is_refused_without_opening_contents ... ok
+test shred::platform::tests::network_fuse_unknown_and_cow_policy ... ok
+test shred::tests::json_escapes_controls ... ok
+test randbytes::tests::byte_distribution_is_not_obviously_skewed ... ok
+test shred::tests::verification_reports_mismatch_and_short_read ... ok
+test split::tests::empty_manifest_geometry_is_valid ... ok
+test split::tests::escape_round_trips_awkward_names ... ok
+test split::tests::manifest_render_parse_round_trips ... ok
+test split::tests::tampered_geometry_is_rejected ... ok
+test randbytes::tests::write_atomic_honours_the_clobber_guard ... ok
+test tempout::tests::a_denied_linkat_falls_back_to_a_staged_copy_of_authenticated_bytes ... ok
+test tempout::tests::anonymous_temp_has_no_directory_entry_until_commit ... ok
+test tempout::tests::anonymous_commit_over_an_existing_target_uses_a_staged_rename ... ok
+test tempout::tests::committing_over_an_existing_target_replaces_it ... ok
+test randbytes::tests::write_atomic_leaves_no_temp_on_success_or_failure ... ok
+test tempout::tests::every_route_failing_reports_both_causes ... ok
+test tempout::tests::dropped_anonymous_temp_leaves_no_entry ... ok
+test tempout::tests::forced_named_fallback_cleans_up_and_reports_events ... ok
+test tempout::tests::stale_dead_pid_directories_are_swept ... ok
+test shred::tests::one_random_pass_replaces_plaintext_in_this_file_only ... ok
+
+test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/adversarial.rs (target/debug/deps/adversarial-650bc41611b08ac4)
+
+running 9 tests
+test arbitrary_header_bytes_do_not_panic ... ok
+test final_tag_failure_does_not_publish_but_raw_writer_exposes_plaintext ... ok
+test legacy_boundary_is_only_a_nonpanicking_stub ... ok
+test parsed_cost_refusal_costs_the_same_order_as_a_header_parse ... ok
+test arbitrary_unauthenticated_bytes_leave_destination_unchanged ... ok
+test structured_headers_preserve_invariants_and_size_arithmetic ... ok
+test reader_io_faults_at_sampled_positions_leave_no_output ... ok
+test every_small_truncation_and_sampled_multichunk_truncations_leave_no_output ... ok
+test arbitrary_plaintext_roundtrips_both_ciphers_and_chunk_boundaries ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 10.61s
+
+     Running tests/append.rs (target/debug/deps/append-a4a6e533d1a17924)
+
+running 14 tests
+test a_plain_file_without_records_is_not_a_chain ... ok
+test a_corrupted_trailer_metadata_block_is_not_mistaken_for_a_record ... ok
+test cancellation_leaves_the_target_untouched ... ok
+test empty_payloads_and_a_new_target_are_supported ... ok
+test append_round_trips_and_extracts_every_part ... ok
+test read_only_targets_hard_links_and_directories_are_refused ... ok
+test extraction_refuses_to_overwrite_unless_forced ... ok
+test appending_to_a_file_that_already_has_records_extends_the_chain ... ok
+test tampered_payload_is_detected_and_extraction_refuses_with_no_output ... ok
+test truncating_every_trailer_is_reported_as_a_plain_file_not_as_intact_records ... ok
+test target_permissions_are_preserved_across_an_append ... ok
+test truncated_chain_is_reported_and_refused_without_writing ... ok
+test unicode_and_space_names_round_trip ... ok
+test any_trailer_byte_flip_is_caught_at_every_offset ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.85s
+
+     Running tests/decoy.rs (target/debug/deps/decoy-12d33ce2cec9d5fb)
+
+running 9 tests
+test a_hostile_manifest_cannot_delete_outside_its_directory ... ok
+test a_manifest_inside_the_decoy_directory_is_disclosed ... ok
+test limits_and_invalid_roots_are_refused ... ok
+test planning_and_dry_run_write_nothing ... ok
+test an_existing_manifest_is_refused_unless_replacing_is_explicit ... ok
+test generated_files_are_never_overwritten ... ok
+test unicode_roots_work_and_removal_deletes_exactly_the_set ... ok
+test filler_contains_none_of_the_seed_material ... ok
+test written_set_matches_the_manifest_exactly ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+     Running tests/hash_kat.rs (target/debug/deps/hash_kat-204de1a6b8d758b7)
+
+running 2 tests
+test sha256_and_sha512_known_answers ... ok
+test blake3_official_vectors_32_byte_prefix ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/kdf_policy.rs (target/debug/deps/kdf_policy-c3ba603394327084)
+
+running 8 tests
+test hostile_t_cost_is_refused_before_the_kdf ... ok
+test hostile_m_cost_is_refused_before_any_allocation ... ok
+test declared_output_beyond_the_destination_free_space_is_refused ... ok
+test size_mismatch_is_refused_before_the_kdf ... ok
+test tool_default_parameters_are_accepted_and_round_trip ... ignored, slow: derives with the production Argon2id cost; run with --ignored
+test plaintext_len_just_above_the_file_size_is_refused ... ok
+test plaintext_len_that_cannot_fit_is_refused_before_the_kdf ... ok
+test allow_kdf_cost_lifts_the_ceiling_for_a_trusted_file ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.34s
+
+     Running tests/robustness.rs (target/debug/deps/robustness-b488df18015ac27e)
+
+running 12 tests
+test format_version_bump_is_rejected ... ok
+test failed_decryption_writes_no_output_file ... ok
+test flipped_tag_byte_fails ... ok
+test interrupted_encryption_leaves_no_output_and_no_plaintext ... ok
+test interrupted_decryption_leaves_no_output_file ... ok
+test tampered_header_algorithm_id_fails ... ok
+test swapped_chunks_fail ... ok
+test trailing_data_after_final_tag_fails ... ok
+test tampered_header_kdf_params_fail ... ok
+test truncated_container_fails ... ok
+test flipped_ciphertext_byte_fails ... ok
+test wrong_password_fails_cleanly ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/roundtrip.rs (target/debug/deps/roundtrip-bfc22712725caff6)
+
+running 7 tests
+test large_file_roundtrip_8mib ... ignored, large: run with --ignored
+test empty_input_produces_header_plus_final_tag_only ... ok
+test info_reports_consistent_size ... ok
+test unicode_and_unusual_filenames_roundtrip ... ok
+test roundtrip_text_all_edge_sizes_both_ciphers ... ok
+test roundtrip_binary_all_edge_sizes_both_ciphers ... ok
+test nonce_and_salt_unique_across_many_encryptions ... ok
+
+test result: ok. 6 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 1.44s
+
+     Running tests/shred.rs (target/debug/deps/shred-3935e1f4ec6d95fe)
+
+running 15 tests
+test confirmation_is_required_by_library ... ok
+test hard_link_refused_in_normal_and_overwrite_modes ... ok
+test dry_run_preserves_content_names_and_metadata_even_with_yes ... ok
+test log_failure_prevents_destructive_action ... ok
+test locked_file_reports_cleanly ... ok
+test deny_list_root_boundary_and_custom_denies ... ok
+test overlapping_selections_and_bad_options_never_start ... ok
+test no_link_is_followed_outside_selected_tree_canary_survives ... ok
+test parent_symlink_swap_after_preflight_cannot_reach_outside_canary ... ok
+test permission_denied_reports_error_without_unlink ... ok
+test special_fifo_refused_without_blocking_or_deleting_siblings ... ok
+test symlink_and_canonical_parent_alias_refused ... ok
+test batch_of_seven_files_normal_deletion_and_independent_failure ... ok
+test recursive_clean_tree_and_directory_opt_in ... ok
+test overwrite_verify_truncate_logs_actual_progress ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/split.rs (target/debug/deps/split-cd32c3b2d54b0f54)
+
+running 14 tests
+test empty_split_writes_a_manifest_and_no_parts ... ok
+test duplicate_part_fails_and_writes_no_output ... ok
+test extra_part_fails_and_writes_no_output ... ok
+test manifest_tampering_is_caught ... ok
+test part_size_floor_is_enforced ... ok
+test merge_refuses_to_overwrite_without_force ... ok
+test missing_part_fails_and_writes_no_output ... ok
+test reordered_parts_fail_and_write_no_output ... ok
+test split_refuses_to_overwrite_without_force ... ok
+test tampered_part_fails_and_writes_no_output ... ok
+test whole_file_hash_matches_an_independent_sha256 ... ok
+test unicode_and_awkward_names_round_trip ... ok
+test cancellation_aborts_with_no_output ... ok
+test round_trips_empty_one_byte_boundary_and_many_parts ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.38s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_gui-f45193b1e9f8ea1e)
+
+running 25 tests
+test genpass::tests::charset_labels_are_unique ... ok
+test genpass::tests::entropy_of_alnum20_is_about_119_bits ... ok
+test genpass::tests::exclude_ambiguous_removes_lookalikes ... ok
+test genpass::tests::strength_bands_are_monotonic ... ok
+test genpass::tests::two_symbol_alphabet_produces_both_symbols ... ok
+test genpass::tests::zero_length_is_rejected ... ok
+test logic::tests::cancel_reader_counts_bytes_and_stops_on_cancel ... ok
+test logic::tests::cancelled_append_leaves_the_target_untouched ... ok
+test logic::tests::cancel_leaves_no_output ... ok
+test logic::tests::cancelled_outcome_is_recorded_as_cancelled ... ok
+test logic::tests::append_verify_and_extract_through_the_worker_bodies ... ok
+test logic::tests::empty_password_is_refused_like_the_cli ... ok
+test logic::tests::decoy_write_refuses_without_the_confirmation_box ... ok
+test logic::tests::hash_matches_the_core_and_reports_a_digest ... ok
+test logic::tests::parse_part_size_understands_binary_suffixes ... ok
+test logic::tests::progress_fraction_is_none_until_a_total_is_known ... ok
+test logic::tests::randbytes_writes_the_encoded_length_and_refuses_to_clobber ... ok
+test logic::tests::recent_ops_are_newest_first_bounded_and_secret_free ... ok
+test logic::tests::encrypt_then_decrypt_round_trips_through_the_worker_bodies ... ok
+test logic::tests::split_then_merge_round_trips_through_the_worker_bodies ... ok
+test logic::tests::theme_resolution_and_fallback ... ok
+test logic::tests::wrong_password_reports_the_real_error_and_writes_nothing ... ok
+test logic::tests::system_theme_detection_never_panics_and_describes_itself ... ok
+test logic::tests::cancelled_merge_leaves_no_output ... ok
+test genpass::tests::every_index_is_reachable_for_alphabet_sizes_2_to_256 ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.66s
+
+     Running unittests src/main.rs (target/debug/deps/omziff_gui-f6c9eee57df467e5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_legacy-1bc3d2fbf902dd84)
+
+running 1 test
+test tests::legacy_read_is_unsupported_and_says_so ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_crypto
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_files
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_gui
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_legacy
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+EXIT_CODE=0
+
+$ cargo test --workspace -- --ignored --test-threads=1
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.03s
+     Running unittests src/main.rs (target/debug/deps/omziff-b54311f15ec0b459)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+     Running tests/adversarial.rs (target/debug/deps/adversarial-77a4246e00340acc)
+
+running 1 test
+test default_policy_header_mutations ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 31.12s
+
+     Running tests/cli.rs (target/debug/deps/cli-bd1773c85e786514)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 33 filtered out; finished in 0.00s
+
+     Running tests/shred.rs (target/debug/deps/shred-51efa667107047c8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_core-047150f41887c71e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 16 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_crypto-a270ce6ca51f9288)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+     Running tests/kat.rs (target/debug/deps/kat-7ef06c25b5adbcf6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_files-876e8d962f34d277)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 40 filtered out; finished in 0.00s
+
+     Running tests/adversarial.rs (target/debug/deps/adversarial-650bc41611b08ac4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/append.rs (target/debug/deps/append-a4a6e533d1a17924)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running tests/decoy.rs (target/debug/deps/decoy-12d33ce2cec9d5fb)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+
+     Running tests/hash_kat.rs (target/debug/deps/hash_kat-204de1a6b8d758b7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+     Running tests/kdf_policy.rs (target/debug/deps/kdf_policy-c3ba603394327084)
+
+running 1 test
+test tool_default_parameters_are_accepted_and_round_trip ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 17.55s
+
+     Running tests/robustness.rs (target/debug/deps/robustness-b488df18015ac27e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 12 filtered out; finished in 0.00s
+
+     Running tests/roundtrip.rs (target/debug/deps/roundtrip-bfc22712725caff6)
+
+running 1 test
+test large_file_roundtrip_8mib ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 28.20s
+
+     Running tests/shred.rs (target/debug/deps/shred-3935e1f4ec6d95fe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.00s
+
+     Running tests/split.rs (target/debug/deps/split-cd32c3b2d54b0f54)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 14 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_gui-f45193b1e9f8ea1e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 25 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/omziff_gui-f6c9eee57df467e5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/omziff_legacy-1bc3d2fbf902dd84)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.00s
+
+   Doc-tests omziff_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_crypto
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_files
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_gui
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests omziff_legacy
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+EXIT_CODE=0
+
+$ cargo fmt --all -- --check
+
+EXIT_CODE=0
+
+$ cargo clippy --workspace --all-targets -- -D warnings
+   Compiling unicode-ident v1.0.27
+    Checking cfg-if v1.0.5
+    Checking libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling syn v3.0.9
+   Compiling syn v2.0.119
+    Checking bitflags v2.13.2
+    Checking once_cell v1.21.4
+    Checking linux-raw-sys v0.12.1
+    Checking rand_core v0.10.1
+    Checking log v0.4.35
+    Checking getrandom v0.4.3
+    Checking typenum v1.20.1
+    Checking hybrid-array v0.4.15
+    Checking rustix v1.1.6
+    Checking crypto-common v0.2.2
+    Checking fastrand v2.5.0
+    Checking cmov v0.5.4
+    Checking ctutils v0.4.8
+    Checking smallvec v1.16.4
+   Compiling serde_derive v1.0.229
+    Checking pin-project-lite v0.2.17
+    Checking block-buffer v0.12.1
+    Checking hex v0.4.3
+   Compiling zeroize_derive v1.5.0
+   Compiling serde_core v1.0.229
+    Checking zeroize v1.9.1
+    Checking inout v0.2.5
+   Compiling thiserror-impl v2.0.21
+    Checking libloading v0.8.9
+    Checking thiserror v2.0.21
+    Checking slab v0.4.12
+   Compiling winnow v1.0.4
+   Compiling serde v1.0.229
+    Checking cipher v0.5.2
+    Checking universal-hash v0.6.1
+    Checking cpufeatures v0.3.1
+    Checking arrayvec v0.7.8
+   Compiling toml_parser v1.1.5+spec-1.1.0
+    Checking dlib v0.5.3
+    Checking polling v3.11.0
+    Checking const-oid v0.10.2
+    Checking cpubits v0.1.1
+    Checking digest v0.11.3
+   Compiling toml_edit v0.25.18+spec-1.1.0
+   Compiling enumflags2_derive v0.7.12
+    Checking base64ct v1.8.3
+    Checking phc v0.6.1
+   Compiling proc-macro-crate v3.5.0
+    Checking wayland-sys v0.31.11
+    Checking polyval v0.7.3
+   Compiling zvariant_utils v4.2.0
+    Checking aead v0.6.1
+    Checking parking v2.2.1
+    Checking ghash v0.6.0
+    Checking password-hash v0.6.1
+    Checking blake2 v0.11.0
+    Checking aes v0.9.4
+    Checking poly1305 v0.9.1
+    Checking chacha20 v0.10.2
+    Checking ctr v0.10.1
+   Compiling zvariant_derive v5.15.1
+    Checking scoped-tls v1.0.1
+    Checking futures-core v0.3.34
+    Checking downcast-rs v1.2.1
+    Checking wayland-backend v0.3.17
+    Checking aes-gcm v0.11.1
+    Checking chacha20poly1305 v0.11.0
+    Checking argon2 v0.6.0
+    Checking omziff-core v0.1.0 (<repo>/crates/omziff-core)
+   Compiling synstructure v0.14.0
+   Compiling wayland-scanner v0.31.11
+    Checking wayland-client v0.31.15
+    Checking crossbeam-utils v0.8.23
+   Compiling zerofrom-derive v0.1.8
+    Checking omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+    Checking tracing-core v0.1.36
+   Compiling tracing-attributes v0.1.31
+    Checking futures-io v0.3.34
+    Checking constant_time_eq v0.4.2
+    Checking blake3 v1.8.7
+    Checking tracing v0.1.44
+    Checking zerofrom v0.1.8
+    Checking concurrent-queue v2.5.0
+    Checking anyhow v1.0.104
+   Compiling yoke-derive v0.8.4
+    Checking event-listener v5.4.2
+   Compiling enumflags2 v0.7.12
+    Checking sha2 v0.11.1
+   Compiling zcheapstr v1.2.0
+    Checking tempfile v3.27.0
+   Compiling bytemuck_derive v1.12.1
+    Checking stable_deref_trait v1.2.1
+   Compiling endi v1.1.1
+   Compiling zvariant v5.15.1
+    Checking bytemuck v1.25.2
+    Checking yoke v0.8.4
+    Checking event-listener-strategy v0.5.4
+    Checking futures-lite v2.6.1
+   Compiling zbus_names v4.3.5
+    Checking omziff-files v0.1.0 (<repo>/crates/omziff-files)
+   Compiling zerovec-derive v0.11.7
+    Checking zerovec v0.11.9
+    Checking wayland-protocols v0.32.12
+   Compiling displaydoc v0.2.7
+    Checking errno v0.3.14
+    Checking async-task v4.7.1
+    Checking signal-hook-registry v1.4.8
+    Checking async-io v2.6.0
+    Checking async-channel v2.5.0
+   Compiling thiserror-impl v1.0.69
+    Checking atomic-waker v1.1.2
+   Compiling winnow v0.7.15
+    Checking piper v0.2.5
+    Checking thiserror v1.0.69
+    Checking async-signal v0.2.14
+   Compiling zbus_xml v5.2.1
+   Compiling zvariant_utils v3.3.0
+    Checking async-lock v3.5.0
+    Checking ttf-parser v0.25.1
+    Checking async-process v2.5.0
+   Compiling zbus_macros v5.13.2
+    Checking owned_ttf_parser v0.25.1
+   Compiling zbus-lockstep v0.5.2
+    Checking blocking v1.7.0
+    Checking async-executor v1.14.1
+    Checking tinystr v0.8.5
+    Checking async-broadcast v0.7.2
+    Checking uuid v1.26.1
+    Checking ordered-stream v0.2.0
+   Compiling async-trait v0.1.92
+   Compiling serde_repr v0.1.21
+    Checking ab_glyph_rasterizer v0.1.10
+    Checking linux-raw-sys v0.4.15
+    Checking xcursor v0.3.11
+    Checking writeable v0.6.4
+    Checking cursor-icon v1.2.0
+    Checking xkeysym v0.2.1
+    Checking litemap v0.8.3
+    Checking icu_locale_core v2.1.1
+    Checking zbus v5.13.2
+    Checking wayland-csd-frame v0.3.0
+    Checking wayland-cursor v0.31.14
+    Checking rustix v0.38.44
+    Checking ab_glyph v0.2.32
+   Compiling zbus-lockstep-macros v0.5.2
+    Checking zerocopy v0.8.63
+    Checking getrandom v0.3.4
+    Checking wayland-protocols-wlr v0.3.12
+    Checking zerotrie v0.2.5
+    Checking potential_utf v0.1.6
+    Checking memmap2 v0.9.12
+    Checking getrandom v0.2.17
+    Checking percent-encoding v2.3.2
+    Checking static_assertions v1.1.0
+    Checking simd-adler32 v0.3.10
+    Checking atspi-common v0.9.0
+    Checking ahash v0.8.12
+    Checking rand_core v0.6.4
+    Checking icu_collections v2.1.1
+    Checking icu_provider v2.1.1
+    Checking calloop v0.13.0
+    Checking arrayref v0.3.9
+    Checking accesskit v0.19.0
+    Checking strict-num v0.1.1
+    Checking scopeguard v1.2.0
+    Checking adler2 v2.0.1
+    Checking lock_api v0.4.14
+    Checking tiny-skia-path v0.11.4
+    Checking calloop-wayland-source v0.3.0
+    Checking x11-dl v2.21.0
+    Checking rand v0.8.8
+    Checking icu_properties_data v2.1.2
+    Checking parking_lot_core v0.9.12
+    Checking icu_normalizer_data v2.1.1
+    Checking gethostname v1.1.0
+    Checking x11rb-protocol v0.13.2
+    Checking foldhash v0.1.5
+    Checking as-raw-xcb-connection v1.0.1
+    Checking hashbrown v0.15.5
+    Checking icu_normalizer v2.1.1
+    Checking parking_lot v0.12.5
+    Checking icu_properties v2.1.2
+    Checking quickcheck v1.0.3
+    Checking tiny-skia v0.11.4
+    Checking smithay-client-toolkit v0.19.2
+    Checking crc32fast v1.5.4
+    Checking miniz_oxide v0.9.1
+    Checking atspi-proxies v0.9.0
+    Checking x11rb v0.13.2
+    Checking emath v0.32.3
+    Checking utf_types v1.0.0
+    Checking raw-window-handle v0.6.2
+    Checking utf8_iter v1.1.0
+    Checking ecolor v0.32.3
+    Checking atspi-connection v0.9.0
+    Checking flate2 v1.1.10
+    Checking sctk-adwaita v0.10.1
+    Checking idna_adapter v1.2.1
+    Checking num-traits v0.2.19
+    Checking accesskit_consumer v0.28.0
+    Checking miniz_oxide v0.8.9
+    Checking fdeflate v0.3.7
+    Checking xkbcommon-dl v0.4.2
+    Checking wayland-protocols-plasma v0.3.12
+    Checking calloop v0.14.4
+   Compiling futures-macro v0.3.34
+    Checking pxfm v0.1.30
+    Checking utf8parse v0.2.2
+    Checking dpi v0.1.2
+    Checking epaint_default_fonts v0.32.3
+    Checking nohash-hasher v0.2.0
+    Checking profiling v1.0.18
+    Checking smol_str v0.2.2
+    Checking futures-task v0.3.34
+    Checking futures-util v0.3.34
+    Checking moxcms v0.7.11
+    Checking winit v0.30.13
+    Checking epaint v0.32.3
+    Checking anstyle-parse v1.0.0
+    Checking calloop-wayland-source v0.4.1
+    Checking png v0.18.1
+    Checking accesskit_atspi_common v0.12.0
+    Checking idna v1.1.0
+    Checking atspi v0.25.0
+    Checking form_urlencoded v1.2.2
+    Checking wayland-protocols-misc v0.3.12
+    Checking wayland-protocols-experimental v20250721.0.1
+    Checking is_terminal_polyfill v1.70.2
+    Checking byteorder-lite v0.1.0
+    Checking colorchoice v1.0.5
+    Checking unicode-segmentation v1.13.3
+    Checking anstyle-query v1.1.5
+    Checking anstyle v1.0.14
+    Checking egui v0.32.3
+    Checking anstream v1.0.0
+    Checking image v0.25.9
+    Checking smithay-client-toolkit v0.20.0
+    Checking url v2.5.8
+    Checking accesskit_unix v0.15.0
+    Checking glutin_egl_sys v0.7.1
+    Checking glutin_glx_sys v0.6.1
+    Checking strsim v0.11.1
+    Checking clap_lex v1.1.1
+   Compiling clap_derive v4.6.7
+    Checking accesskit_winit v0.27.0
+    Checking clap_builder v4.6.7
+    Checking glutin v0.32.3
+    Checking webbrowser v1.2.6
+    Checking memoffset v0.9.1
+    Checking smithay-clipboard v0.7.3
+    Checking arboard v3.7.0
+    Checking rtoolbox v0.0.6
+    Checking glow v0.16.0
+    Checking web-time v1.1.0
+    Checking egui-winit v0.32.3
+    Checking rpassword v7.5.4
+    Checking clap v4.6.7
+    Checking glutin-winit v0.5.0
+    Checking subtle v2.6.1
+    Checking omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    Checking egui_glow v0.32.3
+    Checking eframe v0.32.3
+    Checking omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4m 59s
+
+EXIT_CODE=0
+
+$ cargo build --locked --release -p omziff-cli
+   Compiling omziff-files v0.1.0 (<repo>/crates/omziff-files)
+   Compiling omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    Finished `release` profile [optimized] target(s) in 29.16s
+
+EXIT_CODE=0
+
+$ bash scripts/cli_acceptance.sh
+# omziff CLI acceptance — binary: <repo>/target/debug/omziff
+# workdir: <repo>/target/wo26-tmp/omziff-accept.55wCHE
+
+PASS  1 encrypt: exit 0, container 300191 bytes (plaintext 300031 + 64B header + 5x16B chunk tags + 16B final tag)
+PASS  2 canary: plaintext marker absent from the container
+PASS  3 round-trip: decrypt exit 0, plaintext byte-identical (sha256 9fdb79ade04ee116…)
+PASS  4 wrong password: exit 2, no plaintext file produced
+PASS  5 tampered ciphertext byte: exit 2, no plaintext file produced
+PASS  6 truncation: rejected (missing-tag exit 1, mid-chunk exit 1), no plaintext file
+PASS  7 info: header fields printed with no password
+PASS  8 distinct containers: two encryptions of the same file differ (fresh salt + nonce)
+PASS  9 temp hygiene: no leftover temp or partial files in the work directory
+PASS  10 killed decrypt: SIGKILL mid-stream (4001072-byte container, child alive at kill) left the destination directory empty
+PASS  11 pipe input: /dev/stdin decrypts round-trip and the stream caveat is stated
+PASS  12 fifo input: a container read from a FIFO decrypts round-trip
+
+SHRED ACCEPTANCE PASS: 7-file dry-run, JSON schema/escaping, metadata preserved, confirmation refused, outside-link canary intact; no destructive CLI calls
+PASS  13 deletion safety: non-destructive acceptance checks
+PASS  14 split/merge: 74 parts round-trip byte-exact; a tampered part fails naming the part with no output
+PASS  15 append: 2 records listed+verified, original and record extract byte-exact; a tampered payload fails --list with no output; a truncated chain is refused with the target unchanged
+PASS  16 decoy: dry run wrote nothing; --yes wrote 4 fillers + manifest; a re-run refused and added nothing; no seed material in the filler; --remove deleted exactly the set
+checks: 16 passed, 0 failed
+ACCEPTANCE PASS
+
+EXIT_CODE=0
+
+$ target/debug/omziff encrypt <repo>/target/wo26-tmp/interop-61i73x07/plain.bin --cipher aes256gcm --chunk-size 65536 --password-file <repo>/target/wo26-tmp/interop-61i73x07/fixture-password.txt -o <repo>/target/wo26-tmp/interop-61i73x07/aes256gcm.omziff
+Encrypted <repo>/target/wo26-tmp/interop-61i73x07/plain.bin -> <repo>/target/wo26-tmp/interop-61i73x07/aes256gcm.omziff
+  cipher: AES-256-GCM | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 300000 bytes
+
+EXIT_CODE=0
+
+$ env -u PYTHONPATH .venv/bin/python scripts/interop_check_python.py <repo>/target/wo26-tmp/interop-61i73x07/aes256gcm.omziff <repo>/target/wo26-tmp/interop-61i73x07/plain.bin <repo>/target/wo26-tmp/interop-61i73x07/fixture-password.txt
+container: v1 cipher_id=1 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=12 chunk=65536 plaintext_len=300000 header_len=64
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: AES-256-GCM (OpenSSL AESGCM)
+chunks decrypted: 5
+bytes consumed: 300160 of 300160 -> exact
+plaintext match: True (300000 bytes)
+
+VERDICT: INTEROP PASS
+
+EXIT_CODE=0
+
+$ target/debug/omziff encrypt <repo>/target/wo26-tmp/interop-61i73x07/plain.bin --cipher xchacha20poly1305 --chunk-size 65536 --password-file <repo>/target/wo26-tmp/interop-61i73x07/fixture-password.txt -o <repo>/target/wo26-tmp/interop-61i73x07/xchacha20poly1305.omziff
+Encrypted <repo>/target/wo26-tmp/interop-61i73x07/plain.bin -> <repo>/target/wo26-tmp/interop-61i73x07/xchacha20poly1305.omziff
+  cipher: XChaCha20-Poly1305 | kdf: Argon2id (m=65536 KiB, t=3, p=4) | chunk: 65536 bytes | plaintext: 300000 bytes
+
+EXIT_CODE=0
+
+$ env -u PYTHONPATH .venv/bin/python scripts/interop_check_python.py <repo>/target/wo26-tmp/interop-61i73x07/xchacha20poly1305.omziff <repo>/target/wo26-tmp/interop-61i73x07/plain.bin <repo>/target/wo26-tmp/interop-61i73x07/fixture-password.txt
+container: v1 cipher_id=2 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=24 chunk=65536 plaintext_len=300000 header_len=76
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: XChaCha20-Poly1305 (HChaCha20 inline, AEAD = OpenSSL ChaCha20Poly1305)
+chunks decrypted: 5
+bytes consumed: 300172 of 300172 -> exact
+plaintext match: True (300000 bytes)
+
+VERDICT: INTEROP PASS
+
+EXIT_CODE=0
+
+$ cargo audit --db <repo>/target/wo23-advisory-db --no-fetch --file Cargo.lock --color never
+      Loaded 1403 security advisories (from <repo>/target/wo23-advisory-db)
+    Scanning Cargo.lock for vulnerabilities (460 crate dependencies)
+Crate:     paste
+Version:   1.0.15
+Warning:   unmaintained
+Title:     paste - no longer maintained
+Date:      2024-10-07
+ID:        RUSTSEC-2024-0436
+URL:       https://rustsec.org/advisories/RUSTSEC-2024-0436
+
+Crate:     ttf-parser
+Version:   0.25.1
+Warning:   unmaintained
+Title:     `ttf-parser` is unmaintained
+Date:      2026-06-28
+ID:        RUSTSEC-2026-0192
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0192
+
+Crate:     zbus_names
+Version:   4.3.5
+Warning:   unmaintained
+Title:     `zbus_names` is unmaintained
+Date:      2026-10-16
+ID:        RUSTSEC-2026-0371
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0371
+
+Crate:     zvariant
+Version:   5.15.1
+Warning:   unmaintained
+Title:     `zvariant` is unmaintained
+Date:      2026-10-16
+ID:        RUSTSEC-2026-0370
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0370
+
+Crate:     zvariant_derive
+Version:   5.15.1
+Warning:   unmaintained
+Title:     `zvariant_derive` is unmaintained
+Date:      2026-10-16
+ID:        RUSTSEC-2026-0372
+URL:       https://rustsec.org/advisories/RUSTSEC-2026-0372
+
+warning: 5 allowed warnings found
+
+EXIT_CODE=0
+
+$ env -u PYTHONPATH .venv/bin/python scripts/check_committed_shots.py
+PASS dark_decrypt.png: theme=dark modal=(27, 27, 27) frac=0.922 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_decrypt_error.png: theme=dark modal=(27, 27, 27) frac=0.921 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_encrypt.png: theme=dark modal=(27, 27, 27) frac=0.925 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_genpass.png: theme=dark modal=(27, 27, 27) frac=0.925 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_hash_progress.png: theme=dark modal=(27, 27, 27) frac=0.917 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_settings.png: theme=dark modal=(27, 27, 27) frac=0.922 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_shredder.png: theme=dark modal=(27, 27, 27) frac=0.898 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_splitmerge.png: theme=dark modal=(27, 27, 27) frac=0.918 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS dark_utilities.png: theme=dark modal=(27, 27, 27) frac=0.906 bottom-right=(27, 27, 27) (want (27, 27, 27)) 1920x1080
+PASS light_decrypt_error.png: theme=light modal=(248, 248, 248) frac=0.909 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_encrypt.png: theme=light modal=(248, 248, 248) frac=0.913 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_genpass.png: theme=light modal=(248, 248, 248) frac=0.914 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_hash_progress.png: theme=light modal=(248, 248, 248) frac=0.906 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_settings.png: theme=light modal=(248, 248, 248) frac=0.910 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_settings_recent.png: theme=light modal=(248, 248, 248) frac=0.909 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_splitmerge.png: theme=light modal=(248, 248, 248) frac=0.906 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+PASS light_utilities.png: theme=light modal=(248, 248, 248) frac=0.894 bottom-right=(248, 248, 248) (want (248, 248, 248)) 1920x1080
+
+EXIT_CODE=0
+
+$ env -u PYTHONPATH .venv/bin/python scripts/pe_signature_check.py <repo>/dist/omziff-cli-x86_64-gnu.exe
+{
+  "path": "omziff-cli-x86_64-gnu.exe",
+  "size_bytes": 3397150,
+  "sha256": "2a5bd38060f4e241bd7aaa0605ac1ed2e08a9ee3e806ee160c590513758317c9",
+  "file_output": "PE32+ executable for MS Windows 5.02 (console), x86-64 (stripped to external PDB), 9 sections",
+  "pe": {
+    "machine": "0x8664",
+    "optional_header_magic": "0x20b",
+    "pe_kind": "PE32+",
+    "subsystem": 3,
+    "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+    "is_console_subsystem": true,
+    "dll_characteristics": "0x160",
+    "number_of_sections": 9,
+    "size_of_optional_header": 240,
+    "characteristics": "0x226",
+    "characteristics_IMAGE_FILE_DLL": false,
+    "timestamp": 1793823908,
+    "number_of_rva_and_sizes": 16,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 1956608,
+        "virtual_address": 4096,
+        "raw_size": 1956864,
+        "raw_pointer": 1024
+      },
+      {
+        "name": ".data",
+        "virtual_size": 3808,
+        "virtual_address": 1961984,
+        "raw_size": 4096,
+        "raw_pointer": 1957888
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 261368,
+        "virtual_address": 1966080,
+        "raw_size": 261632,
+        "raw_pointer": 1961984
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 46692,
+        "virtual_address": 2228224,
+        "raw_size": 47104,
+        "raw_pointer": 2223616
+      },
+      {
+        "name": ".xdata",
+        "virtual_size": 120932,
+        "virtual_address": 2277376,
+        "raw_size": 121344,
+        "raw_pointer": 2270720
+      },
+      {
+        "name": ".bss",
+        "virtual_size": 576,
+        "virtual_address": 2400256,
+        "raw_size": 0,
+        "raw_pointer": 0
+      },
+      {
+        "name": ".idata",
+        "virtual_size": 7700,
+        "virtual_address": 2404352,
+        "raw_size": 8192,
+        "raw_pointer": 2392064
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 16,
+        "virtual_address": 2412544,
+        "raw_size": 512,
+        "raw_pointer": 2400256
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 7704,
+        "virtual_address": 2416640,
+        "raw_size": 8192,
+        "raw_pointer": 2400768
+      }
+    ]
+  },
+  "security": {
+    "security_directory_index": 4,
+    "win_certificate_file_offset": 0,
+    "certificate_table_size": 0,
+    "embedded_authenticode_present": false,
+    "note": "Zero security directory: the image embeds NO Authenticode certificate table. This is not a statement about trustworthiness and says nothing about any external catalog/overlay signing."
+  },
+  "imports_parsed_from_bytes": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "kernel32.dll",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "ntdll.dll",
+    "USERENV.dll",
+    "WS2_32.dll"
+  ],
+  "imports_objdump_DLL_Names": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "kernel32.dll",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "ntdll.dll",
+    "USERENV.dll",
+    "WS2_32.dll"
+  ]
+}
+
+EXIT_CODE=0
+
+$ env -u PYTHONPATH .venv/bin/python scripts/pe_signature_check.py <repo>/dist/omziff-cli-x86_64-msvc.exe
+{
+  "path": "omziff-cli-x86_64-msvc.exe",
+  "size_bytes": 1624576,
+  "sha256": "56e8b59a0ef79586b21ff7aa1b88aed65c630a636217b22f24c6dd8852a9b876",
+  "file_output": "PE32+ executable for MS Windows 6.00 (console), x86-64, 6 sections",
+  "pe": {
+    "machine": "0x8664",
+    "optional_header_magic": "0x20b",
+    "pe_kind": "PE32+",
+    "subsystem": 3,
+    "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+    "is_console_subsystem": true,
+    "dll_characteristics": "0x8160",
+    "number_of_sections": 6,
+    "size_of_optional_header": 240,
+    "characteristics": "0x22",
+    "characteristics_IMAGE_FILE_DLL": false,
+    "timestamp": 1793824580,
+    "number_of_rva_and_sizes": 16,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 1276982,
+        "virtual_address": 4096,
+        "raw_size": 1277440,
+        "raw_pointer": 1024
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 294368,
+        "virtual_address": 1282048,
+        "raw_size": 294400,
+        "raw_pointer": 1278464
+      },
+      {
+        "name": ".data",
+        "virtual_size": 1288,
+        "virtual_address": 1576960,
+        "raw_size": 1024,
+        "raw_pointer": 1572864
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 45288,
+        "virtual_address": 1581056,
+        "raw_size": 45568,
+        "raw_pointer": 1573888
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 114,
+        "virtual_address": 1630208,
+        "raw_size": 512,
+        "raw_pointer": 1619456
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 4156,
+        "virtual_address": 1634304,
+        "raw_size": 4608,
+        "raw_pointer": 1619968
+      }
+    ]
+  },
+  "security": {
+    "security_directory_index": 4,
+    "win_certificate_file_offset": 0,
+    "certificate_table_size": 0,
+    "embedded_authenticode_present": false,
+    "note": "Zero security directory: the image embeds NO Authenticode certificate table. This is not a statement about trustworthiness and says nothing about any external catalog/overlay signing."
+  },
+  "imports_parsed_from_bytes": [
+    "bcryptprimitives.dll",
+    "KERNEL32.dll",
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "ntdll.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ],
+  "imports_objdump_DLL_Names": [
+    "bcryptprimitives.dll",
+    "KERNEL32.dll",
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "ntdll.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ]
+}
+
+EXIT_CODE=0
+
+$ env -u PYTHONPATH .venv/bin/python scripts/pe_signature_check.py <repo>/dist/omziff-gui-x86_64-msvc.exe
+{
+  "path": "omziff-gui-x86_64-msvc.exe",
+  "size_bytes": 6184960,
+  "sha256": "b4158df316894be536be76f7b7709e6b812bcee901415b9c0a2d719cbaa34f3a",
+  "file_output": "PE32+ executable for MS Windows 6.00 (console), x86-64, 6 sections",
+  "pe": {
+    "machine": "0x8664",
+    "optional_header_magic": "0x20b",
+    "pe_kind": "PE32+",
+    "subsystem": 3,
+    "subsystem_name": "IMAGE_SUBSYSTEM_WINDOWS_CUI (console)",
+    "is_console_subsystem": true,
+    "dll_characteristics": "0x8160",
+    "number_of_sections": 6,
+    "size_of_optional_header": 240,
+    "characteristics": "0x22",
+    "characteristics_IMAGE_FILE_DLL": false,
+    "timestamp": 1793824581,
+    "number_of_rva_and_sizes": 16,
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_size": 3563430,
+        "virtual_address": 4096,
+        "raw_size": 3563520,
+        "raw_pointer": 1024
+      },
+      {
+        "name": ".rdata",
+        "virtual_size": 2474360,
+        "virtual_address": 3567616,
+        "raw_size": 2474496,
+        "raw_pointer": 3564544
+      },
+      {
+        "name": ".data",
+        "virtual_size": 5768,
+        "virtual_address": 6045696,
+        "raw_size": 5120,
+        "raw_pointer": 6039040
+      },
+      {
+        "name": ".pdata",
+        "virtual_size": 128640,
+        "virtual_address": 6053888,
+        "raw_size": 129024,
+        "raw_pointer": 6044160
+      },
+      {
+        "name": ".tls",
+        "virtual_size": 409,
+        "virtual_address": 6184960,
+        "raw_size": 512,
+        "raw_pointer": 6173184
+      },
+      {
+        "name": ".reloc",
+        "virtual_size": 11124,
+        "virtual_address": 6189056,
+        "raw_size": 11264,
+        "raw_pointer": 6173696
+      }
+    ]
+  },
+  "security": {
+    "security_directory_index": 4,
+    "win_certificate_file_offset": 0,
+    "certificate_table_size": 0,
+    "embedded_authenticode_present": false,
+    "note": "Zero security directory: the image embeds NO Authenticode certificate table. This is not a statement about trustworthiness and says nothing about any external catalog/overlay signing."
+  },
+  "imports_parsed_from_bytes": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "user32.dll",
+    "KERNEL32.dll",
+    "GDI32.dll",
+    "ntdll.dll",
+    "ole32.dll",
+    "shell32.dll",
+    "advapi32.dll",
+    "OPENGL32.dll",
+    "uiautomationcore.dll",
+    "oleaut32.dll",
+    "imm32.dll",
+    "dwmapi.dll",
+    "uxtheme.dll",
+    "shlwapi.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ],
+  "imports_objdump_DLL_Names": [
+    "api-ms-win-core-synch-l1-2-0.dll",
+    "bcryptprimitives.dll",
+    "user32.dll",
+    "KERNEL32.dll",
+    "GDI32.dll",
+    "ntdll.dll",
+    "ole32.dll",
+    "shell32.dll",
+    "advapi32.dll",
+    "OPENGL32.dll",
+    "uiautomationcore.dll",
+    "oleaut32.dll",
+    "imm32.dll",
+    "dwmapi.dll",
+    "uxtheme.dll",
+    "shlwapi.dll",
+    "VCRUNTIME140.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll"
+  ]
+}
+
+EXIT_CODE=0
+

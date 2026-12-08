@@ -1,0 +1,4 @@
+ Downloading crates ...
+  Downloaded wit-bindgen v0.46.0
+  Downloaded wasip2 v1.0.1+wasi-0.2.4
+=== paste 1.0.15

@@ -1,0 +1,70 @@
+### OMZIFF container magic (6 bytes)
+$ grep -nF -- pub\ const\ MAGIC:\ \[u8\;\ 6\]\ =\ \*b\"OMZIFF\"\; crates/omziff-core/src/format.rs
+35:pub const MAGIC: [u8; 6] = *b"OMZIFF";
+RESULT: OK (exactly 1 match)
+
+### AAD domain separator: per-chunk
+$ grep -nF -- const\ AAD_DOMAIN_CHUNK:\ \&\[u8\]\ =\ b\"omziff/v1/chunk\"\; crates/omziff-files/src/container.rs
+33:const AAD_DOMAIN_CHUNK: &[u8] = b"omziff/v1/chunk";
+RESULT: OK (exactly 1 match)
+
+### AAD domain separator: final tag
+$ grep -nF -- const\ AAD_DOMAIN_FINAL:\ \&\[u8\]\ =\ b\"omziff/v1/final\"\; crates/omziff-files/src/container.rs
+35:const AAD_DOMAIN_FINAL: &[u8] = b"omziff/v1/final";
+RESULT: OK (exactly 1 match)
+
+### split manifest marker line
+$ grep -nF -- pub\ const\ MANIFEST_MAGIC:\ \&str\ =\ \"omziff-modern\ split\ manifest\ v1\"\; crates/omziff-files/src/split.rs
+64:pub const MANIFEST_MAGIC: &str = "omziff-modern split manifest v1";
+RESULT: OK (exactly 1 match)
+
+### split manifest extension (.omsf)
+$ grep -nF -- pub\ const\ MANIFEST_EXT:\ \&str\ =\ \"omsf\"\; crates/omziff-files/src/split.rs
+66:pub const MANIFEST_EXT: &str = "omsf";
+RESULT: OK (exactly 1 match)
+
+### split part-name infix (.part)
+$ grep -nF -- pub\ const\ PART_INFIX:\ \&str\ =\ \".part\"\; crates/omziff-files/src/split.rs
+68:pub const PART_INFIX: &str = ".part";
+RESULT: OK (exactly 1 match)
+
+### append trailer magic (32 bytes)
+$ grep -nF -- pub\ const\ MAGIC:\ \[u8\;\ 32\]\ =\ \*b\"OMZIFFMOD-APPEND-TRAILER-v1\\0\\0\\0\\0\\0\"\; crates/omziff-files/src/append.rs
+73:pub const MAGIC: [u8; 32] = *b"OMZIFFMOD-APPEND-TRAILER-v1\0\0\0\0\0";
+RESULT: OK (exactly 1 match)
+
+### decoy manifest marker line
+$ grep -nF -- pub\ const\ MANIFEST_MAGIC:\ \&str\ =\ \"omziff-modern\ decoy\ manifest\ v1\"\; crates/omziff-files/src/decoy.rs
+56:pub const MANIFEST_MAGIC: &str = "omziff-modern decoy manifest v1";
+RESULT: OK (exactly 1 match)
+
+### decoy manifest suffix
+$ grep -nF -- pub\ const\ MANIFEST_SUFFIX:\ \&str\ =\ \".decoy-manifest\"\; crates/omziff-files/src/decoy.rs
+58:pub const MANIFEST_SUFFIX: &str = ".decoy-manifest";
+RESULT: OK (exactly 1 match)
+
+### container default output extension
+$ grep -nF -- s.push\(\".omziff\"\)\; crates/omziff-cli/src/main.rs
+360:    s.push(".omziff");
+RESULT: OK (exactly 1 match)
+
+### container extension strip check
+$ grep -nF -- .is_some_and\(\|e\|\ e.eq_ignore_ascii_case\(\"omziff\"\)\) crates/omziff-cli/src/main.rs
+367:        .is_some_and(|e| e.eq_ignore_ascii_case("omziff"))
+RESULT: OK (exactly 1 match)
+
+### info command prints the magic verbatim
+$ grep -nF -- println\!\(\"magic:\ \ \ \ \ \ \ \ \ \ \ \ OMZIFF\"\)\; crates/omziff-cli/src/main.rs
+522:    println!("magic:            OMZIFF");
+RESULT: OK (exactly 1 match)
+
+### GUI default output extension
+$ grep -nF -- s.push\(\".omziff\"\)\; crates/omziff-gui/src/app.rs
+552:            s.push(".omziff");
+RESULT: OK (exactly 1 match)
+
+### requested constant `.oapx` extension
+$ grep -rn --include=*.rs -F '"oapx"' crates/ | grep -c .
+0
+RESULT: no `.oapx` extension literal exists in the source — the `oapx` label is prose only (see ledger)
+

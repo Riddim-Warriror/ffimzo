@@ -1,0 +1,36 @@
+aes v0.9.4
+└── aes-gcm v0.11.1
+    └── omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+        ├── omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+        ├── omziff-files v0.1.0 (<repo>/crates/omziff-files)
+        │   ├── omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+        │   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+        └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+ctutils v0.4.8
+├── aes-gcm v0.11.1
+│   └── omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto)
+│       ├── omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+│       ├── omziff-files v0.1.0 (<repo>/crates/omziff-files)
+│       │   ├── omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+│       │   └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+│       └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)
+├── digest v0.11.3
+│   ├── blake2 v0.11.0
+│   │   └── argon2 v0.6.0
+│   │       └── omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto) (*)
+│   └── sha2 v0.11.1
+│       └── omziff-files v0.1.0 (<repo>/crates/omziff-files) (*)
+├── phc v0.6.1
+│   └── password-hash v0.6.1
+│       └── argon2 v0.6.0 (*)
+└── universal-hash v0.6.1
+    ├── poly1305 v0.9.1
+    │   └── chacha20poly1305 v0.11.0
+    │       └── omziff-crypto v0.1.0 (<repo>/crates/omziff-crypto) (*)
+    └── polyval v0.7.3
+        └── ghash v0.6.0
+            └── aes-gcm v0.11.1 (*)
+sha2 v0.11.1
+└── omziff-files v0.1.0 (<repo>/crates/omziff-files)
+    ├── omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    └── omziff-gui v0.1.0 (<repo>/crates/omziff-gui)

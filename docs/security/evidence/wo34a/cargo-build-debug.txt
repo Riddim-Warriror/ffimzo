@@ -1,0 +1,4 @@
+$ cargo build --locked --offline -p ffimzo-cli
+   Compiling ffimzo-cli v0.1.0 (<repo>/crates/ffimzo-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.92s
+EXIT_CODE=0

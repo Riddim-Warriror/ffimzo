@@ -1,0 +1,86 @@
+UTC 2026-11-03T22:39:29.292786+00:00
+Command: ['curl', '-L', '--max-time', '50', '--max-filesize', '20971520', '-A', 'Mozilla/5.0', '-D', '<repo>/vendor/omziff/research/40_metadefender.headers', '-o', '<repo>/vendor/omziff/research/40_metadefender.body', '-w', '\nhttp_code=%{http_code}\neffective_url=%{url_effective}\ncontent_type=%{content_type}\nsize_download=%{size_download}\n', 'https://metadefender.opswat.com/results/file/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7/hash/overview']
+exit_code=0
+
+http_code=200
+effective_url=https://metadefender.com/results/hash/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7
+content_type=text/html
+size_download=8792
+
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+100  8792  100  8792    0     0  16844      0 --:--:-- --:--:-- --:--:-- 16844
+
+HEADERS:
+HTTP/2 301 
+server: CloudFront
+date: Tue, 03 Nov 2026 22:39:28 GMT
+content-length: 0
+location: https://metadefender.com/results/file/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7/hash/overview
+x-cache: FunctionGeneratedResponse from cloudfront
+via: 1.1 a6d85ea59bcdf706b41bccb78ec2f8f2.cloudfront.net (CloudFront)
+x-amz-cf-pop: MIA3-P7
+x-amz-cf-id: KmDmIAlMW-E0oq9QFf6FDdFOcL2JNc4l-eP5pmC7dnrNq-gqz4R20g==
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+content-security-policy: frame-ancestors 'self' *.opswat.com;
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000; includeSubDomains
+pragma: no-cache
+
+HTTP/2 301 
+server: CloudFront
+date: Tue, 03 Nov 2026 22:39:29 GMT
+content-length: 0
+location: /results/hash/780305adc3193b8f9fd5a9fc80c960590577c09795d209b290d99324971923c7
+x-cache: LambdaGeneratedResponse from cloudfront
+via: 1.1 cb8320f36cd8529816dbe5a3e9645936.cloudfront.net (CloudFront)
+x-amz-cf-pop: MIA50-P9
+x-amz-cf-id: KBOsgnMn24Q_oa2cqvwquDioY_3kiufHIPwxUxi9IEaxnHNflHIvGA==
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+content-security-policy: frame-ancestors 'self' https://*.opswat.com;
+x-content-type-options: nosniff
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+content-security-policy-report-only: default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' *.hsforms.com; frame-ancestors 'self' *.opswat.com; script-src 'self' cdn.cookielaw.org www.googletagmanager.com cdn.amplitude.com cdn.botpress.cloud files.bpcontent.cloud cdn.jsdelivr.net www.google.com www.gstatic.com *.hsforms.net *.hsforms.com *.hscollectedforms.net *.hsleadflows.net *.hubspotusercontent-na1.net *.hubspotusercontent00.net *.hubspotusercontent10.net *.hubspotusercontent20.net *.hubspotusercontent30.net *.hubspotusercontent40.net; style-src 'self' 'unsafe-inline' fonts.googleapis.com files.bpcontent.cloud maxcdn.bootstrapcdn.com *.hubspotusercontent-na1.net *.hubspotusercontent00.net *.hubspotusercontent10.net *.hubspotusercontent20.net *.hubspotusercontent30.net *.hubspotusercontent40.net; font-src 'self' fonts.gstatic.com data:; img-src 'self' data: blob: cdn.cookielaw.org *.hsforms.net *.hsforms.com; connect-src 'self' ingress.us1.rum-ingress-coralogix.com cdn.cookielaw.org geolocation.onetrust.com region1.analytics.google.com www.google.ro api2.amplitude.com sr-client-cfg.amplitude.com webchat.botpress.cloud api.metadefender.com wss://notifications.metadefender.opswat.com www.google.com *.hsforms.com *.hscollectedforms.net *.hubapi.com; frame-src 'self' www.google.com www.youtube-nocookie.com *.hsforms.net *.hsforms.com; manifest-src 'self'; report-uri https://occl2nvdgt2xobtd3smj6b4wba0arnfj.lambda-url.us-west-2.on.aws/; report-to csp-endpoint;
+permissions-policy: geolocation=()
+reporting-endpoints: csp-endpoint="https://occl2nvdgt2xobtd3smj6b4wba0arnfj.lambda-url.us-west-2.on.aws/"
+
+HTTP/2 200 
+content-type: text/html
+content-length: 8792
+accept-ranges: bytes
+date: Tue, 03 Nov 2026 04:39:34 GMT
+server: AmazonS3
+last-modified: Tue, 27 Oct 2026 09:58:52 GMT
+etag: "f04bac4a1e52fa2cf89ebe6afe99d3c2"
+x-amz-version-id: 0etsYQWdIcI0B6bxh.pMnjXt9TkosNdI
+x-amz-server-side-encryption: AES256
+x-cache: Hit from cloudfront
+via: 1.1 cb8320f36cd8529816dbe5a3e9645936.cloudfront.net (CloudFront)
+x-amz-cf-pop: MIA50-P9
+x-amz-cf-id: RyeQI_evOHORGDdj9O5zYIwz95h4O_StKNAckeVrN1GZIK06UWf9xQ==
+age: 64794
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+content-security-policy: frame-ancestors 'self' https://*.opswat.com;
+x-content-type-options: nosniff
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+content-security-policy-report-only: default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' *.hsforms.com; frame-ancestors 'self' *.opswat.com; script-src 'self' cdn.cookielaw.org www.googletagmanager.com cdn.amplitude.com cdn.botpress.cloud files.bpcontent.cloud cdn.jsdelivr.net www.google.com www.gstatic.com *.hsforms.net *.hsforms.com *.hscollectedforms.net *.hsleadflows.net *.hubspotusercontent-na1.net *.hubspotusercontent00.net *.hubspotusercontent10.net *.hubspotusercontent20.net *.hubspotusercontent30.net *.hubspotusercontent40.net; style-src 'self' 'unsafe-inline' fonts.googleapis.com files.bpcontent.cloud maxcdn.bootstrapcdn.com *.hubspotusercontent-na1.net *.hubspotusercontent00.net *.hubspotusercontent10.net *.hubspotusercontent20.net *.hubspotusercontent30.net *.hubspotusercontent40.net; font-src 'self' fonts.gstatic.com data:; img-src 'self' data: blob: cdn.cookielaw.org *.hsforms.net *.hsforms.com; connect-src 'self' ingress.us1.rum-ingress-coralogix.com cdn.cookielaw.org geolocation.onetrust.com region1.analytics.google.com www.google.ro api2.amplitude.com sr-client-cfg.amplitude.com webchat.botpress.cloud api.metadefender.com wss://notifications.metadefender.opswat.com www.google.com *.hsforms.com *.hscollectedforms.net *.hubapi.com; frame-src 'self' www.google.com www.youtube-nocookie.com *.hsforms.net *.hsforms.com; manifest-src 'self'; report-uri https://occl2nvdgt2xobtd3smj6b4wba0arnfj.lambda-url.us-west-2.on.aws/; report-to csp-endpoint;
+permissions-policy: geolocation=()
+reporting-endpoints: csp-endpoint="https://occl2nvdgt2xobtd3smj6b4wba0arnfj.lambda-url.us-west-2.on.aws/"
+
+
+sha256=61e331ed4086df152fd99faa73f638e9ec492dc809172894d8eef9876ee68ba5
+BODY (text only; binary preserved at vendor/omziff/research/40_metadefender.body):
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/><meta name="viewport" content="width=device-width, initial-scale=1.0" data-gatsby-head="true"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><title>Scan Results | MetaDefender Cloud</title><meta name="generator" content="Gatsby 5.16.1"/><meta name="theme-color" content="#ffffff"/><meta name="description" content="View detailed scan and analysis results." data-gatsby-head="true"/><meta name="keywords" content="MetaDefender, file security, malware detection, threat prevention, data loss prevention, sandbox analysis, enterprise security, file scanning, virus detection, cybersecurity" data-gatsby-head="true"/><meta name="author" content="OPSWAT" data-gatsby-head="true"/><meta property="og:title" content="Scan Results | MetaDefender Cloud" data-gatsby-head="true"/><meta property="og:description" content="View detailed scan and analysis results." data-gatsby-head="true"/><meta property="og:type" content="website" data-gatsby-head="true"/><meta property="og:image" content="/src/images/favicon.png" data-gatsby-head="true"/><meta property="og:image:width" content="1200" data-gatsby-head="true"/><meta property="og:image:height" content="630" data-gatsby-head="true"/><meta property="og:site_name" content="MetaDefender Cloud" data-gatsby-head="true"/><meta property="og:locale" content="en_US" data-gatsby-head="true"/><meta name="twitter:card" content="summary_large_image" data-gatsby-head="true"/><meta name="twitter:title" content="Scan Results | MetaDefender Cloud" data-gatsby-head="true"/><meta name="twitter:description" content="View detailed scan and analysis results." data-gatsby-head="true"/><meta name="twitter:image" content="/src/images/favicon.png" data-gatsby-head="true"/><meta name="twitter:site" content="@opswat" data-gatsby-head="true"/><meta name="twitter:creator" content="@opswat" data-gatsby-head="true"/><meta name="theme-color" content="#ffffff" data-gatsby-head="true"/><meta name="msapplication-TileColor" content="#ffffff" data-gatsby-head="true"/><meta name="apple-mobile-web-app-capable" content="yes" data-gatsby-head="true"/><meta name="apple-mobile-web-app-status-bar-style" content="default" data-gatsby-head="true"/><meta name="apple-mobile-web-app-title" content="MetaDefender" data-gatsby-head="true"/><link rel="icon" href="/favicon-32x32.png?v=391815b7f103b23fdd5d919025e84621" type="image/png"/><link rel="manifest" href="/manifest.webmanifest" crossorigin="anonymous"/><link rel="apple-touch-icon" sizes="48x48" href="/icons/icon-48x48.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="apple-touch-icon" sizes="72x72" href="/icons/icon-72x72.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="apple-touch-icon" sizes="96x96" href="/icons/icon-96x96.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="apple-touch-icon" sizes="192x192" href="/icons/icon-192x192.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="apple-touch-icon" sizes="256x256" href="/icons/icon-256x256.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="apple-touch-icon" sizes="384x384" href="/icons/icon-384x384.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="apple-touch-icon" sizes="512x512" href="/icons/icon-512x512.png?v=391815b7f103b23fdd5d919025e84621"/><link rel="sitemap" type="application/xml" href="/sitemap-index.xml"/><link rel="preload" href="/fonts/roboto/roboto-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="preload" href="/fonts/roboto/roboto-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="preload" href="/fonts/roboto/roboto-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="preload" as="fetch" crossorigin="anonymous" href="/locales/en.json"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://js.stripe.com"/><link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png" data-gatsby-head="true"/><link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png" data-gatsby-head="true"/><link rel="apple-touch-icon" sizes="180x180" href="images/favicon.png" data-gatsby-head="true"/><link rel="manifest" href="/manifest.webmanifest" data-gatsby-head="true"/><link rel="stylesheet" href="/styles.0837e29cd74580b66e43.css"/><script data-gatsby="web-vitals-polyfill" src="/_inline/f4c02bc5ca0269c9.js"></script><script src="/_inline/44a71836d1a5e657.js"></script><script src="/_inline/bda428b7c9928cf8.js"></script><script type="application/ld+json" data-gatsby-head="true">{"@context":"https://schema.org","@type":"Organization","name":"OPSWAT","url":"https://www.opswat.com","logo":"https://www.opswat.com/sites/default/files/opswat-logo.png","description":"OPSWAT is a global leader in critical infrastructure cybersecurity, helping to protect the world's mission-critical organizations from malware and zero-day attacks.","sameAs":["https://www.linkedin.com/company/opswat","https://twitter.com/opswat","https://www.facebook.com/opswat"]}</script><script type="application/ld+json" data-gatsby-head="true">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MetaDefender Cloud Commercial","applicationCategory":"SecurityApplication","operatingSystem":"Web Browser","description":"Enterprise-grade file security and threat prevention platform","url":"https://metadefender.com","publisher":{"@type":"Organization","name":"OPSWAT"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script></head><body class="tw:isolate tw:dark:[&amp;_.otPcCenter]:bg-neutrals-1200! tw:dark:[&amp;_.ot-pc-footer-logo]:bg-neutrals-1200! tw:dark:[&amp;_#ot-pc-desc]:text-white! tw:dark:[&amp;_#ot-fltr-cnt]:bg-neutrals-1200! tw:dark:[&amp;_#vendor-search-handler]:bg-neutrals-1200! tw:dark:[&amp;_#ot-sel-blk]:bg-neutrals-1200! tw:dark:[&amp;_#ot-anchor]:bg-neutrals-1200! tw:dark:[&amp;_h2]:text-white! tw:dark:[&amp;_h3]:text-white! tw:dark:[&amp;_h4]:text-white! tw:dark:[&amp;_p]:text-white! tw:dark:[&amp;_li]:text-white! tw:dark:[&amp;_li]:bg-neutrals-1200! tw:dark:[&amp;_.ot-accordion-layout]:text-white! tw:dark:[&amp;_#close-pc-btn-handler]:brightness-[3]! tw:dark:[&amp;_#ot-back-arw]:**:fill-white! tw:dark:[&amp;_.ot-plus-minus]:**:bg-white! tw:dark:[&amp;_.ot-label-status]:text-white! tw:dark:[&amp;_.ot-acc-grpdesc]:text-white! tw:dark:[&amp;_.onetrust-close-btn-ui]:brightness-[3]! tw:dark:[&amp;_#clear-filters-handler]:text-white! tw:dark:[&amp;_#onetrust-policy-text]:text-white! tw:dark:[&amp;_.ot-sdk-container]:bg-neutrals-1000! tw:dark:[&amp;_#onetrust-pc-btn-handler]:text-white! tw:dark:[&amp;_#onetrust-pc-btn-handler]:bg-neutrals-900! tw:dark:[&amp;_.ot-acc-grpcntr]:bg-neutrals-1200! tw:dark:[&amp;_.ot-acc-grpcntr]:border-neutrals-500! tw:scrollbar tw:overscroll-none tw:overflow-hidden tw:bg-neutrals-100 tw:text-neutrals-1200 tw:dark:bg-neutrals-1200 tw:dark:text-white tw:[&amp;_#ot-sdk-btn-floating]:left-auto! tw:[&amp;_#ot-sdk-btn-floating]:right-10! tw:[&amp;_#ot-sdk-btn-floating]:fixed! tw:data-[scroll-locked]:[&amp;_#ot-sdk-btn-floating]:hidden!"><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KNCHT9N9" height="0" width="0" style="display: none; visibility: hidden" aria-hidden="true"></iframe></noscript><div id="___gatsby"><link rel="preload" as="image" href="/static/spinner-930789a6939fa6f7fec356fb896c56d7.svg"/><div style="outline:none" tabindex="-1" id="gatsby-focus-wrapper"><div class="tw:w-full tw:h-screen tw:flex tw:align-middle tw:items-center tw:justify-center tw:bg-white tw:dark:bg-neutrals-1200"><img src="/static/spinner-930789a6939fa6f7fec356fb896c56d7.svg" draggable="false" alt="Spinner"/></div></div><div id="gatsby-announcer" style="position:absolute;top:0;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border:0" aria-live="assertive" aria-atomic="true"></div></div><script id="gatsby-script-loader" src="/_inline/244f26b41489fbd0.js"></script><!-- slice-start id="_gatsby-scripts-1" -->
+          <script
+            id="gatsby-chunk-mapping"
+           src="/_inline/a9936dce8e0863d1.js"></script>
+        <script src="/_inline/b4f166e4fb256912.js"></script><script src="/webpack-runtime-af447a568ad2442234a6.js" async></script><script src="/framework-6c1f952d2eb6c4c56485.js" async></script><script src="/522bc35a-fb29b32a0bacc25b5326.js" async></script><script src="/app-02138eea62058eb66492.js" async></script><!-- slice-end id="_gatsby-scripts-1" --></body></html>

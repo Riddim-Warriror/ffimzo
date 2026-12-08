@@ -1,0 +1,7 @@
+$ cargo audit
+
+cargo-audit is NOT installed on this host (cargo audit --version failed).
+No advisory scan was run for this order. The locked graph is unchanged by
+WO33a except for the three embedded font files, which are data, not crates.
+
+EXIT=127

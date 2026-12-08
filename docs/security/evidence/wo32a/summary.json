@@ -1,0 +1,41 @@
+{
+  "toolchain": {
+    "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "clippy": "clippy 0.1.99 (58cf8f9c35 2026-10-13)",
+    "cargo_home": "target/wo24-cargo",
+    "system_cargo": "1.85.1 (refuses the workspace; see system-compiler-build.txt)"
+  },
+  "tests": {
+    "passed": 228,
+    "failed": 0,
+    "ignored": 3,
+    "targets": 25
+  },
+  "release": {
+    "size": 2165304,
+    "sha256": "4ce749e6f2aa6653a87e263a6ab550e5966ec9dd8a5a7e7c686d472ab2021d34"
+  },
+  "exits": {
+    "cargo-test": 0,
+    "cargo-test-ignored": 0,
+    "cargo-fmt": 0,
+    "cargo-clippy": 0,
+    "cargo-build-release": 0,
+    "cargo-build-debug": 0,
+    "cli-acceptance": 0,
+    "cli-acceptance-release": 0,
+    "interop-aes256gcm": 0,
+    "interop-xchacha20poly1305": 0
+  },
+  "fixtures": {
+    "count": 34,
+    "manifest_verifies": true
+  },
+  "wo31_manifest_defect": {
+    "reproduced": true,
+    "stale_row": "crates/omziff-files/src/randbytes.rs",
+    "recorded": "1d8b22f99d4fc5ba551d1cb5f4f4800ff837a770f2f5970902fa0cc16506c1a6",
+    "head_actual": "6a809f64547854cfac94e9d840894633f0798d0bdf0faef58fd3e0aa389f68c4"
+  }
+}

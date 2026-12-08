@@ -1,0 +1,762 @@
+{
+ "image": "vendor/omziff/analysis/Omziff.unpacked.mem",
+ "tables": [
+  {
+   "table": "Blowfish P-array + S-boxes (pi digits)",
+   "pattern_head": "886a3f24d308a3852e8a191344737003",
+   "hits": [
+    {
+     "offset": "0xf27c8",
+     "rva": "0xf27c8",
+     "va": "0x4f27c8",
+     "section": "DATA",
+     "matched_units": 1042,
+     "units_total": 1042,
+     "unit_bytes": 4
+    }
+   ]
+  },
+  {
+   "table": "Blowfish P-array only",
+   "pattern_head": "886a3f24d308a3852e8a191344737003",
+   "hits": [
+    {
+     "offset": "0xf27c8",
+     "rva": "0xf27c8",
+     "va": "0x4f27c8",
+     "section": "DATA",
+     "matched_units": 18,
+     "units_total": 18,
+     "unit_bytes": 4
+    }
+   ]
+  },
+  {
+   "table": "Blowfish S-box 0",
+   "pattern_head": "a60b31d1acb5df98db72fd2fb7df1ad0",
+   "hits": [
+    {
+     "offset": "0xf2810",
+     "rva": "0xf2810",
+     "va": "0x4f2810",
+     "section": "DATA",
+     "matched_units": 256,
+     "units_total": 256,
+     "unit_bytes": 4
+    }
+   ]
+  },
+  {
+   "table": "AES/Rijndael forward S-box",
+   "pattern_head": "637c777b",
+   "hits": [
+    {
+     "offset": "0xedad0",
+     "rva": "0xedad0",
+     "va": "0x4edad0",
+     "section": "DATA",
+     "matched_units": 256,
+     "units_total": 256,
+     "unit_bytes": 1
+    }
+   ]
+  },
+  {
+   "table": "AES/Rijndael inverse S-box",
+   "pattern_head": "52096ad5",
+   "hits": [
+    {
+     "offset": "0xefbd0",
+     "rva": "0xefbd0",
+     "va": "0x4efbd0",
+     "section": "DATA",
+     "matched_units": 256,
+     "units_total": 256,
+     "unit_bytes": 1
+    }
+   ]
+  },
+  {
+   "table": "Twofish q0 permutation",
+   "pattern_head": "a967b3e8",
+   "hits": [
+    {
+     "offset": "0xf25c8",
+     "rva": "0xf25c8",
+     "va": "0x4f25c8",
+     "section": "DATA",
+     "matched_units": 256,
+     "units_total": 256,
+     "unit_bytes": 1
+    }
+   ]
+  },
+  {
+   "table": "Twofish q1 permutation",
+   "pattern_head": "75f3c6f4",
+   "hits": [
+    {
+     "offset": "0xf26c8",
+     "rva": "0xf26c8",
+     "va": "0x4f26c8",
+     "section": "DATA",
+     "matched_units": 256,
+     "units_total": 256,
+     "unit_bytes": 1
+    }
+   ]
+  },
+  {
+   "table": "MD5 sine table T",
+   "pattern_head": "78a46ad756b7c7e8db702024eecebdc1",
+   "hits": []
+  },
+  {
+   "table": "SHA-256 K constants",
+   "pattern_head": "982f8a4291443771cffbc0b5a5dbb5e9",
+   "hits": []
+  },
+  {
+   "table": "MD5 initial state",
+   "pattern_head": "0123456789abcdeffedcba9876543210",
+   "hits": []
+  },
+  {
+   "table": "SHA-1 initial state",
+   "pattern_head": "0123456789abcdeffedcba9876543210f0e1d2c3",
+   "hits": []
+  },
+  {
+   "table": "RIPEMD-160 initial state",
+   "pattern_head": "0123456789abcdeffedcba9876543210f0e1d2c3",
+   "hits": []
+  },
+  {
+   "table": "HAVAL/SHA-256 initial state (pi words)",
+   "pattern_head": "67e6096a85ae67bb72f36e3c3af54fa5",
+   "hits": []
+  },
+  {
+   "table": "CAST-128 S-box 1 (prefix, 6 published words)",
+   "pattern_head": "d440fb300bffa09f2fcdec6b7a8c253f",
+   "hits": [
+    {
+     "offset": "0xebad0",
+     "rva": "0xebad0",
+     "va": "0x4ebad0",
+     "section": "DATA",
+     "matched_units": 6,
+     "units_total": 6,
+     "unit_bytes": 4
+    }
+   ]
+  },
+  {
+   "table": "GOST 28147 test S-box set",
+   "pattern_head": "040000000a0000000900000002000000",
+   "hits": []
+  },
+  {
+   "table": "IDEA multiplication table (ascending run)",
+   "pattern_head": "01000000020000000400000008000000",
+   "hits": [
+    {
+     "offset": "0xe99b0",
+     "rva": "0xe99b0",
+     "va": "0x4e99b0",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xe99c5",
+     "rva": "0xe99c5",
+     "va": "0x4e99c5",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xe99e6",
+     "rva": "0xe99e6",
+     "va": "0x4e99e6",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xeb1b4",
+     "rva": "0xeb1b4",
+     "va": "0x4eb1b4",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xeb1d5",
+     "rva": "0xeb1d5",
+     "va": "0x4eb1d5",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xeb234",
+     "rva": "0xeb234",
+     "va": "0x4eb234",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xeb255",
+     "rva": "0xeb255",
+     "va": "0x4eb255",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xf0cd0",
+     "rva": "0xf0cd0",
+     "va": "0x4f0cd0",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    },
+    {
+     "offset": "0xf3ec0",
+     "rva": "0xf3ec0",
+     "va": "0x4f3ec0",
+     "section": "DATA",
+     "matched_units": 10,
+     "units_total": 10,
+     "unit_bytes": 2
+    }
+   ]
+  },
+  {
+   "table": "RC5/RC6 P-constant chain",
+   "pattern_head": "6351e1b71ccb1856d54450f48ebe8792",
+   "hits": []
+  }
+ ],
+ "single_word_probes": [
+  {
+   "constant": "MD5/SHA-1 seed 0x67452301",
+   "value": "0x67452301",
+   "occurrences": 2,
+   "where": [
+    {
+     "va": "0x4a9359",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4b1061",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "MD5/SHA-1 seed 0xEFCDAB89",
+   "value": "0xefcdab89",
+   "occurrences": 2,
+   "where": [
+    {
+     "va": "0x4a9360",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4b1068",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "MD5/SHA-1 seed 0x98BADCFE",
+   "value": "0x98badcfe",
+   "occurrences": 2,
+   "where": [
+    {
+     "va": "0x4a9367",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4b106f",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "MD5/SHA-1 seed 0x10325476",
+   "value": "0x10325476",
+   "occurrences": 2,
+   "where": [
+    {
+     "va": "0x4a936e",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4b1076",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "SHA-1 seed 0xC3D2E1F0",
+   "value": "0xc3d2e1f0",
+   "occurrences": 2,
+   "where": [
+    {
+     "va": "0x4a9375",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4b107d",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "SHA-1 round const 0x5A827999",
+   "value": "0x5a827999",
+   "occurrences": 17,
+   "where": [
+    {
+     "va": "0x4a9189",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aebbf",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aec04",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aec4b",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aec95",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aecd3",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aed12",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aed57",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aed9e",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aede8",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aee26",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aee65",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "SHA-1 round const 0x6ED9EBA1",
+   "value": "0x6ed9eba1",
+   "occurrences": 17,
+   "where": [
+    {
+     "va": "0x4a91e7",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4aeff7",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af038",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af07c",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af0b6",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af0f1",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af130",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af171",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af1b5",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af1ef",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af22a",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af269",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "SHA-1 round const 0x8F1BBCDC",
+   "value": "0x8f1bbcdc",
+   "occurrences": 17,
+   "where": [
+    {
+     "va": "0x4a924e",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af3e7",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af431",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af471",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af4b2",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af4f5",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af53a",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af584",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af5c4",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af605",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af648",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4af68d",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "SHA-1 round const 0xCA62C1D6",
+   "value": "0xca62c1d6",
+   "occurrences": 1,
+   "where": [
+    {
+     "va": "0x4a92af",
+     "section": "CODE"
+    }
+   ]
+  },
+  {
+   "constant": "SHA-256 seed 0x6A09E667",
+   "value": "0x6a09e667",
+   "occurrences": 0,
+   "where": []
+  },
+  {
+   "constant": "SHA-256 seed 0x5BE0CD19",
+   "value": "0x5be0cd19",
+   "occurrences": 0,
+   "where": []
+  },
+  {
+   "constant": "Blowfish/pi word 0x243F6A88",
+   "value": "0x243f6a88",
+   "occurrences": 2,
+   "where": [
+    {
+     "va": "0x4ad275",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4f27c8",
+     "section": "DATA"
+    }
+   ]
+  },
+  {
+   "constant": "Blowfish S0 word 0xD1310BA6",
+   "value": "0xd1310ba6",
+   "occurrences": 2,
+   "where": [
+    {
+     "va": "0x4abf06",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4f2810",
+     "section": "DATA"
+    }
+   ]
+  },
+  {
+   "constant": "CAST-128 S1 word 0x30FB40D4",
+   "value": "0x30fb40d4",
+   "occurrences": 1,
+   "where": [
+    {
+     "va": "0x4ebad0",
+     "section": "DATA"
+    }
+   ]
+  },
+  {
+   "constant": "Twofish q0 head (LE word) 0xE8B367A9",
+   "value": "0xe8b367a9",
+   "occurrences": 1,
+   "where": [
+    {
+     "va": "0x4f25c8",
+     "section": "DATA"
+    }
+   ]
+  },
+  {
+   "constant": "Rijndael sbox head (LE word) 0x7B777C63",
+   "value": "0x7b777c63",
+   "occurrences": 1,
+   "where": [
+    {
+     "va": "0x4edad0",
+     "section": "DATA"
+    }
+   ]
+  },
+  {
+   "constant": "IDEA 0x00010001 (mul[0])",
+   "value": "0x10001",
+   "occurrences": 34,
+   "where": [
+    {
+     "va": "0x44b898",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4b4884",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4b4890",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4e9492",
+     "section": "DATA"
+    },
+    {
+     "va": "0x4e9571",
+     "section": "DATA"
+    },
+    {
+     "va": "0x4ea046",
+     "section": "DATA"
+    },
+    {
+     "va": "0x50e22e",
+     "section": ".rsrc"
+    },
+    {
+     "va": "0x50e3fe",
+     "section": ".rsrc"
+    },
+    {
+     "va": "0x50f9e4",
+     "section": ".rsrc"
+    },
+    {
+     "va": "0x50fb18",
+     "section": ".rsrc"
+    },
+    {
+     "va": "0x50fc4c",
+     "section": ".rsrc"
+    },
+    {
+     "va": "0x50fd80",
+     "section": ".rsrc"
+    }
+   ]
+  },
+  {
+   "constant": "RC5 golden ratio 0x9E3779B9",
+   "value": "0x9e3779b9",
+   "occurrences": 0,
+   "where": []
+  },
+  {
+   "constant": "MARS/TEA delta 0x9E3779B9",
+   "value": "0x9e3779b9",
+   "occurrences": 0,
+   "where": []
+  },
+  {
+   "constant": "HAVAL passes marker 0x00000003",
+   "value": "0x3",
+   "occurrences": 41,
+   "where": [
+    {
+     "va": "0x400122",
+     "section": "?"
+    },
+    {
+     "va": "0x40108a",
+     "section": "CODE"
+    },
+    {
+     "va": "0x401265",
+     "section": "CODE"
+    },
+    {
+     "va": "0x401b53",
+     "section": "CODE"
+    },
+    {
+     "va": "0x401d1a",
+     "section": "CODE"
+    },
+    {
+     "va": "0x402d10",
+     "section": "CODE"
+    },
+    {
+     "va": "0x402d39",
+     "section": "CODE"
+    },
+    {
+     "va": "0x40329b",
+     "section": "CODE"
+    },
+    {
+     "va": "0x40332d",
+     "section": "CODE"
+    },
+    {
+     "va": "0x403475",
+     "section": "CODE"
+    },
+    {
+     "va": "0x4047a9",
+     "section": "CODE"
+    },
+    {
+     "va": "0x404ea9",
+     "section": "CODE"
+    }
+   ]
+  }
+ ],
+ "structural": {
+  "bijective_256byte_tables": [
+   {
+    "va": "0x4eb2b0",
+    "offset": "0xeb2b0",
+    "section": "DATA",
+    "first16": "00c030f00ccc3cfc03c333f30fcf3fff"
+   },
+   {
+    "va": "0x4edad0",
+    "offset": "0xedad0",
+    "section": "DATA",
+    "first16": "637c777bf26b6fc53001672bfed7ab76"
+   },
+   {
+    "va": "0x4efbd0",
+    "offset": "0xefbd0",
+    "section": "DATA",
+    "first16": "52096ad53036a538bf40a39e81f3d7fb"
+   }
+  ],
+  "twofish_mds_byte_matrix": [],
+  "distinct_dword_4k_blocks": [
+   {
+    "va": "0x4ec000",
+    "section": "DATA",
+    "distinct": 1024
+   },
+   {
+    "va": "0x4ed000",
+    "section": "DATA",
+    "distinct": 1024
+   },
+   {
+    "va": "0x4ee000",
+    "section": "DATA",
+    "distinct": 1021
+   },
+   {
+    "va": "0x4ef000",
+    "section": "DATA",
+    "distinct": 1021
+   },
+   {
+    "va": "0x4f0000",
+    "section": "DATA",
+    "distinct": 1022
+   },
+   {
+    "va": "0x4f1000",
+    "section": "DATA",
+    "distinct": 1004
+   },
+   {
+    "va": "0x4f2000",
+    "section": "DATA",
+    "distinct": 1024
+   }
+  ]
+ }
+}

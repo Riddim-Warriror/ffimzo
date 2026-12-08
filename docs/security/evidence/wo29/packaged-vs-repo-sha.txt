@@ -1,0 +1,7 @@
+omziff-cli-x86_64-msvc.exe dist=56e8b59a0ef79586b21ff7aa1b88aed65c630a636217b22f24c6dd8852a9b876 extracted=56e8b59a0ef79586b21ff7aa1b88aed65c630a636217b22f24c6dd8852a9b876 MATCH
+omziff-gui-x86_64-msvc.exe dist=b4158df316894be536be76f7b7709e6b812bcee901415b9c0a2d719cbaa34f3a extracted=b4158df316894be536be76f7b7709e6b812bcee901415b9c0a2d719cbaa34f3a MATCH
+--- dist inventory ---
+2a5bd38060f4e241bd7aaa0605ac1ed2e08a9ee3e806ee160c590513758317c9  dist/omziff-cli-x86_64-gnu.exe
+56e8b59a0ef79586b21ff7aa1b88aed65c630a636217b22f24c6dd8852a9b876  dist/omziff-cli-x86_64-msvc.exe
+b4158df316894be536be76f7b7709e6b812bcee901415b9c0a2d719cbaa34f3a  dist/omziff-gui-x86_64-msvc.exe
+b7b9a872f3810ca12c955a4808745b61c68d72b424359fe7dc765fb2dd7841bf  dist/omziff-0.1.0-x86_64-msvc-portable.zip

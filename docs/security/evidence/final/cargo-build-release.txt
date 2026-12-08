@@ -1,0 +1,6 @@
+$ cargo build --locked --release -p omziff-cli
+   Compiling omziff-files v0.1.0 (<repo>/crates/omziff-files)
+   Compiling omziff-cli v0.1.0 (<repo>/crates/omziff-cli)
+    Finished `release` profile [optimized] target(s) in 29.16s
+
+EXIT_CODE=0

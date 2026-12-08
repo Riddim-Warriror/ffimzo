@@ -1,0 +1,15 @@
+Bundled LiberKey-repack Omziff.ini (the original-format ZIP contains no INI):
+
+[settings]
+Left=270
+Top=188
+Width=543
+Height=335
+State=0
+
+
+DFM evidence: TPJWdwState (unknown VCL window-state component), Section='settings',
+AutoSaveRestore=true at form property level; strings 'IniFilename'/'IniFileName' and
+'settings' appear in the image at VA 0x4B7B83, 0x4B7CA3 and 0x5232F3.
+The INI section [settings] with keys Left/Top/Width/Height/State matches the form's
+Left/Top/Width/Height in the DFM (192/103/543/335 vs INI 270/188/543/335).

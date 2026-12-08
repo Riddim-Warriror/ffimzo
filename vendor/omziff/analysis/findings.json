@@ -1,0 +1,2885 @@
+{
+ "file_extension": [
+  {
+   "va": "0x400310",
+   "enc": "ascii",
+   "s": ".rsrc"
+  },
+  {
+   "va": "0x405de8",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x40e060",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x40f18c",
+   "enc": "ascii",
+   "s": "oleaut32.dll"
+  },
+  {
+   "va": "0x42feec",
+   "enc": "ascii",
+   "s": "comctl32.dll"
+  },
+  {
+   "va": "0x431e68",
+   "enc": "ascii",
+   "s": "comctl32.dll"
+  },
+  {
+   "va": "0x4326f0",
+   "enc": "ascii",
+   "s": "uxtheme.dll"
+  },
+  {
+   "va": "0x4444e0",
+   "enc": "ascii",
+   "s": "comctl32.dll"
+  },
+  {
+   "va": "0x44e184",
+   "enc": "ascii",
+   "s": "ole32.dll"
+  },
+  {
+   "va": "0x46a714",
+   "enc": "ascii",
+   "s": "imm32.dll"
+  },
+  {
+   "va": "0x46dbd8",
+   "enc": "ascii",
+   "s": "comctl32.dll"
+  },
+  {
+   "va": "0x46dbe8",
+   "enc": "ascii",
+   "s": "comctl32.dll"
+  },
+  {
+   "va": "0x47f6b0",
+   "enc": "ascii",
+   "s": "vcltest3.dll"
+  },
+  {
+   "va": "0x4811c8",
+   "enc": "ascii",
+   "s": "User32.dll"
+  },
+  {
+   "va": "0x4819e8",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclUnitVersioning.pas $"
+  },
+  {
+   "va": "0x481b3c",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/common/JvWin32.pas $"
+  },
+  {
+   "va": "0x481c88",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/common/JvConsts.pas $"
+  },
+  {
+   "va": "0x481e08",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JVCLVer.pas $"
+  },
+  {
+   "va": "0x48202c",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvComponentBase.pas $"
+  },
+  {
+   "va": "0x482470",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvResources.pas $"
+  },
+  {
+   "va": "0x482f50",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvTypes.pas $"
+  },
+  {
+   "va": "0x4836a4",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclResources.pas $"
+  },
+  {
+   "va": "0x483800",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclBase.pas $"
+  },
+  {
+   "va": "0x483990",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/windows/JclWin32.pas $"
+  },
+  {
+   "va": "0x483b00",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclWideStrings.pas $"
+  },
+  {
+   "va": "0x483c78",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclLogic.pas $"
+  },
+  {
+   "va": "0x483dd0",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclStrings.pas $"
+  },
+  {
+   "va": "0x4840ec",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/windows/JclRegistry.pas $"
+  },
+  {
+   "va": "0x4842f4",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/Jcl8087.pas $"
+  },
+  {
+   "va": "0x48444c",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclIniFiles.pas $"
+  },
+  {
+   "va": "0x4845c8",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclSysInfo.pas $"
+  },
+  {
+   "va": "0x4848f4",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x486bd8",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x486e60",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/windows/JclShell.pas $"
+  },
+  {
+   "va": "0x486fc0",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/windows/JclSecurity.pas $"
+  },
+  {
+   "va": "0x487118",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclDateTime.pas $"
+  },
+  {
+   "va": "0x487270",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclFileUtils.pas $"
+  },
+  {
+   "va": "0x4874b8",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/windows/JclConsole.pas $"
+  },
+  {
+   "va": "0x487614",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclMath.pas $"
+  },
+  {
+   "va": "0x487820",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclSysUtils.pas $"
+  },
+  {
+   "va": "0x487bbc",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvThemes.pas $"
+  },
+  {
+   "va": "0x488c58",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvExControls.pas $"
+  },
+  {
+   "va": "0x48a4fc",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvExForms.pas $"
+  },
+  {
+   "va": "0x48af78",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvExStdCtrls.pas $"
+  },
+  {
+   "va": "0x48b0c8",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvComponent.pas $"
+  },
+  {
+   "va": "0x48b664",
+   "enc": "ascii",
+   "s": "ole32.dll"
+  },
+  {
+   "va": "0x48c140",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvJCLUtils.pas $"
+  },
+  {
+   "va": "0x48c9f4",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvXPCoreUtils.pas $"
+  },
+  {
+   "va": "0x48dcfc",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvXPCore.pas $"
+  },
+  {
+   "va": "0x48f1e0",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvXPContainer.pas $"
+  },
+  {
+   "va": "0x492524",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclRTTI.pas $"
+  },
+  {
+   "va": "0x492800",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclMime.pas $"
+  },
+  {
+   "va": "0x492958",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/windows/JclSynch.pas $"
+  },
+  {
+   "va": "0x492ab4",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvStrings.pas $"
+  },
+  {
+   "va": "0x492bfc",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvPropertyStore.pas $"
+  },
+  {
+   "va": "0x4a6364",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvProgressUtils.pas $"
+  },
+  {
+   "va": "0x4a64b8",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvTranslateString.pas $"
+  },
+  {
+   "va": "0x4a6608",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvAppStorage.pas $"
+  },
+  {
+   "va": "0x4a68e0",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvJVCLUtils.pas $"
+  },
+  {
+   "va": "0x4a8798",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvScrollBox.pas $"
+  },
+  {
+   "va": "0x4b6af8",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvBaseDlg.pas $"
+  },
+  {
+   "va": "0x4b7098",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvWinDialogs.pas $"
+  },
+  {
+   "va": "0x4b7384",
+   "enc": "ascii",
+   "s": "shell32.dll"
+  },
+  {
+   "va": "0x4b73b8",
+   "enc": "ascii",
+   "s": "comdlg32.dll"
+  },
+  {
+   "va": "0x4b73f8",
+   "enc": "ascii",
+   "s": "appwiz.cpl"
+  },
+  {
+   "va": "0x4b741c",
+   "enc": "ascii",
+   "s": "url.dll"
+  },
+  {
+   "va": "0x4b745c",
+   "enc": "ascii",
+   "s": "shdocvw.dll"
+  },
+  {
+   "va": "0x4b7da8",
+   "enc": "ascii",
+   "s": "c:\\program files\\borland\\delphi7\\components\\pjwdwstate\\PJWdwState.pas"
+  },
+  {
+   "va": "0x4b831c",
+   "enc": "ascii",
+   "s": "c:\\program files\\borland\\delphi7\\components\\pjwdwstate\\PJWdwState.pas"
+  },
+  {
+   "va": "0x4b8430",
+   "enc": "ascii",
+   "s": "c:\\program files\\borland\\delphi7\\components\\pjwdwstate\\PJWdwState.pas"
+  },
+  {
+   "va": "0x4ba0c0",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvXPBar.pas $"
+  },
+  {
+   "va": "0x4be154",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvXPButtons.pas $"
+  },
+  {
+   "va": "0x4bf408",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvLinkLabelTools.pas $"
+  },
+  {
+   "va": "0x4bfe6c",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvLinkLabelTree.pas $"
+  },
+  {
+   "va": "0x4c13d8",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvLinkLabelParser.pas $"
+  },
+  {
+   "va": "0x4c2550",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvLinkLabelTextHandler.pas $"
+  },
+  {
+   "va": "0x4c3824",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvLinkLabelRenderer.pas $"
+  },
+  {
+   "va": "0x4c4684",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvLinkLabel.pas $"
+  },
+  {
+   "va": "0x4c58d4",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvgTypes.pas $"
+  },
+  {
+   "va": "0x4c5a1c",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/Jvg3DColors.pas $"
+  },
+  {
+   "va": "0x4c5b64",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvgUtils.pas $"
+  },
+  {
+   "va": "0x4c69b0",
+   "enc": "ascii",
+   "s": ".jpeg"
+  },
+  {
+   "va": "0x4c6d90",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvgCommClasses.pas $"
+  },
+  {
+   "va": "0x4c7b88",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvgWizardHeader.pas $"
+  },
+  {
+   "va": "0x4ca0c4",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvWndProcHook.pas $"
+  },
+  {
+   "va": "0x4ca22c",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/vcl/JclGraphUtils.pas $"
+  },
+  {
+   "va": "0x4cbbb8",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvMenus.pas $"
+  },
+  {
+   "va": "0x4d0fb0",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvExMask.pas $"
+  },
+  {
+   "va": "0x4d1ba4",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvButton.pas $"
+  },
+  {
+   "va": "0x4d2ac0",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvSpeedButton.pas $"
+  },
+  {
+   "va": "0x4db5ec",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvBrowseFolder.pas $"
+  },
+  {
+   "va": "0x4db738",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvExGrids.pas $"
+  },
+  {
+   "va": "0x4db884",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvPickDate.pas $"
+  },
+  {
+   "va": "0x4dd3e0",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvToolEdit.pas $"
+  },
+  {
+   "va": "0x4e204c",
+   "enc": "ascii",
+   "s": "$URL: https://jvcl.svn.sourceforge.net/svnroot/jvcl/branches/JVCL3_33_PREPARATION/run/JvArrowButton.pas $"
+  },
+  {
+   "va": "0x4e6d1c",
+   "enc": "ascii",
+   "s": "Shell32.dll"
+  },
+  {
+   "va": "0x4e6d48",
+   "enc": "ascii",
+   "s": "Failed to load Shell32.dll."
+  },
+  {
+   "va": "0x4e6e4c",
+   "enc": "ascii",
+   "s": "http:www.xtort.net"
+  },
+  {
+   "va": "0x4e72f8",
+   "enc": "ascii",
+   "s": "All Files (*.*)|*.*|Programs (*.exe)|*.exe|Zip Files (*.zip)|*.zip"
+  },
+  {
+   "va": "0x4e7344",
+   "enc": "ascii",
+   "s": "Omziff Main File (*.omf)|*.omf"
+  },
+  {
+   "va": "0x4e79ac",
+   "enc": "ascii",
+   "s": "You need this file to rejoin split files with .oss extension!!!"
+  },
+  {
+   "va": "0x4e7a98",
+   "enc": "ascii",
+   "s": "clipbrd.exe"
+  },
+  {
+   "va": "0x4e7bd8",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e7de0",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e7f38",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e8084",
+   "enc": "ascii",
+   "s": "cmd.exe"
+  },
+  {
+   "va": "0x4e8420",
+   "enc": "ascii",
+   "s": "http://www.xtort.net ~ K. Heimbuch ...big thanks: David Barton, JEDI VCL"
+  },
+  {
+   "va": "0x4f9940",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x4f9c76",
+   "enc": "ascii",
+   "s": "user32.dll"
+  },
+  {
+   "va": "0x4f9cbc",
+   "enc": "ascii",
+   "s": "advapi32.dll"
+  },
+  {
+   "va": "0x4f9cfc",
+   "enc": "ascii",
+   "s": "oleaut32.dll"
+  },
+  {
+   "va": "0x4f9d44",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x4f9d90",
+   "enc": "ascii",
+   "s": "advapi32.dll"
+  },
+  {
+   "va": "0x4f9dd0",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x4fa400",
+   "enc": "ascii",
+   "s": "version.dll"
+  },
+  {
+   "va": "0x4fa44e",
+   "enc": "ascii",
+   "s": "gdi32.dll"
+  },
+  {
+   "va": "0x4fa9b2",
+   "enc": "ascii",
+   "s": "user32.dll"
+  },
+  {
+   "va": "0x4fb598",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x4fb5ae",
+   "enc": "ascii",
+   "s": "oleaut32.dll"
+  },
+  {
+   "va": "0x4fb6bc",
+   "enc": "ascii",
+   "s": "ole32.dll"
+  },
+  {
+   "va": "0x4fb70e",
+   "enc": "ascii",
+   "s": "oleaut32.dll"
+  },
+  {
+   "va": "0x4fb73c",
+   "enc": "ascii",
+   "s": "comctl32.dll"
+  },
+  {
+   "va": "0x4fb95e",
+   "enc": "ascii",
+   "s": "shell32.dll"
+  },
+  {
+   "va": "0x4fb9cc",
+   "enc": "ascii",
+   "s": "shell32.dll"
+  },
+  {
+   "va": "0x4fb9f6",
+   "enc": "ascii",
+   "s": "comdlg32.dll"
+  },
+  {
+   "va": "0x4fba2c",
+   "enc": "ascii",
+   "s": "kernel32.dll"
+  },
+  {
+   "va": "0x51ea27",
+   "enc": "ascii",
+   "s": "<p>Split larger files into smaller segments for various purposes: to store on floppy disks, email, etc. The files are split into segements which you specify the size of, and then the output is portioned off into files with an .oss extension. The main file, which contains the rejoin details, has an .omf extension. Do not modify or delete it!"
+  },
+  {
+   "va": "0x51edf6",
+   "enc": "ascii",
+   "s": "<p><b>For contact details or more free software, please visit:</b> <link>xtort.net</link>"
+  },
+  {
+   "va": "0x51f456",
+   "enc": "ascii",
+   "s": "<p>Split larger files into smaller segments for various purposes: to store on floppy disks, email, etc. The files are split into segements which you specify the size of, and then the output is portioned off into files with an .oss extension. The main file, which contains the rejoin details, has an .omf extension. Do not modify or delete it!"
+  },
+  {
+   "va": "0x51f825",
+   "enc": "ascii",
+   "s": "<p><b>For contact details or more free software, please visit:</b> <link>xtort.net</link>"
+  },
+  {
+   "va": "0x523258",
+   "enc": "ascii",
+   "s": "Text Files (*.txt)|*.txt"
+  },
+  {
+   "va": "0x52762f",
+   "enc": "ascii",
+   "s": "%Omziff Main File|*.omf|Exe File|*.exe"
+  }
+ ],
+ "ini_or_registry": [
+  {
+   "va": "0x403830",
+   "enc": "ascii",
+   "s": "SOFTWARE\\Borland\\Delphi\\RTL"
+  },
+  {
+   "va": "0x40603c",
+   "enc": "ascii",
+   "s": "Software\\Borland\\Locales"
+  },
+  {
+   "va": "0x406058",
+   "enc": "ascii",
+   "s": "Software\\Borland\\Delphi\\Locales"
+  },
+  {
+   "va": "0x43c4e1",
+   "enc": "ascii",
+   "s": "EIniFileException"
+  },
+  {
+   "va": "0x43c5ab",
+   "enc": "ascii",
+   "s": "TCustomIniFile"
+  },
+  {
+   "va": "0x43c661",
+   "enc": "ascii",
+   "s": "TIniFile"
+  },
+  {
+   "va": "0x48444c",
+   "enc": "ascii",
+   "s": "$URL: https://jcl.svn.sourceforge.net/svnroot/jcl/tags/JCL-1.101-Build2725/jcl/source/common/JclIniFiles.pas $"
+  },
+  {
+   "va": "0x4b7b83",
+   "enc": "ascii",
+   "s": "IniFilename"
+  },
+  {
+   "va": "0x4b7ca3",
+   "enc": "ascii",
+   "s": "IniFileName"
+  },
+  {
+   "va": "0x4e7bd8",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e7de0",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e7f38",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x51b6dc",
+   "enc": "ascii",
+   "s": "IniFiles"
+  },
+  {
+   "va": "0x51b852",
+   "enc": "ascii",
+   "s": "2JclIniFiles"
+  },
+  {
+   "va": "0x5232f3",
+   "enc": "ascii",
+   "s": "settings"
+  }
+ ],
+ "error_message": [
+  {
+   "va": "0x407f51",
+   "enc": "ascii",
+   "s": "EInOutError"
+  },
+  {
+   "va": "0x408061",
+   "enc": "ascii",
+   "s": "EIntError"
+  },
+  {
+   "va": "0x408111",
+   "enc": "ascii",
+   "s": "ERangeErrorh"
+  },
+  {
+   "va": "0x4081c5",
+   "enc": "ascii",
+   "s": "EMathError"
+  },
+  {
+   "va": "0x40821d",
+   "enc": "ascii",
+   "s": "EInvalidOp"
+  },
+  {
+   "va": "0x40837d",
+   "enc": "ascii",
+   "s": "EInvalidPointer"
+  },
+  {
+   "va": "0x4083d9",
+   "enc": "ascii",
+   "s": "EInvalidCast"
+  },
+  {
+   "va": "0x408435",
+   "enc": "ascii",
+   "s": "EConvertError"
+  },
+  {
+   "va": "0x4085fd",
+   "enc": "ascii",
+   "s": "EVariantError"
+  },
+  {
+   "va": "0x408659",
+   "enc": "ascii",
+   "s": "EAssertionFailed"
+  },
+  {
+   "va": "0x4086b9",
+   "enc": "ascii",
+   "s": "EAbstractError"
+  },
+  {
+   "va": "0x408715",
+   "enc": "ascii",
+   "s": "EIntfCastError"
+  },
+  {
+   "va": "0x408771",
+   "enc": "ascii",
+   "s": "EOSError"
+  },
+  {
+   "va": "0x40cad2",
+   "enc": "ascii",
+   "s": "TErrorRec"
+  },
+  {
+   "va": "0x40f5bd",
+   "enc": "ascii",
+   "s": "EVariantInvalidOpError"
+  },
+  {
+   "va": "0x40f621",
+   "enc": "ascii",
+   "s": "EVariantTypeCastError"
+  },
+  {
+   "va": "0x40f685",
+   "enc": "ascii",
+   "s": "EVariantOverflowError"
+  },
+  {
+   "va": "0x40f6e9",
+   "enc": "ascii",
+   "s": "EVariantInvalidArgErrorL"
+  },
+  {
+   "va": "0x40f74d",
+   "enc": "ascii",
+   "s": "EVariantBadVarTypeError"
+  },
+  {
+   "va": "0x40f7b1",
+   "enc": "ascii",
+   "s": "EVariantBadIndexError"
+  },
+  {
+   "va": "0x40f815",
+   "enc": "ascii",
+   "s": "EVariantArrayLockedError"
+  },
+  {
+   "va": "0x40f87d",
+   "enc": "ascii",
+   "s": "EVariantArrayCreateError"
+  },
+  {
+   "va": "0x40f8e5",
+   "enc": "ascii",
+   "s": "EVariantNotImplError"
+  },
+  {
+   "va": "0x40f949",
+   "enc": "ascii",
+   "s": "EVariantOutOfMemoryError"
+  },
+  {
+   "va": "0x40f9b1",
+   "enc": "ascii",
+   "s": "EVariantUnexpectedError"
+  },
+  {
+   "va": "0x40fa15",
+   "enc": "ascii",
+   "s": "EVariantDispatchError"
+  },
+  {
+   "va": "0x40fa79",
+   "enc": "ascii",
+   "s": "EVariantInvalidNullOpError"
+  },
+  {
+   "va": "0x415480",
+   "enc": "ascii",
+   "s": "Error"
+  },
+  {
+   "va": "0x417799",
+   "enc": "ascii",
+   "s": "EPropertyError"
+  },
+  {
+   "va": "0x4177f5",
+   "enc": "ascii",
+   "s": "EPropertyConvertError"
+  },
+  {
+   "va": "0x419279",
+   "enc": "ascii",
+   "s": "EStreamError"
+  },
+  {
+   "va": "0x4192d5",
+   "enc": "ascii",
+   "s": "EFileStreamError"
+  },
+  {
+   "va": "0x419335",
+   "enc": "ascii",
+   "s": "EFCreateError"
+  },
+  {
+   "va": "0x419391",
+   "enc": "ascii",
+   "s": "EFOpenError"
+  },
+  {
+   "va": "0x4193e9",
+   "enc": "ascii",
+   "s": "EFilerError@"
+  },
+  {
+   "va": "0x419441",
+   "enc": "ascii",
+   "s": "EReadError"
+  },
+  {
+   "va": "0x419499",
+   "enc": "ascii",
+   "s": "EWriteError"
+  },
+  {
+   "va": "0x4195a9",
+   "enc": "ascii",
+   "s": "EListError"
+  },
+  {
+   "va": "0x419601",
+   "enc": "ascii",
+   "s": "EBitsError"
+  },
+  {
+   "va": "0x419659",
+   "enc": "ascii",
+   "s": "EStringListError"
+  },
+  {
+   "va": "0x4196b9",
+   "enc": "ascii",
+   "s": "EComponentError"
+  },
+  {
+   "va": "0x419715",
+   "enc": "ascii",
+   "s": "EParserError"
+  },
+  {
+   "va": "0x4197cd",
+   "enc": "ascii",
+   "s": "EInvalidOperation"
+  },
+  {
+   "va": "0x426301",
+   "enc": "ascii",
+   "s": "EInvalidGraphic\\cB"
+  },
+  {
+   "va": "0x42635d",
+   "enc": "ascii",
+   "s": "EInvalidGraphicOperation"
+  },
+  {
+   "va": "0x46dd01",
+   "enc": "ascii",
+   "s": "EMenuError"
+  },
+  {
+   "va": "0x48b2e5",
+   "enc": "ascii",
+   "s": "EOleError"
+  },
+  {
+   "va": "0x48b33d",
+   "enc": "ascii",
+   "s": "EOleSysError"
+  },
+  {
+   "va": "0x4904b1",
+   "enc": "ascii",
+   "s": "EDBEditError"
+  },
+  {
+   "va": "0x4ab06c",
+   "enc": "ascii",
+   "s": "Cast128: Invalid key size - %d"
+  },
+  {
+   "va": "0x4ae1f0",
+   "enc": "ascii",
+   "s": "Rijndael: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b1dbc",
+   "enc": "ascii",
+   "s": "Gost: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b28e8",
+   "enc": "ascii",
+   "s": "Misty1: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b4124",
+   "enc": "ascii",
+   "s": "Twofish: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b5060",
+   "enc": "ascii",
+   "s": "IDEA: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b6478",
+   "enc": "ascii",
+   "s": "Blowfish: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b6c85",
+   "enc": "ascii",
+   "s": "EWinDialogError"
+  },
+  {
+   "va": "0x4bf269",
+   "enc": "ascii",
+   "s": "EGenericToolsError"
+  },
+  {
+   "va": "0x4bf8c5",
+   "enc": "ascii",
+   "s": "ENodeError"
+  },
+  {
+   "va": "0x4c2179",
+   "enc": "ascii",
+   "s": "ETextHandlerError"
+  },
+  {
+   "va": "0x4ce724",
+   "enc": "ascii",
+   "s": "error in menu painter"
+  },
+  {
+   "va": "0x4ce764",
+   "enc": "ascii",
+   "s": "Please report this to the JVCL team, detailing the precise conditions in which this error occured."
+  },
+  {
+   "va": "0x4dd3c9",
+   "enc": "ascii",
+   "s": "EComboEditError"
+  },
+  {
+   "va": "0x4e4428",
+   "enc": "ascii",
+   "s": "ShowErrorMessages1\\"
+  },
+  {
+   "va": "0x4e58ac",
+   "enc": "ascii",
+   "s": "Unable to open the in file"
+  },
+  {
+   "va": "0x4e58d0",
+   "enc": "ascii",
+   "s": "Unable to open then out file"
+  },
+  {
+   "va": "0x4e5e48",
+   "enc": "ascii",
+   "s": "Unable to open the in file"
+  },
+  {
+   "va": "0x4e5e6c",
+   "enc": "ascii",
+   "s": "Unable to open then out file"
+  },
+  {
+   "va": "0x4e6600",
+   "enc": "ascii",
+   "s": "error: renaming file: "
+  },
+  {
+   "va": "0x4e6620",
+   "enc": "ascii",
+   "s": "error: "
+  },
+  {
+   "va": "0x4e686c",
+   "enc": "ascii",
+   "s": "error: file not found: "
+  },
+  {
+   "va": "0x4e689c",
+   "enc": "ascii",
+   "s": "error: can't shred "
+  },
+  {
+   "va": "0x4e6914",
+   "enc": "ascii",
+   "s": "error: couldn't shred "
+  },
+  {
+   "va": "0x4e6b88",
+   "enc": "ascii",
+   "s": " errors"
+  },
+  {
+   "va": "0x4e6d48",
+   "enc": "ascii",
+   "s": "Failed to load Shell32.dll."
+  },
+  {
+   "va": "0x4e7218",
+   "enc": "ascii",
+   "s": "Unable to open file"
+  },
+  {
+   "va": "0x4e7908",
+   "enc": "ascii",
+   "s": "Cannot read the file you specified.  Please try again."
+  },
+  {
+   "va": "0x4e7a4c",
+   "enc": "ascii",
+   "s": "Sorry Cannot create file.  Try again."
+  },
+  {
+   "va": "0x4e8328",
+   "enc": "ascii",
+   "s": "Error #2"
+  },
+  {
+   "va": "0x4e8334",
+   "enc": "ascii",
+   "s": "Invalid value, byte count must be more than 0"
+  },
+  {
+   "va": "0x4e908c",
+   "enc": "ascii",
+   "s": "Error"
+  },
+  {
+   "va": "0x4e9094",
+   "enc": "ascii",
+   "s": "Runtime error     at 00000000"
+  },
+  {
+   "va": "0x4f9b42",
+   "enc": "ascii",
+   "s": "GetLastError"
+  },
+  {
+   "va": "0x4f9f16",
+   "enc": "ascii",
+   "s": "SetErrorMode"
+  },
+  {
+   "va": "0x4fa18e",
+   "enc": "ascii",
+   "s": "GetLastError"
+  },
+  {
+   "va": "0x4faec6",
+   "enc": "ascii",
+   "s": "InvalidateRgn"
+  },
+  {
+   "va": "0x4faed6",
+   "enc": "ascii",
+   "s": "InvalidateRect"
+  },
+  {
+   "va": "0x4fb71e",
+   "enc": "ascii",
+   "s": "GetErrorInfo"
+  },
+  {
+   "va": "0x523122",
+   "enc": "ascii",
+   "s": "ShowErrorMessages1"
+  },
+  {
+   "va": "0x523149",
+   "enc": "ascii",
+   "s": "Show &Error Messages"
+  },
+  {
+   "va": "0x51532c",
+   "enc": "utf16le",
+   "s": "Invalid SQL date/time values"
+  },
+  {
+   "va": "0x51557e",
+   "enc": "utf16le",
+   "s": "OLE error %.8x.Method '%s' not supported by automation object/Variant does not reference an automation object7Dispatch methods do not support more than 64 parameters&Cannot change the size of a JPEG image"
+  },
+  {
+   "va": "0x515718",
+   "enc": "utf16le",
+   "s": "JPEG error #%d"
+  },
+  {
+   "va": "0x517f44",
+   "enc": "utf16le",
+   "s": "0TWordEnumerator.GetNext: No more words to returnOTTextHandler.EmptyBuffer: Unsupported TParentTextElement descendant encountered!This class cannot be instantiated TNode.GetNodeType: Unknown class"
+  },
+  {
+   "va": "0x518280",
+   "enc": "utf16le",
+   "s": "Failed to clear tab control Failed to delete tab at index %d\"Failed to retrieve tab at index %d Failed to get object at index %d\"Failed to set tab \"%s\" at index %d Failed to set object at index %d<MultiLine must be True when TabPosition is tpLeft or tpRight"
+  },
+  {
+   "va": "0x518484",
+   "enc": "utf16le",
+   "s": "Invalid ownerE%d is an invalid PageIndex value.  PageIndex must be between 0 and %d=This control requires version 4.70 or greater of COMCTL32.DLL"
+  },
+  {
+   "va": "0x518c2a",
+   "enc": "utf16le",
+   "s": "Unable to insert a line"
+  },
+  {
+   "va": "0x518c5a",
+   "enc": "utf16le",
+   "s": "Invalid clipboard format Clipboard does not support Icons"
+  },
+  {
+   "va": "0x518cce",
+   "enc": "utf16le",
+   "s": "Cannot open clipboard/Menu '%s' is already being used by another form"
+  },
+  {
+   "va": "0x518d8e",
+   "enc": "utf16le",
+   "s": "Docked control must have a name%Error removing control from dock tree"
+  },
+  {
+   "va": "0x518e1a",
+   "enc": "utf16le",
+   "s": " - Dock zone not found"
+  },
+  {
+   "va": "0x518e48",
+   "enc": "utf16le",
+   "s": " - Dock zone has no control#No OnGetItem event handler assigned\"Unable to find a Table of Contents"
+  },
+  {
+   "va": "0x519144",
+   "enc": "utf16le",
+   "s": "Cannot drag a form"
+  },
+  {
+   "va": "0x5191c0",
+   "enc": "utf16le",
+   "s": "Invalid input value7Invalid input value.  Use escape key to abandon changes"
+  },
+  {
+   "va": "0x519268",
+   "enc": "utf16le",
+   "s": "Error"
+  },
+  {
+   "va": "0x519324",
+   "enc": "utf16le",
+   "s": "Cannot hide an MDI Child Form)Cannot change Visible in OnShow or OnHide\"Cannot make a visible window modal"
+  },
+  {
+   "va": "0x5194b4",
+   "enc": "utf16le",
+   "s": "Not enough timers available@GroupIndex cannot be less than a previous menu item's GroupIndex5Cannot create form. No MDI forms are currently active*A control cannot have itself as its parent"
+  },
+  {
+   "va": "0x51966e",
+   "enc": "utf16le",
+   "s": "Invalid image"
+  },
+  {
+   "va": "0x51968a",
+   "enc": "utf16le",
+   "s": "Scan line index out of range!Cannot change the size of an icon$Unknown picture file extension (.%s)"
+  },
+  {
+   "va": "0x5197f8",
+   "enc": "utf16le",
+   "s": "Invalid image size"
+  },
+  {
+   "va": "0x51981e",
+   "enc": "utf16le",
+   "s": "Invalid ImageList"
+  },
+  {
+   "va": "0x519842",
+   "enc": "utf16le",
+   "s": "Unable to Replace Image"
+  },
+  {
+   "va": "0x519872",
+   "enc": "utf16le",
+   "s": "Invalid ImageList Index)Failed to read ImageList data from stream(Failed to write ImageList data to stream$Error creating window device context"
+  },
+  {
+   "va": "0x519992",
+   "enc": "utf16le",
+   "s": "Error creating window class+Cannot focus a disabled or invisible window"
+  },
+  {
+   "va": "0x519a42",
+   "enc": "utf16le",
+   "s": "Stream read error"
+  },
+  {
+   "va": "0x519a92",
+   "enc": "utf16le",
+   "s": "Resource %s not found"
+  },
+  {
+   "va": "0x519bb8",
+   "enc": "utf16le",
+   "s": "Stream write error"
+  },
+  {
+   "va": "0x519bde",
+   "enc": "utf16le",
+   "s": "Thread creation error: %s"
+  },
+  {
+   "va": "0x519c12",
+   "enc": "utf16le",
+   "s": "Thread Error: %s (%d)0Tab position incompatible with current tab style0Tab style incompatible with current tab position"
+  },
+  {
+   "va": "0x519d92",
+   "enc": "utf16le",
+   "s": "Invalid pixel format"
+  },
+  {
+   "va": "0x519dde",
+   "enc": "utf16le",
+   "s": "Cannot create file \"%s\". %s"
+  },
+  {
+   "va": "0x519e16",
+   "enc": "utf16le",
+   "s": "Cannot open file \"%s\". %s"
+  },
+  {
+   "va": "0x519e4a",
+   "enc": "utf16le",
+   "s": "Unable to write to %s"
+  },
+  {
+   "va": "0x519e76",
+   "enc": "utf16le",
+   "s": "Invalid file name - %s"
+  },
+  {
+   "va": "0x519ea4",
+   "enc": "utf16le",
+   "s": "Invalid stream format$''%s'' is not a valid component name"
+  },
+  {
+   "va": "0x519f1a",
+   "enc": "utf16le",
+   "s": "Invalid property value"
+  },
+  {
+   "va": "0x519f48",
+   "enc": "utf16le",
+   "s": "Invalid property element: %s"
+  },
+  {
+   "va": "0x519f82",
+   "enc": "utf16le",
+   "s": "Invalid property path"
+  },
+  {
+   "va": "0x519fae",
+   "enc": "utf16le",
+   "s": "Invalid property type: %s"
+  },
+  {
+   "va": "0x519fe2",
+   "enc": "utf16le",
+   "s": "Invalid property value List capacity out of bounds (%d)"
+  },
+  {
+   "va": "0x51a122",
+   "enc": "utf16le",
+   "s": "Error reading %s%s%s: %s"
+  },
+  {
+   "va": "0x51a1da",
+   "enc": "utf16le",
+   "s": "Ancestor for '%s' not found"
+  },
+  {
+   "va": "0x51a212",
+   "enc": "utf16le",
+   "s": "Cannot assign a %s to a %s"
+  },
+  {
+   "va": "0x51a35a",
+   "enc": "utf16le",
+   "s": "Class %s not found"
+  },
+  {
+   "va": "0x51a760",
+   "enc": "utf16le",
+   "s": "Invalid argument"
+  },
+  {
+   "va": "0x51a782",
+   "enc": "utf16le",
+   "s": "Invalid variant type"
+  },
+  {
+   "va": "0x51a7dc",
+   "enc": "utf16le",
+   "s": "Unexpected variant error"
+  },
+  {
+   "va": "0x51a83a",
+   "enc": "utf16le",
+   "s": "Assertion failed"
+  },
+  {
+   "va": "0x51a8e8",
+   "enc": "utf16le",
+   "s": "Abstract Error?Access violation at address %p in module '%s'. %s of address %p"
+  },
+  {
+   "va": "0x51a986",
+   "enc": "utf16le",
+   "s": "System Error.  Code: %d."
+  },
+  {
+   "va": "0x51a9c0",
+   "enc": "utf16le",
+   "s": "A call to an OS function failed"
+  },
+  {
+   "va": "0x51aa20",
+   "enc": "utf16le",
+   "s": "1Format '%s' invalid or incompatible with argument"
+  },
+  {
+   "va": "0x51ab0e",
+   "enc": "utf16le",
+   "s": "Write$Error creating variant or safe array)Variant or safe array index out of bounds"
+  },
+  {
+   "va": "0x51abf8",
+   "enc": "utf16le",
+   "s": "Invalid variant type conversion"
+  },
+  {
+   "va": "0x51ac38",
+   "enc": "utf16le",
+   "s": "Invalid variant operation"
+  },
+  {
+   "va": "0x51ac6c",
+   "enc": "utf16le",
+   "s": "Invalid NULL variant operation%Invalid variant operation (%s%.8x)"
+  },
+  {
+   "va": "0x51aeb0",
+   "enc": "utf16le",
+   "s": "Range check error"
+  },
+  {
+   "va": "0x51aed4",
+   "enc": "utf16le",
+   "s": "Integer overflow Invalid floating point operation"
+  },
+  {
+   "va": "0x51afda",
+   "enc": "utf16le",
+   "s": "Invalid pointer operation"
+  },
+  {
+   "va": "0x51b00e",
+   "enc": "utf16le",
+   "s": "Invalid class typecast0Access violation at address %p. %s of address %p"
+  },
+  {
+   "va": "0x51b17a",
+   "enc": "utf16le",
+   "s": "Application Error"
+  },
+  {
+   "va": "0x51b2fc",
+   "enc": "utf16le",
+   "s": "Invalid argument to time encode"
+  },
+  {
+   "va": "0x51b33c",
+   "enc": "utf16le",
+   "s": "Invalid argument to date encode"
+  },
+  {
+   "va": "0x51b398",
+   "enc": "utf16le",
+   "s": "I/O error %d"
+  },
+  {
+   "va": "0x51b3b2",
+   "enc": "utf16le",
+   "s": "File not found"
+  },
+  {
+   "va": "0x51b3d0",
+   "enc": "utf16le",
+   "s": "Invalid filename"
+  },
+  {
+   "va": "0x51b484",
+   "enc": "utf16le",
+   "s": "Invalid numeric input"
+  }
+ ],
+ "algorithm_name": [
+  {
+   "va": "0x45c184",
+   "enc": "ascii",
+   "s": "crCross"
+  },
+  {
+   "va": "0x4a9021",
+   "enc": "ascii",
+   "s": "TDCP_sha1"
+  },
+  {
+   "va": "0x4a9032",
+   "enc": "ascii",
+   "s": "TDCP_sha1"
+  },
+  {
+   "va": "0x4a9444",
+   "enc": "ascii",
+   "s": "SHA1: Not initialized"
+  },
+  {
+   "va": "0x4a95ec",
+   "enc": "ascii",
+   "s": "SHA1: Not initialized"
+  },
+  {
+   "va": "0x4a9ae1",
+   "enc": "ascii",
+   "s": "TDCP_cast128"
+  },
+  {
+   "va": "0x4a9af6",
+   "enc": "ascii",
+   "s": "TDCP_cast128"
+  },
+  {
+   "va": "0x4a9b0d",
+   "enc": "ascii",
+   "s": "Cast128"
+  },
+  {
+   "va": "0x4a9b80",
+   "enc": "ascii",
+   "s": "Cast128"
+  },
+  {
+   "va": "0x4ab06c",
+   "enc": "ascii",
+   "s": "Cast128: Invalid key size - %d"
+  },
+  {
+   "va": "0x4ab10c",
+   "enc": "ascii",
+   "s": "Cast128: Not initialized"
+  },
+  {
+   "va": "0x4ab154",
+   "enc": "ascii",
+   "s": "Cast128: Not initialized"
+  },
+  {
+   "va": "0x4ab264",
+   "enc": "ascii",
+   "s": "Cast128: Not initialized"
+  },
+  {
+   "va": "0x4ab380",
+   "enc": "ascii",
+   "s": "Cast128: Not initialized"
+  },
+  {
+   "va": "0x4ab420",
+   "enc": "ascii",
+   "s": "Cast128: Not initialized"
+  },
+  {
+   "va": "0x4ab4c4",
+   "enc": "ascii",
+   "s": "Cast128: Not initialized"
+  },
+  {
+   "va": "0x4ab5a9",
+   "enc": "ascii",
+   "s": "TDCP_haval"
+  },
+  {
+   "va": "0x4ab5ba",
+   "enc": "ascii",
+   "s": "TDCP_havald"
+  },
+  {
+   "va": "0x4ab5cf",
+   "enc": "ascii",
+   "s": "Haval"
+  },
+  {
+   "va": "0x4ab630",
+   "enc": "ascii",
+   "s": "Haval"
+  },
+  {
+   "va": "0x4ad374",
+   "enc": "ascii",
+   "s": "Haval: Not initialized"
+  },
+  {
+   "va": "0x4ad6e0",
+   "enc": "ascii",
+   "s": "Haval: Not initialized"
+  },
+  {
+   "va": "0x4ad7d1",
+   "enc": "ascii",
+   "s": "TDCP_rijndael"
+  },
+  {
+   "va": "0x4ad7e6",
+   "enc": "ascii",
+   "s": "TDCP_rijndael|"
+  },
+  {
+   "va": "0x4ad7fe",
+   "enc": "ascii",
+   "s": "Rijndael"
+  },
+  {
+   "va": "0x4ad870",
+   "enc": "ascii",
+   "s": "Rijndael"
+  },
+  {
+   "va": "0x4ae1f0",
+   "enc": "ascii",
+   "s": "Rijndael: Invalid key size - %d"
+  },
+  {
+   "va": "0x4ae2ac",
+   "enc": "ascii",
+   "s": "Rijndael: Not initialized"
+  },
+  {
+   "va": "0x4ae2f4",
+   "enc": "ascii",
+   "s": "Rijndael: Not initialized"
+  },
+  {
+   "va": "0x4ae404",
+   "enc": "ascii",
+   "s": "Rijndael: Not initialized"
+  },
+  {
+   "va": "0x4ae520",
+   "enc": "ascii",
+   "s": "Rijndael: Not initialized"
+  },
+  {
+   "va": "0x4ae5c0",
+   "enc": "ascii",
+   "s": "Rijndael: Not initialized"
+  },
+  {
+   "va": "0x4ae664",
+   "enc": "ascii",
+   "s": "Rijndael: Not initialized"
+  },
+  {
+   "va": "0x4ae7d0",
+   "enc": "ascii",
+   "s": "RipeMD-160"
+  },
+  {
+   "va": "0x4b12cd",
+   "enc": "ascii",
+   "s": "TDCP_gost"
+  },
+  {
+   "va": "0x4b12de",
+   "enc": "ascii",
+   "s": "TDCP_gostx"
+  },
+  {
+   "va": "0x4b1dbc",
+   "enc": "ascii",
+   "s": "Gost: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b1e58",
+   "enc": "ascii",
+   "s": "Gost: Not initialized"
+  },
+  {
+   "va": "0x4b1e9c",
+   "enc": "ascii",
+   "s": "Gost: Not initialized"
+  },
+  {
+   "va": "0x4b1fa8",
+   "enc": "ascii",
+   "s": "Gost: Not initialized"
+  },
+  {
+   "va": "0x4b20c0",
+   "enc": "ascii",
+   "s": "Gost: Not initialized"
+  },
+  {
+   "va": "0x4b215c",
+   "enc": "ascii",
+   "s": "Gost: Not initialized"
+  },
+  {
+   "va": "0x4b21fc",
+   "enc": "ascii",
+   "s": "Gost: Not initialized"
+  },
+  {
+   "va": "0x4b22ed",
+   "enc": "ascii",
+   "s": "TDCP_misty1"
+  },
+  {
+   "va": "0x4b22fe",
+   "enc": "ascii",
+   "s": "TDCP_misty1"
+  },
+  {
+   "va": "0x4b2314",
+   "enc": "ascii",
+   "s": "Misty1"
+  },
+  {
+   "va": "0x4b2384",
+   "enc": "ascii",
+   "s": "Misty1"
+  },
+  {
+   "va": "0x4b28e8",
+   "enc": "ascii",
+   "s": "Misty1: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b2988",
+   "enc": "ascii",
+   "s": "Misty1: Not initialized"
+  },
+  {
+   "va": "0x4b29cc",
+   "enc": "ascii",
+   "s": "Misty1: Not initialized"
+  },
+  {
+   "va": "0x4b2ad8",
+   "enc": "ascii",
+   "s": "Misty1: Not initialized"
+  },
+  {
+   "va": "0x4b2bf0",
+   "enc": "ascii",
+   "s": "Misty1: Not initialized"
+  },
+  {
+   "va": "0x4b2c8c",
+   "enc": "ascii",
+   "s": "Misty1: Not initialized"
+  },
+  {
+   "va": "0x4b2d2c",
+   "enc": "ascii",
+   "s": "Misty1: Not initialized"
+  },
+  {
+   "va": "0x4b2e1d",
+   "enc": "ascii",
+   "s": "TDCP_twofish"
+  },
+  {
+   "va": "0x4b2e32",
+   "enc": "ascii",
+   "s": "TDCP_twofish"
+  },
+  {
+   "va": "0x4b2e49",
+   "enc": "ascii",
+   "s": "Twofish"
+  },
+  {
+   "va": "0x4b3188",
+   "enc": "ascii",
+   "s": "Twofish"
+  },
+  {
+   "va": "0x4b4124",
+   "enc": "ascii",
+   "s": "Twofish: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b41f0",
+   "enc": "ascii",
+   "s": "Twofish: Not initialized"
+  },
+  {
+   "va": "0x4b4238",
+   "enc": "ascii",
+   "s": "Twofish: Not initialized"
+  },
+  {
+   "va": "0x4b4348",
+   "enc": "ascii",
+   "s": "Twofish: Not initialized"
+  },
+  {
+   "va": "0x4b4464",
+   "enc": "ascii",
+   "s": "Twofish: Not initialized"
+  },
+  {
+   "va": "0x4b4504",
+   "enc": "ascii",
+   "s": "Twofish: Not initialized"
+  },
+  {
+   "va": "0x4b45a8",
+   "enc": "ascii",
+   "s": "Twofish: Not initialized"
+  },
+  {
+   "va": "0x4b4791",
+   "enc": "ascii",
+   "s": "TDCP_idea"
+  },
+  {
+   "va": "0x4b47a2",
+   "enc": "ascii",
+   "s": "TDCP_idea<GK"
+  },
+  {
+   "va": "0x4b5060",
+   "enc": "ascii",
+   "s": "IDEA: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b5110",
+   "enc": "ascii",
+   "s": "IDEA: Not initialized"
+  },
+  {
+   "va": "0x4b5154",
+   "enc": "ascii",
+   "s": "IDEA: Not initialized"
+  },
+  {
+   "va": "0x4b5260",
+   "enc": "ascii",
+   "s": "IDEA: Not initialized"
+  },
+  {
+   "va": "0x4b5378",
+   "enc": "ascii",
+   "s": "IDEA: Not initialized"
+  },
+  {
+   "va": "0x4b5414",
+   "enc": "ascii",
+   "s": "IDEA: Not initialized"
+  },
+  {
+   "va": "0x4b54b4",
+   "enc": "ascii",
+   "s": "IDEA: Not initialized"
+  },
+  {
+   "va": "0x4b55a5",
+   "enc": "ascii",
+   "s": "TDCP_blowfish"
+  },
+  {
+   "va": "0x4b55ba",
+   "enc": "ascii",
+   "s": "TDCP_blowfishPUK"
+  },
+  {
+   "va": "0x4b55d2",
+   "enc": "ascii",
+   "s": "Blowfish"
+  },
+  {
+   "va": "0x4b5644",
+   "enc": "ascii",
+   "s": "Blowfish"
+  },
+  {
+   "va": "0x4b6478",
+   "enc": "ascii",
+   "s": "Blowfish: Invalid key size - %d"
+  },
+  {
+   "va": "0x4b652c",
+   "enc": "ascii",
+   "s": "Blowfish: Not initialized"
+  },
+  {
+   "va": "0x4b6574",
+   "enc": "ascii",
+   "s": "Blowfish: Not initialized"
+  },
+  {
+   "va": "0x4b6684",
+   "enc": "ascii",
+   "s": "Blowfish: Not initialized"
+  },
+  {
+   "va": "0x4b67a0",
+   "enc": "ascii",
+   "s": "Blowfish: Not initialized"
+  },
+  {
+   "va": "0x4b6840",
+   "enc": "ascii",
+   "s": "Blowfish: Not initialized"
+  },
+  {
+   "va": "0x4b68e4",
+   "enc": "ascii",
+   "s": "Blowfish: Not initialized"
+  },
+  {
+   "va": "0x4e4310",
+   "enc": "ascii",
+   "s": "DCP_sha11"
+  },
+  {
+   "va": "0x4e4320",
+   "enc": "ascii",
+   "s": "DCP_cast1281 "
+  },
+  {
+   "va": "0x4e4333",
+   "enc": "ascii",
+   "s": "DCP_haval1$"
+  },
+  {
+   "va": "0x4e4344",
+   "enc": "ascii",
+   "s": "DCP_rijndael1("
+  },
+  {
+   "va": "0x4e436a",
+   "enc": "ascii",
+   "s": "DCP_gost10"
+  },
+  {
+   "va": "0x4e437a",
+   "enc": "ascii",
+   "s": "DCP_misty114"
+  },
+  {
+   "va": "0x4e438c",
+   "enc": "ascii",
+   "s": "DCP_twofish18"
+  },
+  {
+   "va": "0x4e439f",
+   "enc": "ascii",
+   "s": "DCP_idea1<"
+  },
+  {
+   "va": "0x4e43af",
+   "enc": "ascii",
+   "s": "DCP_blowfish1@"
+  },
+  {
+   "va": "0x4eebd3",
+   "enc": "ascii",
+   "s": "P~AeS"
+  },
+  {
+   "va": "0x4ef7d2",
+   "enc": "ascii",
+   "s": "PQAeS~"
+  },
+  {
+   "va": "0x4efce0",
+   "enc": "ascii",
+   "s": "8$4,6-9'$6.:*?#1pHhX~AeSlZrNbS"
+  },
+  {
+   "va": "0x4f08e0",
+   "enc": "ascii",
+   "s": "$4,8-9'66.:$?#1*HhXpAeS~ZrNlS"
+  },
+  {
+   "va": "0x51bbe6",
+   "enc": "ascii",
+   "s": "oBlowfish"
+  },
+  {
+   "va": "0x51bc13",
+   "enc": "ascii",
+   "s": "1Twofish"
+  },
+  {
+   "va": "0x51bc1d",
+   "enc": "ascii",
+   "s": "NMisty1"
+  },
+  {
+   "va": "0x51bc36",
+   "enc": "ascii",
+   "s": "WRijndael"
+  },
+  {
+   "va": "0x51bc41",
+   "enc": "ascii",
+   "s": "iHaval"
+  },
+  {
+   "va": "0x51bc4a",
+   "enc": "ascii",
+   "s": "Cast128"
+  },
+  {
+   "va": "0x51e45a",
+   "enc": "ascii",
+   "s": "<p><b>Omziff</b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael (also known as AES/Rijndael), and Twofish</b>. "
+  },
+  {
+   "va": "0x51ee89",
+   "enc": "ascii",
+   "s": "<p><b>Omziff</b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael (also known as AES/Rijndael), and Twofish</b>. "
+  },
+  {
+   "va": "0x522341",
+   "enc": "ascii",
+   "s": "TDCP_sha1"
+  },
+  {
+   "va": "0x52234b",
+   "enc": "ascii",
+   "s": "DCP_sha11"
+  },
+  {
+   "va": "0x522381",
+   "enc": "ascii",
+   "s": "TDCP_cast128"
+  },
+  {
+   "va": "0x52238e",
+   "enc": "ascii",
+   "s": "DCP_cast1281"
+  },
+  {
+   "va": "0x5223a6",
+   "enc": "ascii",
+   "s": "Cast128"
+  },
+  {
+   "va": "0x5223d8",
+   "enc": "ascii",
+   "s": "TDCP_haval"
+  },
+  {
+   "va": "0x5223e3",
+   "enc": "ascii",
+   "s": "DCP_haval1"
+  },
+  {
+   "va": "0x5223f9",
+   "enc": "ascii",
+   "s": "Haval"
+  },
+  {
+   "va": "0x52241b",
+   "enc": "ascii",
+   "s": "TDCP_rijndael"
+  },
+  {
+   "va": "0x522429",
+   "enc": "ascii",
+   "s": "DCP_rijndael1"
+  },
+  {
+   "va": "0x522442",
+   "enc": "ascii",
+   "s": "Rijndael"
+  },
+  {
+   "va": "0x522499",
+   "enc": "ascii",
+   "s": "RipeMD-160"
+  },
+  {
+   "va": "0x5224c0",
+   "enc": "ascii",
+   "s": "TDCP_gost"
+  },
+  {
+   "va": "0x5224ca",
+   "enc": "ascii",
+   "s": "DCP_gost1"
+  },
+  {
+   "va": "0x52250e",
+   "enc": "ascii",
+   "s": "TDCP_misty1"
+  },
+  {
+   "va": "0x52251a",
+   "enc": "ascii",
+   "s": "DCP_misty11"
+  },
+  {
+   "va": "0x522531",
+   "enc": "ascii",
+   "s": "Misty1"
+  },
+  {
+   "va": "0x522562",
+   "enc": "ascii",
+   "s": "TDCP_twofish"
+  },
+  {
+   "va": "0x52256f",
+   "enc": "ascii",
+   "s": "DCP_twofish1"
+  },
+  {
+   "va": "0x522587",
+   "enc": "ascii",
+   "s": "Twofish"
+  },
+  {
+   "va": "0x5225ba",
+   "enc": "ascii",
+   "s": "TDCP_idea"
+  },
+  {
+   "va": "0x5225c4",
+   "enc": "ascii",
+   "s": "DCP_idea1"
+  },
+  {
+   "va": "0x522608",
+   "enc": "ascii",
+   "s": "TDCP_blowfish"
+  },
+  {
+   "va": "0x522616",
+   "enc": "ascii",
+   "s": "DCP_blowfish1"
+  },
+  {
+   "va": "0x52262f",
+   "enc": "ascii",
+   "s": "Blowfish"
+  }
+ ],
+ "hash_or_digest": [
+  {
+   "va": "0x4a984b",
+   "enc": "ascii",
+   "s": "TDCP_hashX"
+  },
+  {
+   "va": "0x4a985a",
+   "enc": "ascii",
+   "s": "TDCP_hash"
+  },
+  {
+   "va": "0x4a98b7",
+   "enc": "ascii",
+   "s": "HashSize"
+  },
+  {
+   "va": "0x4e4834",
+   "enc": "ascii",
+   "s": "TabHash@"
+  },
+  {
+   "va": "0x4e486e",
+   "enc": "ascii",
+   "s": "HashGrpL"
+  },
+  {
+   "va": "0x4e48fb",
+   "enc": "ascii",
+   "s": "HHashBtnl"
+  },
+  {
+   "va": "0x4e4caa",
+   "enc": "ascii",
+   "s": "HHashBtnClick"
+  },
+  {
+   "va": "0x5209dd",
+   "enc": "ascii",
+   "s": "TabHash"
+  },
+  {
+   "va": "0x5209ee",
+   "enc": "ascii",
+   "s": "TabHash"
+  },
+  {
+   "va": "0x520c99",
+   "enc": "ascii",
+   "s": "Create File Hash"
+  },
+  {
+   "va": "0x520d61",
+   "enc": "ascii",
+   "s": "HashGrp"
+  },
+  {
+   "va": "0x520da2",
+   "enc": "ascii",
+   "s": "Create File Hash "
+  },
+  {
+   "va": "0x52144e",
+   "enc": "ascii",
+   "s": "HHashBtn"
+  },
+  {
+   "va": "0x52146e",
+   "enc": "ascii",
+   "s": "&Hash"
+  },
+  {
+   "va": "0x521488",
+   "enc": "ascii",
+   "s": "HHashBtnClick"
+  },
+  {
+   "va": "0x521834",
+   "enc": "ascii",
+   "s": "Create File Hash"
+  },
+  {
+   "va": "0x522365",
+   "enc": "ascii",
+   "s": "HashSize"
+  },
+  {
+   "va": "0x5223ff",
+   "enc": "ascii",
+   "s": "HashSize"
+  },
+  {
+   "va": "0x5224a4",
+   "enc": "ascii",
+   "s": "HashSize"
+  }
+ ],
+ "split_join": [
+  {
+   "va": "0x426501",
+   "enc": "ascii",
+   "s": "pmMergePenNot"
+  },
+  {
+   "va": "0x42651c",
+   "enc": "ascii",
+   "s": "pmMergeNotPen"
+  },
+  {
+   "va": "0x426537",
+   "enc": "ascii",
+   "s": "pmMerge"
+  },
+  {
+   "va": "0x42653f",
+   "enc": "ascii",
+   "s": "pmNotMerge"
+  },
+  {
+   "va": "0x45c240",
+   "enc": "ascii",
+   "s": "crHSplit"
+  },
+  {
+   "va": "0x45c254",
+   "enc": "ascii",
+   "s": "crVSplit"
+  },
+  {
+   "va": "0x46e67a",
+   "enc": "ascii",
+   "s": "AutoMerge"
+  },
+  {
+   "va": "0x4e478b",
+   "enc": "ascii",
+   "s": "TabSplit"
+  },
+  {
+   "va": "0x4e49c5",
+   "enc": "ascii",
+   "s": "FileSplitBtn"
+  },
+  {
+   "va": "0x4e4cf2",
+   "enc": "ascii",
+   "s": "FileSplitBtnClick"
+  },
+  {
+   "va": "0x4e7344",
+   "enc": "ascii",
+   "s": "Omziff Main File (*.omf)|*.omf"
+  },
+  {
+   "va": "0x4e79ac",
+   "enc": "ascii",
+   "s": "You need this file to rejoin split files with .oss extension!!!"
+  },
+  {
+   "va": "0x51e562",
+   "enc": "ascii",
+   "s": "<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies."
+  },
+  {
+   "va": "0x51ea07",
+   "enc": "ascii",
+   "s": "<p><b>FILE SPLITTER USAGE:</b>"
+  },
+  {
+   "va": "0x51ea27",
+   "enc": "ascii",
+   "s": "<p>Split larger files into smaller segments for various purposes: to store on floppy disks, email, etc. The files are split into segements which you specify the size of, and then the output is portioned off into files with an .oss extension. The main file, which contains the rejoin details, has an .omf extension. Do not modify or delete it!"
+  },
+  {
+   "va": "0x51ef91",
+   "enc": "ascii",
+   "s": "<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies."
+  },
+  {
+   "va": "0x51f436",
+   "enc": "ascii",
+   "s": "<p><b>FILE SPLITTER USAGE:</b>"
+  },
+  {
+   "va": "0x51f456",
+   "enc": "ascii",
+   "s": "<p>Split larger files into smaller segments for various purposes: to store on floppy disks, email, etc. The files are split into segements which you specify the size of, and then the output is portioned off into files with an .oss extension. The main file, which contains the rejoin details, has an .omf extension. Do not modify or delete it!"
+  },
+  {
+   "va": "0x52022b",
+   "enc": "ascii",
+   "s": "TabSplit"
+  },
+  {
+   "va": "0x52023d",
+   "enc": "ascii",
+   "s": "TabSplit"
+  },
+  {
+   "va": "0x5204e9",
+   "enc": "ascii",
+   "s": "File Segment Size:"
+  },
+  {
+   "va": "0x520742",
+   "enc": "ascii",
+   "s": "Split and Rejoin Files"
+  },
+  {
+   "va": "0x52076c",
+   "enc": "ascii",
+   "s": "+Split Files To Span Several Floppy Disks..."
+  },
+  {
+   "va": "0x52090a",
+   "enc": "ascii",
+   "s": "Split File"
+  },
+  {
+   "va": "0x520916",
+   "enc": "ascii",
+   "s": "Rejoin Files"
+  },
+  {
+   "va": "0x52093d",
+   "enc": "ascii",
+   "s": "FileSplitBtn"
+  },
+  {
+   "va": "0x520979",
+   "enc": "ascii",
+   "s": "FileSplitBtnClick"
+  },
+  {
+   "va": "0x5217d1",
+   "enc": "ascii",
+   "s": "Split File"
+  },
+  {
+   "va": "0x521806",
+   "enc": "ascii",
+   "s": "Split"
+  },
+  {
+   "va": "0x52762f",
+   "enc": "ascii",
+   "s": "%Omziff Main File|*.omf|Exe File|*.exe"
+  }
+ ],
+ "shred": [
+  {
+   "va": "0x432f66",
+   "enc": "ascii",
+   "s": "ofOverwritePrompt"
+  },
+  {
+   "va": "0x451b6a",
+   "enc": "ascii",
+   "s": "PasswordChar"
+  },
+  {
+   "va": "0x4e42e4",
+   "enc": "ascii",
+   "s": "TabShred"
+  },
+  {
+   "va": "0x4e46b9",
+   "enc": "ascii",
+   "s": "CPassphraseLbl"
+  },
+  {
+   "va": "0x4e46ce",
+   "enc": "ascii",
+   "s": "CPassphraseBox"
+  },
+  {
+   "va": "0x4e4730",
+   "enc": "ascii",
+   "s": "RPasswBtn"
+  },
+  {
+   "va": "0x4e4b88",
+   "enc": "ascii",
+   "s": "RPasswBtnClick"
+  },
+  {
+   "va": "0x4e5e94",
+   "enc": "ascii",
+   "s": "Incorrect passphrase"
+  },
+  {
+   "va": "0x4e608c",
+   "enc": "ascii",
+   "s": "Omziff Passphrase:"
+  },
+  {
+   "va": "0x4e689c",
+   "enc": "ascii",
+   "s": "error: can't shred "
+  },
+  {
+   "va": "0x4e6900",
+   "enc": "ascii",
+   "s": "Shredding "
+  },
+  {
+   "va": "0x4e6914",
+   "enc": "ascii",
+   "s": "error: couldn't shred "
+  },
+  {
+   "va": "0x4e6ad0",
+   "enc": "ascii",
+   "s": "Once a file is shredded, it is"
+  },
+  {
+   "va": "0x4e6b30",
+   "enc": "ascii",
+   "s": "finished shredding: "
+  },
+  {
+   "va": "0x51ced3",
+   "enc": "ascii",
+   "s": "CPassphraseLbl"
+  },
+  {
+   "va": "0x51cf0a",
+   "enc": "ascii",
+   "s": "%Enter Passphrase/Password (optional):"
+  },
+  {
+   "va": "0x51d10a",
+   "enc": "ascii",
+   "s": "CPassphraseBox"
+  },
+  {
+   "va": "0x51d13e",
+   "enc": "ascii",
+   "s": "-Enter password associated with encrypted file"
+  },
+  {
+   "va": "0x51d17d",
+   "enc": "ascii",
+   "s": "PasswordChar"
+  },
+  {
+   "va": "0x51d2a0",
+   "enc": "ascii",
+   "s": "Show password"
+  },
+  {
+   "va": "0x51d5ba",
+   "enc": "ascii",
+   "s": "Random Password Generator"
+  },
+  {
+   "va": "0x51d6ca",
+   "enc": "ascii",
+   "s": "Generate Password "
+  },
+  {
+   "va": "0x51d71f",
+   "enc": "ascii",
+   "s": "Generate Random Password:"
+  },
+  {
+   "va": "0x51d90e",
+   "enc": "ascii",
+   "s": "Generate a password to use"
+  },
+  {
+   "va": "0x51d95c",
+   "enc": "ascii",
+   "s": "RPasswBtn"
+  },
+  {
+   "va": "0x51d99b",
+   "enc": "ascii",
+   "s": "RPasswBtnClick"
+  },
+  {
+   "va": "0x51dc71",
+   "enc": "ascii",
+   "s": "TabShred"
+  },
+  {
+   "va": "0x51dc83",
+   "enc": "ascii",
+   "s": "TabShred"
+  },
+  {
+   "va": "0x51e1ae",
+   "enc": "ascii",
+   "s": "Number of Shreds:"
+  },
+  {
+   "va": "0x51e1f6",
+   "enc": "ascii",
+   "s": "&Shred!"
+  },
+  {
+   "va": "0x51e562",
+   "enc": "ascii",
+   "s": "<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies."
+  },
+  {
+   "va": "0x51e654",
+   "enc": "ascii",
+   "s": "<p>Simply choose both an algorithm and an input file to generate an encrypted output file from, and then process the resulting output file. Omziff also generates random passhrases as well."
+  },
+  {
+   "va": "0x51e811",
+   "enc": "ascii",
+   "s": "3) If you choose to use a passphrase, use the passphrase generator to create a random one for you. Use the save button to save it as a textfile."
+  },
+  {
+   "va": "0x51e8f2",
+   "enc": "ascii",
+   "s": "<p><b>PASSWORD GENERATOR USAGE:</b>"
+  },
+  {
+   "va": "0x51e917",
+   "enc": "ascii",
+   "s": "<p>Use the password generator to create a random password for added security between 3 and 20 characters in length."
+  },
+  {
+   "va": "0x51e98c",
+   "enc": "ascii",
+   "s": "<p><b>FILE SHREDDER USAGE:</b>"
+  },
+  {
+   "va": "0x51ef91",
+   "enc": "ascii",
+   "s": "<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies."
+  },
+  {
+   "va": "0x51f083",
+   "enc": "ascii",
+   "s": "<p>Simply choose both an algorithm and an input file to generate an encrypted output file from, and then process the resulting output file. Omziff also generates random passhrases as well."
+  },
+  {
+   "va": "0x51f240",
+   "enc": "ascii",
+   "s": "3) If you choose to use a passphrase, use the passphrase generator to create a random one for you. Use the save button to save it as a textfile."
+  },
+  {
+   "va": "0x51f321",
+   "enc": "ascii",
+   "s": "<p><b>PASSWORD GENERATOR USAGE:</b>"
+  },
+  {
+   "va": "0x51f346",
+   "enc": "ascii",
+   "s": "<p>Use the password generator to create a random password for added security between 3 and 20 characters in length."
+  },
+  {
+   "va": "0x51f3bb",
+   "enc": "ascii",
+   "s": "<p><b>FILE SHREDDER USAGE:</b>"
+  },
+  {
+   "va": "0x521701",
+   "enc": "ascii",
+   "s": "Generate Password"
+  },
+  {
+   "va": "0x52173d",
+   "enc": "ascii",
+   "s": "Password"
+  },
+  {
+   "va": "0x52176e",
+   "enc": "ascii",
+   "s": "Shred File"
+  },
+  {
+   "va": "0x5217a3",
+   "enc": "ascii",
+   "s": "Shred"
+  }
+ ],
+ "decoy_append": [
+  {
+   "va": "0x4dbc88",
+   "enc": "ascii",
+   "s": "acoAutoAppend"
+  },
+  {
+   "va": "0x4e4a96",
+   "enc": "ascii",
+   "s": "DecoyEdit"
+  },
+  {
+   "va": "0x4e4aa6",
+   "enc": "ascii",
+   "s": "BtnDecoy"
+  },
+  {
+   "va": "0x4e4d83",
+   "enc": "ascii",
+   "s": "BtnDecoyClick"
+  },
+  {
+   "va": "0x51eb7f",
+   "enc": "ascii",
+   "s": "<p><b>FILE APPEND:</b>"
+  },
+  {
+   "va": "0x51eb97",
+   "enc": "ascii",
+   "s": "<p>For convenience, append the contents of one file to the end of another. This is useful for hiding encrypted, sensitive files at the end of other ones."
+  },
+  {
+   "va": "0x51ec32",
+   "enc": "ascii",
+   "s": "<p><b>MAKE DECOY FILES:</b>"
+  },
+  {
+   "va": "0x51ec4f",
+   "enc": "ascii",
+   "s": "<p>Creating a directory full of useless files to obfuscate a hidden, sensitive file, can be a helpful practice. These \"dummy\" files look like binary files, and might do a good job at throwing others off the trail of your real hidden files."
+  },
+  {
+   "va": "0x51f5ae",
+   "enc": "ascii",
+   "s": "<p><b>FILE APPEND:</b>"
+  },
+  {
+   "va": "0x51f5c6",
+   "enc": "ascii",
+   "s": "<p>For convenience, append the contents of one file to the end of another. This is useful for hiding encrypted, sensitive files at the end of other ones."
+  },
+  {
+   "va": "0x51f661",
+   "enc": "ascii",
+   "s": "<p><b>MAKE DECOY FILES:</b>"
+  },
+  {
+   "va": "0x51f67e",
+   "enc": "ascii",
+   "s": "<p>Creating a directory full of useless files to obfuscate a hidden, sensitive file, can be a helpful practice. These \"dummy\" files look like binary files, and might do a good job at throwing others off the trail of your real hidden files."
+  },
+  {
+   "va": "0x51ff41",
+   "enc": "ascii",
+   "s": "Make Decoy Files"
+  },
+  {
+   "va": "0x51ff89",
+   "enc": "ascii",
+   "s": "File Append "
+  },
+  {
+   "va": "0x520043",
+   "enc": "ascii",
+   "s": "DecoyEdit"
+  },
+  {
+   "va": "0x520093",
+   "enc": "ascii",
+   "s": "BtnDecoy"
+  },
+  {
+   "va": "0x5200d1",
+   "enc": "ascii",
+   "s": "BtnDecoyClick"
+  },
+  {
+   "va": "0x52013b",
+   "enc": "ascii",
+   "s": "Append This File"
+  }
+ ],
+ "magic_or_marker": [
+  {
+   "va": "0x4e608c",
+   "enc": "ascii",
+   "s": "Omziff Passphrase:"
+  },
+  {
+   "va": "0x4e688c",
+   "enc": "ascii",
+   "s": "Omziff"
+  },
+  {
+   "va": "0x4e6b20",
+   "enc": "ascii",
+   "s": "Omziff"
+  },
+  {
+   "va": "0x4e6e4c",
+   "enc": "ascii",
+   "s": "http:www.xtort.net"
+  },
+  {
+   "va": "0x4e7344",
+   "enc": "ascii",
+   "s": "Omziff Main File (*.omf)|*.omf"
+  },
+  {
+   "va": "0x4e7964",
+   "enc": "ascii",
+   "s": "Omziff Main File"
+  },
+  {
+   "va": "0x4e7a18",
+   "enc": "ascii",
+   "s": "OMZIFF MAIN FILE"
+  },
+  {
+   "va": "0x4e7bd8",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e7de0",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e7f38",
+   "enc": "ascii",
+   "s": "C:\\Documents and Settings\\kenny\\My Documents\\APROJECTS\\Dev\\Omziff\\Omziff v3.3\\Unit1.pas"
+  },
+  {
+   "va": "0x4e8420",
+   "enc": "ascii",
+   "s": "http://www.xtort.net ~ K. Heimbuch ...big thanks: David Barton, JEDI VCL"
+  },
+  {
+   "va": "0x4e846c",
+   "enc": "ascii",
+   "s": "omziff v3.3"
+  },
+  {
+   "va": "0x4e8b1c",
+   "enc": "ascii",
+   "s": "Omziff"
+  },
+  {
+   "va": "0x51b4ee",
+   "enc": "ascii",
+   "s": "Omziff"
+  },
+  {
+   "va": "0x51bcb4",
+   "enc": "ascii",
+   "s": "Omziff"
+  },
+  {
+   "va": "0x51e45a",
+   "enc": "ascii",
+   "s": "<p><b>Omziff</b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael (also known as AES/Rijndael), and Twofish</b>. "
+  },
+  {
+   "va": "0x51e562",
+   "enc": "ascii",
+   "s": "<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies."
+  },
+  {
+   "va": "0x51e654",
+   "enc": "ascii",
+   "s": "<p>Simply choose both an algorithm and an input file to generate an encrypted output file from, and then process the resulting output file. Omziff also generates random passhrases as well."
+  },
+  {
+   "va": "0x51edf6",
+   "enc": "ascii",
+   "s": "<p><b>For contact details or more free software, please visit:</b> <link>xtort.net</link>"
+  },
+  {
+   "va": "0x51ee89",
+   "enc": "ascii",
+   "s": "<p><b>Omziff</b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael (also known as AES/Rijndael), and Twofish</b>. "
+  },
+  {
+   "va": "0x51ef91",
+   "enc": "ascii",
+   "s": "<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies."
+  },
+  {
+   "va": "0x51f083",
+   "enc": "ascii",
+   "s": "<p>Simply choose both an algorithm and an input file to generate an encrypted output file from, and then process the resulting output file. Omziff also generates random passhrases as well."
+  },
+  {
+   "va": "0x51f825",
+   "enc": "ascii",
+   "s": "<p><b>For contact details or more free software, please visit:</b> <link>xtort.net</link>"
+  },
+  {
+   "va": "0x52277b",
+   "enc": "ascii",
+   "s": "Omziff"
+  },
+  {
+   "va": "0x52762f",
+   "enc": "ascii",
+   "s": "%Omziff Main File|*.omf|Exe File|*.exe"
+  }
+ ]
+}

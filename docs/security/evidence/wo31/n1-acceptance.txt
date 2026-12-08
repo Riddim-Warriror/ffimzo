@@ -1,0 +1,7 @@
+(b) dangling symlink: exit=1 symlink_preserved=True referent_created=False
+(b) stderr: error: output <repo>/target/wo31-tmp/n1-mw_6592z/existing-link already exists (use --force to overwrite)
+(b) directory entries: ['existing-link']
+(a) concurrent creator: exit=1 before=0971cf5577be6109 after=0971cf5577be6109 bytes=49
+(a) stderr: error: writing <repo>/target/wo31-tmp/n1-mw_6592z/concurrent.bin: output already exists: <repo>/target/wo31-tmp/n1-mw_6592z/concurrent.bin
+(a) canary preserved: True
+WO31 N1 ACCEPTANCE: both WO30 clobber paths now refused with no data loss

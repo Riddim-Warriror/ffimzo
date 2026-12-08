@@ -1,0 +1,15 @@
+$ bash scripts/temp_hygiene_selftest.sh
+PASS  clean: an empty directory scans clean
+PASS  current dir temp: planted '.ffimzo-tmp-1234-deadbeef' is flagged
+PASS  legacy dir temp: planted '.omziff-tmp-1234-deadbeef' is flagged
+PASS  current stage: planted '.ffimzo-new-cafe' is flagged
+PASS  legacy stage: planted '.omziff-new-cafe' is flagged
+PASS  current rand temp: planted '.noise.bin.ffimzo-rand-abc123' is flagged
+PASS  legacy rand temp: planted '.noise.bin.omziff-rand-abc123' is flagged
+PASS  classic .tmp: planted '.tmp1234' is flagged
+PASS  ordinary output: 'cipher.ffimzo' is ignored
+PASS  ordinary output: 'noise.bin' is ignored
+
+hygiene self-test: 10 passed, 0 failed
+SELFTEST PASS
+EXIT_CODE=0

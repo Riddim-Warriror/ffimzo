@@ -1,0 +1,22 @@
+Section entropy, packed vs unpacked (Shannon bits/byte over stored bytes).
+
+Basis note (the two columns use DIFFERENT ranges):
+  * raw_size / packed column = the PACKED file's on-disk section size (SizeOfRawData),
+    and entropy is over exactly those packed raw bytes.
+  * unpacked column = entropy over the recovered section's VirtualSize bytes
+    (PointerToRawData==VirtualAddress and SizeOfRawData==VirtualSize in the normalised
+    .pe, so offset==RVA). E.g. CODE raw basis 353792 B (packed) vs 950272 B (unpacked).
+
+section    rva        packed_raw     packed   unpacked
+CODE       0x00001000     353792     7.9994     6.5643
+DATA       0x000e9000      29184     7.9804     6.5750
+BSS        0x000f5000          0     0.0000     0.0000
+.idata     0x000f9000       4096     7.7413     4.5917
+.tls       0x000fc000          0     0.0000     0.0000
+.rdata     0x000fd000        512     0.2069     0.0340
+.reloc     0x000fe000          0     0.0000     0.0000
+.rsrc      0x0010e000      28160     7.3592     4.7053
+
+artifacts:
+  vendor/omziff/analysis/Omziff.unpacked.mem  sha256 bfaae4811cb1056a96a5ec60f62a35c340ba6e718844db7661e052a467b16354  (1224704 bytes)
+  vendor/omziff/analysis/Omziff.unpacked.pe  sha256 452aeb2c8f2304c784e3b9df07f8c9694465a2f5374684dd68cc59c9151ff33c

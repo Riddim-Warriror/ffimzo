@@ -1,0 +1,77 @@
+{
+  "time_utc": "2026-11-04T03:47:09.799393+00:00",
+  "platform": "Linux only; Windows unbuilt/untested; no physical erasure tested",
+  "results": [
+    {
+      "name": "host",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/host.txt"
+    },
+    {
+      "name": "cargo-test",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/cargo-test.txt"
+    },
+    {
+      "name": "cargo-test-ignored",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/cargo-test-ignored.txt"
+    },
+    {
+      "name": "cargo-fmt",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/cargo-fmt.txt"
+    },
+    {
+      "name": "cargo-clippy",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/cargo-clippy.txt"
+    },
+    {
+      "name": "cargo-build",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/cargo-build.txt"
+    },
+    {
+      "name": "cli-acceptance",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/cli-acceptance.txt"
+    },
+    {
+      "name": "shred-help",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/shred-help.txt"
+    },
+    {
+      "name": "encrypt-aes256gcm",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/encrypt-aes256gcm.txt"
+    },
+    {
+      "name": "interop-aes256gcm",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/interop-aes256gcm.txt"
+    },
+    {
+      "name": "encrypt-xchacha20poly1305",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/encrypt-xchacha20poly1305.txt"
+    },
+    {
+      "name": "interop-xchacha20poly1305",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/interop-xchacha20poly1305.txt"
+    },
+    {
+      "name": "shred-media-sample",
+      "exit_code": 0,
+      "log": "docs/security/evidence/phase6/shred-media-sample.txt"
+    }
+  ],
+  "test_totals": {
+    "passed": 119,
+    "failed": 0,
+    "ignored": 2
+  },
+  "binary_sha256": "db61ed2b0d422b03c7396714de645a6fc9daa2910d96a935527a4f6e207db4ea"
+}

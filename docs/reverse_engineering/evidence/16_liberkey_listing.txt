@@ -1,0 +1,179 @@
+
+7-Zip 25.01 (arm64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03
+ 64-bit arm_v:8-A locale=en_US.UTF-8 Threads:4 OPEN_MAX:4096, ASM
+
+Scanning the drive for archives:
+1 file, 444924 bytes (435 KiB)
+
+Listing archive: vendor/omziff/research/12_liberkey_package.body
+
+--
+Path = vendor/omziff/research/12_liberkey_package.body
+Type = 7z
+Physical Size = 444924
+Headers Size = 473
+Method = LZMA:19 BCJ2
+Solid = +
+Blocks = 5
+
+----------
+Path = app_logo.bmp
+Size = 3130
+Packed Size = 479
+Modified = 2009-09-04 17:58:40.0157946
+Attributes = A
+CRC = 9BBD7DD4
+Encrypted = -
+Method = LZMA:16
+Block = 0
+
+Path = Omziff_FR/Omziff - license.txt
+Size = 77
+Packed Size = 131
+Modified = 2009-09-04 17:57:05.3257946
+Attributes = A
+CRC = 35709F1D
+Encrypted = -
+Method = LZMA:16
+Block = 1
+
+Path = Omziff_FR/App/Omziff/Omziff.ini
+Size = 63
+Packed Size = 
+Modified = 2009-09-04 17:54:14.3907946
+Attributes = A
+CRC = F3C2F89B
+Encrypted = -
+Method = LZMA:16
+Block = 1
+
+Path = Omziff/Omziff - license.txt
+Size = 66
+Packed Size = 2892
+Modified = 2009-09-04 17:57:07.1737946
+Attributes = A
+CRC = 8CD91C56
+Encrypted = -
+Method = LZMA:19
+Block = 2
+
+Path = Omziff/App/Omziff/readme.txt
+Size = 6657
+Packed Size = 
+Modified = 2009-01-11 16:17:58.0000000
+Attributes = A
+CRC = C043C5FC
+Encrypted = -
+Method = LZMA:19
+Block = 2
+
+Path = Omziff/App/Omziff/Omziff.ini
+Size = 63
+Packed Size = 
+Modified = 2009-01-12 08:08:51.5290300
+Attributes = A
+CRC = B1DD75E0
+Encrypted = -
+Method = LZMA:19
+Block = 2
+
+Path = Omziff/OmziffLKL.dat
+Size = 256
+Packed Size = 
+Modified = 2009-09-04 17:55:20.2967946
+Attributes = A
+CRC = 2C99B264
+Encrypted = -
+Method = LZMA:19
+Block = 2
+
+Path = Omziff/App/Omziff/Omziff.exe
+Size = 424960
+Packed Size = 436304
+Modified = 2009-01-11 16:12:20.0000000
+Attributes = A
+CRC = E93182F5
+Encrypted = -
+Method = BCJ2 LZMA:19 LZMA:19 LZMA:19
+Block = 3
+
+Path = Omziff/OmziffLKL.exe
+Size = 36579
+Packed Size = 
+Modified = 2009-09-04 17:55:17.8147946
+Attributes = A
+CRC = 7B40976F
+Encrypted = -
+Method = BCJ2 LZMA:19 LZMA:19 LZMA:19
+Block = 3
+
+Path = package.lbk
+Size = 4584
+Packed Size = 4645
+Modified = 2009-09-04 17:58:47.3787946
+Attributes = A
+CRC = 77A58163
+Encrypted = -
+Method = LZMA:16
+Block = 4
+
+Path = Omziff_FR/App/Omziff
+Size = 0
+Packed Size = 0
+Modified = 2009-09-04 17:58:40.0087946
+Attributes = D
+CRC = 
+Encrypted = -
+Method = 
+Block = 
+
+Path = Omziff_FR/App
+Size = 0
+Packed Size = 0
+Modified = 2009-09-04 17:58:39.9827946
+Attributes = D
+CRC = 
+Encrypted = -
+Method = 
+Block = 
+
+Path = Omziff_FR
+Size = 0
+Packed Size = 0
+Modified = 2009-09-04 17:58:39.9817946
+Attributes = D
+CRC = 
+Encrypted = -
+Method = 
+Block = 
+
+Path = Omziff/App/Omziff
+Size = 0
+Packed Size = 0
+Modified = 2009-09-04 17:58:39.9417946
+Attributes = D
+CRC = 
+Encrypted = -
+Method = 
+Block = 
+
+Path = Omziff/App
+Size = 0
+Packed Size = 0
+Modified = 2008-10-15 01:15:29.3778000
+Attributes = D
+CRC = 
+Encrypted = -
+Method = 
+Block = 
+
+Path = Omziff
+Size = 0
+Packed Size = 0
+Modified = 2009-09-04 17:58:39.7967946
+Attributes = D
+CRC = 
+Encrypted = -
+Method = 
+Block = 
+

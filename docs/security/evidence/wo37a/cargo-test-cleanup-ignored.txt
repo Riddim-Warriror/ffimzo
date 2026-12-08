@@ -1,0 +1,23 @@
+$ cargo test -p ffimzo-files --test cleanup -- --ignored --test-threads=1
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.37s
+     Running tests/cleanup.rs (target/debug/deps/cleanup-1af2692387b54abb)
+
+running 14 tests
+test c10_quarantine_restore_refuses_unsafe_recovery ... ok
+test c11_disk_full_cancellation_and_kill_are_reconciled_against_the_journal ... ok
+test c1_dry_run_makes_no_successful_mutating_syscall ... ok
+test c1_dry_run_writes_nothing ... ok
+test c1_strace_harness_positive_control ... ok
+test c1_strace_helper_mutates ... ok
+test c1_strace_helper_scan_only ... ok
+test c2_outside_canary_is_untouched_by_apply ... ok
+test c4_hard_link_to_an_outside_canary_is_never_overwritten ... ok
+test c5_directory_raced_mid_walk_never_touches_new_files ... ok
+test c6_nested_and_bind_mounts_are_refused ... ok
+test c7_trash_versus_unlink_modes_are_distinct ... ok
+test c8_partial_failure_is_reconciled_against_the_journal ... ok
+test c9_locked_disappearing_and_log_failures_fail_closed ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.05s
+
+EXIT_CODE=0

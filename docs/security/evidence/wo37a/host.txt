@@ -1,0 +1,14 @@
+$ uname -a
+Linux raspberrypi 6.18.33+rpt-rpi-v8 #1 SMP PREEMPT Debian 1:6.18.33-1+rpt1 (2026-06-01) aarch64 GNU/Linux
+$ nproc
+4
+$ date -u
+2026-11-09T13:44:10Z
+$ git rev-parse HEAD
+cafcdbfb372274a3083180d386e136f920de398b
+$ git status --porcelain
+ M crates/ffimzo-files/src/lib.rs
+?? crates/ffimzo-files/src/cleanup.rs
+?? crates/ffimzo-files/tests/cleanup.rs
+?? docs/cleanup-safety-contract.md
+?? docs/security/evidence/wo37a/

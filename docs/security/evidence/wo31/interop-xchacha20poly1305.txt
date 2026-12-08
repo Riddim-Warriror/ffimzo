@@ -1,0 +1,10 @@
+$ <repo>/.venv/bin/python scripts/interop_check_python.py <repo>/target/wo31-tmp/interop-a_qiayfn/xchacha20poly1305.omziff <repo>/target/wo31-tmp/interop-a_qiayfn/plain.bin <repo>/target/wo31-tmp/interop-a_qiayfn/password.txt
+container: v1 cipher_id=2 kdf_id=1 m=65536KiB t=3 p=4 nonce_len=24 chunk=65536 plaintext_len=300001 header_len=76
+key (independent argon2id): derived (key bytes intentionally not logged)
+cipher path: XChaCha20-Poly1305 (HChaCha20 inline, AEAD = OpenSSL ChaCha20Poly1305)
+chunks decrypted: 5
+bytes consumed: 300173 of 300173 -> exact
+plaintext match: True (300001 bytes)
+
+VERDICT: INTEROP PASS
+EXIT_CODE=0

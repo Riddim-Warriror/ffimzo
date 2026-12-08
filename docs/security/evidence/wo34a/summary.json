@@ -1,0 +1,69 @@
+{
+  "work_order": "34a",
+  "time_utc": "2026-11-07T16:16:25+00:00",
+  "branch": "master",
+  "base_commit": "b8c4dfefd20f60385e4e56f74ba5f532ab8ab26a",
+  "toolchain": {
+    "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+    "clippy": "clippy 0.1.99 (58cf8f9c35 2026-10-13)",
+    "sysroot": "<home>/.rustup/toolchains/stable-aarch64-unknown-linux-gnu",
+    "workspace_declared_rust_version": "1.89",
+    "note": "SECURITY.md records 1.99.1 as the exercised toolchain; the /usr/bin 1.85.1 cannot build this tree and was not used."
+  },
+  "platform": "Linux aarch64 (Raspberry Pi); Windows is cross-compiled only and never executed",
+  "contract_table": {
+    "path": "docs/ACTION-CONTRACTS.md",
+    "sha256": "24ea8c17ece2652161299c95a9193887c59482b79f09fa63b10c5537df78ce01",
+    "size_bytes": 22537,
+    "rows": 38,
+    "distinct_actions": 25,
+    "platform_counts": {
+      "both-code-only": 1,
+      "linux": 36,
+      "windows-untested": 1
+    },
+    "evidence_none_rows": [
+      "cli:shred",
+      "gui:Shredder/Shred",
+      "gui:Settings/-"
+    ]
+  },
+  "derivation": {
+    "cli": "clap definition: Cli::command().get_subcommands() (clap's builtin `help` excluded)",
+    "gui": "source parse of `pub enum Pane` (crates/ffimzo-gui/src/app.rs) and `pub enum Operation` (crates/ffimzo-gui/src/logic.rs)",
+    "assertions": "forward (every derived action has >=1 row) and reverse (every row names an action the code still defines)"
+  },
+  "gates": {
+    "cargo-test": "236 passed, 0 failed, 3 ignored",
+    "cargo-test-ignored": "3 passed, 0 failed",
+    "aggregate_passed": 239,
+    "aggregate_failed": 0,
+    "cargo-fmt": "exit 0",
+    "cargo-clippy": "exit 0 (-D warnings)",
+    "cargo-build-release": "exit 0",
+    "cargo-build-debug": "exit 0",
+    "cli-acceptance": "16 passed, 0 failed",
+    "fuzz-check": "exit 0",
+    "interop": "both ciphers INTEROP PASS",
+    "contract-test": "3 passed"
+  },
+  "negative_controls": [
+    "removing the cli:info row -> contract_table_covers_every_action_and_names_no_ghost FAILED (no contract row for CLI subcommand `info`)",
+    "renaming a GUI row to gui:Hash/Hashh -> FAILED (no contract row for GUI operation `Hash`)",
+    "renaming a GUI pane to gui:Settingz/- -> FAILED (no contract row for GUI pane `Settings`)"
+  ],
+  "release_binaries": {
+    "target/release/ffimzo": {
+      "size_bytes": 2165992,
+      "sha256": "d4ad187b420af0b005034ba8dbc33baa48c47c58111ecf05884df3d4c4da9d86"
+    }
+  },
+  "not_verified": [
+    "No Windows runtime: every Windows code path is unbuilt and unexecuted here.",
+    "GUI pane rendering and field parsing: app.rs has no tests; only the worker bodies in logic.rs are covered.",
+    "gui:Shredder/Shred wiring: no test exists (evidence NONE).",
+    "gui:Settings/- persistence: no test asserts the absence of a settings file (evidence NONE).",
+    "cli:shred Windows guard: unbuilt and unexecuted (evidence NONE)."
+  ]
+}

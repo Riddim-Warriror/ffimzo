@@ -1,0 +1,17 @@
+$ cargo test -p ffimzo-gui --lib settings::tests -- --nocapture --test-threads=1
+
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.53s
+     Running unittests src/lib.rs (target/debug/deps/ffimzo_gui-03d7a4e747054cae)
+
+running 6 tests
+test settings::tests::corrupt_settings_file_is_preserved_and_replaced_without_data_loss ... ok
+test settings::tests::malformed_line_is_rejected_as_corruption ... ok
+test settings::tests::settings_round_trip_through_a_file ... ok
+test settings::tests::settings_text_never_carries_a_dangerous_preference ... ok
+test settings::tests::unwritable_settings_location_degrades_gracefully ... ok
+test settings::tests::wrong_version_is_detected ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 52 filtered out; finished in 0.02s
+
+
+EXIT=0

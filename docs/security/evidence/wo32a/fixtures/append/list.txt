@@ -1,0 +1,7 @@
+target:  <repo>/docs/security/evidence/wo32a/fixtures/append/carrier.bin (4983 bytes)
+format:  omziff-modern append v1 (oapx) — NOT compatible with Omziff's appending feature
+chain:   a58589f676d0ed03dbe2853fa216f811 | original payload: 26 bytes at offset 0  sha256 24563583e3533b7edc32cd4edcb4817c33a68b0c9e7b1d50f4673455ca307328
+records: 2
+  #1   one.txt  13 bytes at offset 26  sha256 a8d214217b7512a6a9130fcc72643c30abd9b646411179296c31d333886fbd2b
+  #2   two.bin  4096 bytes at offset 463  sha256 6feb9078b63fcdb6333abf48ddb225969a89965f799713457b458f84e91e0ca0
+status:  intact — every record and the original payload verified

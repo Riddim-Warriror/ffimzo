@@ -1,0 +1,43 @@
+# Settings store + cancellability probe (WO36a item 2 / item 4)
+# Source: docs/security/evidence/wo36a/settings_probe.rs, built as a temporary
+# example (crates/ffimzo-gui/examples/wo36a_probe.rs) and then removed.
+# Command: cargo run -q -p ffimzo-gui --example wo36a_probe
+
+=== per-operation cancellability matrix (logic::CANCELLABILITY) ===
+Encrypt	cancellable=true	boundary=between reads of the input	outcome=no output: the container is written through a temp file that is dropped
+Decrypt	cancellable=true	boundary=between reads of the container	outcome=no output: the plaintext is written through a temp file that is dropped
+Hash	cancellable=true	boundary=between reads of the input	outcome=no digest: nothing is written at all
+Genpass	cancellable=false	boundary=n/a — synchronous and effectively instantaneous	outcome=not applicable; the generator does not run off the UI thread
+Shred	cancellable=true	boundary=between files — after the current file completes, never mid-file	outcome=how many files were deleted and how many planned entries were not reached
+Split	cancellable=true	boundary=between reads of the input	outcome=no manifest: the manifest is written last and only after every part
+Merge	cancellable=true	boundary=between part reads (the core's progress callback)	outcome=no output: nothing is published until every part verifies
+Append	cancellable=true	boundary=between records	outcome=the target is left byte-for-byte unchanged
+Decoy	cancellable=false	boundary=n/a — the core writes the whole planned set in one call	outcome=not applicable; the write is not interruptible between files
+Randbytes	cancellable=true	boundary=between output files — never mid-file	outcome=which output files were written and which were not created
+
+=== settings store: round trip ===
+first load: source=Defaults
+first load: note="no settings file yet at <home>/.hermes/profiles/ffimzo-worker/cache/scratch/ffimzo-wo36a-probe-607297/ffimzo/settings.conf"
+first load: settings=GuiSettings { theme: System, ui_scale: 1.0, last_pane: Encrypt, reduced_motion: false }
+after save, <home>/.hermes/profiles/ffimzo-worker/cache/scratch/ffimzo-wo36a-probe-607297/ffimzo/settings.conf contains:
+# ffimzo settings — non-secret preferences only.
+# No password, no output path, no destructive override is ever written here;
+# those reset on every launch by design.
+version 1
+theme light
+ui_scale 1.25
+pane shredder
+reduced_motion true
+reload: source=File matches_saved=true
+
+=== settings store: corrupt file ===
+corrupt load: source=Corrupt
+corrupt load: note="the line \"this is not a settings file \\u{1}\\u{2}\" is not a `key value` setting, so this is not an ffimzo settings file; the unreadable file was preserved as <home>/.hermes/profiles/ffimzo-worker/cache/scratch/ffimzo-wo36a-probe-607297/corrupt/settings.conf.corrupt and defaults are in use"
+corrupt load: preserved copy exists=true bytes_preserved=41 bytes_identical=true
+
+=== settings store: unwritable location ===
+unwritable load: source=Unwritable
+unwritable load: note="settings location <home>/.hermes/profiles/ffimzo-worker/cache/scratch/ffimzo-wo36a-probe-607297/blocker/settings.conf is not readable (Not a directory (os error 20)); defaults are in use in memory only"
+unwritable save: returned Err(File exists (os error 17)) — the app keeps its in-memory values
+
+EXIT=0

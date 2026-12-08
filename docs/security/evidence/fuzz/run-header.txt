@@ -1,0 +1,7 @@
+fuzz: date                  : 2026-11-04T20:26:00Z
+fuzz: kernel                : 6.18.33+rpt-rpi-v8 (aarch64)
+fuzz: nightly toolchain     : rustc 1.101.0-nightly (708c94ef0 2026-11-03)
+fuzz: cargo-fuzz            : cargo-fuzz 0.13.2
+fuzz: sanitizer             : none
+fuzz: budget per target     : 120s
+

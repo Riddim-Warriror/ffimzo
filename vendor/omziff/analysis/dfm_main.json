@@ -1,0 +1,2194 @@
+{
+ "class": "TForm1",
+ "name": "Form1",
+ "props": {
+  "Left": 192,
+  "Top": 103,
+  "Width": 543,
+  "Height": 335,
+  "Caption": "Omziff",
+  "Color": {
+   "ident": "clBtnFace"
+  },
+  "Constraints.MinHeight": 320,
+  "Constraints.MinWidth": 543,
+  "Font.Charset": {
+   "ident": "DEFAULT_CHARSET"
+  },
+  "Font.Color": {
+   "ident": "clWindowText"
+  },
+  "Font.Height": 245,
+  "Font.Name": "MS Sans Serif",
+  "Font.Style": [],
+  "Icon.Data": {
+   "binary": 2238
+  },
+  "OldCreateOrder": false,
+  "OnCreate": {
+   "ident": "FormCreate"
+  },
+  "OnKeyPress": {
+   "ident": "FormKeyPress"
+  },
+  "PixelsPerInch": 96,
+  "TextHeight": 13
+ },
+ "children": [
+  {
+   "class": "TPageControl",
+   "name": "PageControl1",
+   "props": {
+    "Left": 185,
+    "Top": 0,
+    "Width": 350,
+    "Height": 308,
+    "ActivePage": {
+     "ident": "TabEncrypt"
+    },
+    "Align": {
+     "ident": "alClient"
+    },
+    "TabOrder": 0
+   },
+   "children": [
+    {
+     "class": "TTabSheet",
+     "name": "TabEncrypt",
+     "props": {
+      "Caption": "TabEncrypt",
+      "TabVisible": false
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "JvXPContainer4",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 342,
+        "Height": 298,
+        "BoundColor": {
+         "ident": "clWhite"
+        },
+        "Caption": "JvXPContainer3",
+        "Color": {
+         "ident": "clWhite"
+        },
+        "ParentColor": false,
+        "Align": {
+         "ident": "alClient"
+        }
+       },
+       "children": [
+        {
+         "class": "TJvgWizardHeader",
+         "name": "JvgWizardHeader2",
+         "props": {
+          "Left": 0,
+          "Top": 0,
+          "Width": 342,
+          "Height": 60,
+          "CaptionFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CaptionFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CaptionFont.Height": 245,
+          "CaptionFont.Name": "MS Sans Serif",
+          "CaptionFont.Style": [
+           "fsBold"
+          ],
+          "CommentFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CommentFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CommentFont.Height": 245,
+          "CommentFont.Name": "MS Sans Serif",
+          "CommentFont.Style": [],
+          "SymbolFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "SymbolFont.Color": {
+           "ident": "clHighlightText"
+          },
+          "SymbolFont.Height": 221,
+          "SymbolFont.Name": "Wingdings",
+          "SymbolFont.Style": [
+           "fsBold"
+          ],
+          "Captions.Strings": [
+           "Encrypt and Decrypt File"
+          ],
+          "Comments.Strings": [
+           "choose input and output files..."
+          ],
+          "Gradient.FromColor": {
+           "ident": "clHighlight"
+          },
+          "Gradient.ToColor": {
+           "ident": "clWindow"
+          },
+          "Gradient.Active": true,
+          "Gradient.Orientation": {
+           "ident": "fgdVertical"
+          },
+          "BufferedDraw": false
+         },
+         "children": []
+        },
+        {
+         "class": "TGroupBox",
+         "name": "GroupBox1",
+         "props": {
+          "Left": 0,
+          "Top": 60,
+          "Width": 342,
+          "Height": 238,
+          "Align": {
+           "ident": "alClient"
+          },
+          "Caption": "Secure File Encryption ",
+          "TabOrder": 0
+         },
+         "children": [
+          {
+           "class": "TLabel",
+           "name": "CAlgorithmLbl",
+           "props": {
+            "Left": 12,
+            "Top": 16,
+            "Width": 85,
+            "Height": 13,
+            "Caption": "Choose Algorithm:"
+           },
+           "children": []
+          },
+          {
+           "class": "TLabel",
+           "name": "CInFileLbl",
+           "props": {
+            "Left": 12,
+            "Top": 56,
+            "Width": 85,
+            "Height": 13,
+            "Caption": "Choose Input File:"
+           },
+           "children": []
+          },
+          {
+           "class": "TSpeedButton",
+           "name": "CInBrowseBtn",
+           "props": {
+            "Left": 268,
+            "Top": 70,
+            "Width": 21,
+            "Height": 21,
+            "Flat": true,
+            "Glyph.Data": {
+             "binary": 250
+            },
+            "OnClick": {
+             "ident": "CInBrowseBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TLabel",
+           "name": "COutFileLbl",
+           "props": {
+            "Left": 12,
+            "Top": 96,
+            "Width": 93,
+            "Height": 13,
+            "Caption": "Choose Output File:"
+           },
+           "children": []
+          },
+          {
+           "class": "TSpeedButton",
+           "name": "COutBrowseBtn",
+           "props": {
+            "Left": 268,
+            "Top": 112,
+            "Width": 21,
+            "Height": 21,
+            "Flat": true,
+            "Glyph.Data": {
+             "binary": 250
+            },
+            "OnClick": {
+             "ident": "COutBrowseBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TLabel",
+           "name": "CPassphraseLbl",
+           "props": {
+            "Left": 12,
+            "Top": 136,
+            "Width": 183,
+            "Height": 13,
+            "Caption": "Enter Passphrase/Password (optional):"
+           },
+           "children": []
+          },
+          {
+           "class": "TComboBox",
+           "name": "CAlgorithmCBx",
+           "props": {
+            "Left": 12,
+            "Top": 32,
+            "Width": 237,
+            "Height": 21,
+            "Hint": "Choose secure algorithm to be used",
+            "Style": {
+             "ident": "csDropDownList"
+            },
+            "ItemHeight": 13,
+            "ParentShowHint": false,
+            "ShowHint": true,
+            "Sorted": true,
+            "TabOrder": 0
+           },
+           "children": []
+          },
+          {
+           "class": "TEdit",
+           "name": "CInFileBox",
+           "props": {
+            "Left": 12,
+            "Top": 70,
+            "Width": 245,
+            "Height": 21,
+            "Hint": "Select file used to generate encypted file",
+            "ParentShowHint": false,
+            "ShowHint": true,
+            "TabOrder": 1
+           },
+           "children": []
+          },
+          {
+           "class": "TEdit",
+           "name": "COutFileBox",
+           "props": {
+            "Left": 12,
+            "Top": 112,
+            "Width": 245,
+            "Height": 21,
+            "Hint": "Select a new filename for newly generated encrypted file",
+            "ParentShowHint": false,
+            "ShowHint": true,
+            "TabOrder": 2
+           },
+           "children": []
+          },
+          {
+           "class": "TEdit",
+           "name": "CPassphraseBox",
+           "props": {
+            "Left": 12,
+            "Top": 154,
+            "Width": 181,
+            "Height": 21,
+            "Hint": "Enter password associated with encrypted file",
+            "ParentShowHint": false,
+            "PasswordChar": "*",
+            "ShowHint": true,
+            "TabOrder": 3
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "CEncryptBtn",
+           "props": {
+            "Left": 72,
+            "Top": 184,
+            "Caption": "&Encrypt",
+            "TabOrder": 4,
+            "OnClick": {
+             "ident": "CEncryptBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "CDecryptBtn",
+           "props": {
+            "Left": 168,
+            "Top": 184,
+            "Caption": "&Decrypt",
+            "TabOrder": 5,
+            "OnClick": {
+             "ident": "CDecryptBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TCheckBox",
+           "name": "CheckBox1",
+           "props": {
+            "Left": 200,
+            "Top": 156,
+            "Width": 97,
+            "Height": 17,
+            "Caption": "Show password",
+            "TabOrder": 6,
+            "OnClick": {
+             "ident": "CheckBox1Click"
+            }
+           },
+           "children": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "TTabSheet",
+     "name": "TabGenerator",
+     "props": {
+      "Caption": "TabGenerator",
+      "ImageIndex": 1,
+      "TabVisible": false
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "JvXPContainer5",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 342,
+        "Height": 296,
+        "BoundColor": {
+         "ident": "clWhite"
+        },
+        "Caption": "JvXPContainer3",
+        "Color": {
+         "ident": "clWhite"
+        },
+        "ParentColor": false,
+        "Align": {
+         "ident": "alClient"
+        }
+       },
+       "children": [
+        {
+         "class": "TJvgWizardHeader",
+         "name": "JvgWizardHeader1",
+         "props": {
+          "Left": 0,
+          "Top": 0,
+          "Width": 342,
+          "Height": 60,
+          "CaptionFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CaptionFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CaptionFont.Height": 245,
+          "CaptionFont.Name": "MS Sans Serif",
+          "CaptionFont.Style": [
+           "fsBold"
+          ],
+          "CommentFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CommentFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CommentFont.Height": 245,
+          "CommentFont.Name": "MS Sans Serif",
+          "CommentFont.Style": [],
+          "SymbolFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "SymbolFont.Color": {
+           "ident": "clHighlightText"
+          },
+          "SymbolFont.Height": 221,
+          "SymbolFont.Name": "Wingdings",
+          "SymbolFont.Style": [
+           "fsBold"
+          ],
+          "Captions.Strings": [
+           "Random Password Generator"
+          ],
+          "Comments.Strings": [
+           "for added security..."
+          ],
+          "Gradient.FromColor": {
+           "ident": "clHighlight"
+          },
+          "Gradient.ToColor": {
+           "ident": "clWindow"
+          },
+          "Gradient.Active": true,
+          "Gradient.Orientation": {
+           "ident": "fgdVertical"
+          },
+          "BufferedDraw": false
+         },
+         "children": []
+        },
+        {
+         "class": "TGroupBox",
+         "name": "GroupBox2",
+         "props": {
+          "Left": 0,
+          "Top": 60,
+          "Width": 342,
+          "Height": 236,
+          "Align": {
+           "ident": "alClient"
+          },
+          "Caption": "Generate Password ",
+          "TabOrder": 0
+         },
+         "children": [
+          {
+           "class": "TLabel",
+           "name": "Label1",
+           "props": {
+            "Left": 32,
+            "Top": 78,
+            "Width": 139,
+            "Height": 13,
+            "Caption": "Generate Random Password:"
+           },
+           "children": []
+          },
+          {
+           "class": "TSpeedButton",
+           "name": "SaveBtn",
+           "props": {
+            "Left": 272,
+            "Top": 94,
+            "Width": 21,
+            "Height": 21,
+            "Flat": true,
+            "Glyph.Data": {
+             "binary": 250
+            },
+            "OnClick": {
+             "ident": "SaveBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TLabel",
+           "name": "Label4",
+           "props": {
+            "Left": 224,
+            "Top": 78,
+            "Width": 62,
+            "Height": 13,
+            "Caption": "No. of Chars:"
+           },
+           "children": []
+          },
+          {
+           "class": "TEdit",
+           "name": "Edit1",
+           "props": {
+            "Left": 32,
+            "Top": 94,
+            "Width": 177,
+            "Height": 21,
+            "Hint": "Generate a password to use",
+            "ParentShowHint": false,
+            "ShowHint": true,
+            "TabOrder": 0
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "RPasswBtn",
+           "props": {
+            "Left": 32,
+            "Top": 128,
+            "Caption": "&Generate",
+            "TabOrder": 1,
+            "OnClick": {
+             "ident": "RPasswBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "JvXPButton1",
+           "props": {
+            "Left": 120,
+            "Top": 128,
+            "Caption": "&Reverse",
+            "TabOrder": 2,
+            "OnClick": {
+             "ident": "JvXPButton1Click"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "CopyBtn",
+           "props": {
+            "Left": 208,
+            "Top": 128,
+            "Caption": "&Copy",
+            "TabOrder": 3,
+            "OnClick": {
+             "ident": "CopyBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TSpinEdit",
+           "name": "SpinEdit1",
+           "props": {
+            "Left": 224,
+            "Top": 94,
+            "Width": 41,
+            "Height": 22,
+            "MaxLength": 20,
+            "MaxValue": 20,
+            "MinValue": 3,
+            "TabOrder": 4,
+            "Value": 10
+           },
+           "children": []
+          },
+          {
+           "class": "TGroupBox",
+           "name": "gbOpt",
+           "props": {
+            "Left": 9,
+            "Top": 24,
+            "Width": 305,
+            "Height": 41,
+            "Caption": "Options",
+            "TabOrder": 5
+           },
+           "children": [
+            {
+             "class": "TRadioButton",
+             "name": "optNL",
+             "props": {
+              "Left": 176,
+              "Top": 16,
+              "Width": 113,
+              "Height": 17,
+              "Caption": "Numbers && Letters",
+              "TabOrder": 0,
+              "OnClick": {
+               "ident": "optNLClick"
+              }
+             },
+             "children": []
+            },
+            {
+             "class": "TRadioButton",
+             "name": "optN",
+             "props": {
+              "Left": 8,
+              "Top": 16,
+              "Width": 89,
+              "Height": 17,
+              "Caption": "Only Numbers",
+              "TabOrder": 1,
+              "OnClick": {
+               "ident": "optNClick"
+              }
+             },
+             "children": []
+            },
+            {
+             "class": "TRadioButton",
+             "name": "optL",
+             "props": {
+              "Left": 96,
+              "Top": 16,
+              "Width": 81,
+              "Height": 17,
+              "Caption": "Only Letters",
+              "Checked": true,
+              "TabOrder": 2,
+              "TabStop": true,
+              "OnClick": {
+               "ident": "optLClick"
+              }
+             },
+             "children": []
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "TTabSheet",
+     "name": "TabShred",
+     "props": {
+      "Caption": "TabShred",
+      "ImageIndex": 2,
+      "TabVisible": false
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "JvXPContainer2",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 342,
+        "Height": 298,
+        "BoundColor": {
+         "ident": "clWhite"
+        },
+        "Caption": "JvXPContainer2",
+        "Color": {
+         "ident": "clWhite"
+        },
+        "ParentColor": false,
+        "Align": {
+         "ident": "alClient"
+        }
+       },
+       "children": [
+        {
+         "class": "TJvgWizardHeader",
+         "name": "JvgWizardHeader3",
+         "props": {
+          "Left": 0,
+          "Top": 0,
+          "Width": 342,
+          "Height": 60,
+          "CaptionFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CaptionFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CaptionFont.Height": 245,
+          "CaptionFont.Name": "MS Sans Serif",
+          "CaptionFont.Style": [
+           "fsBold"
+          ],
+          "CommentFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CommentFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CommentFont.Height": 245,
+          "CommentFont.Name": "MS Sans Serif",
+          "CommentFont.Style": [],
+          "SymbolFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "SymbolFont.Color": {
+           "ident": "clHighlightText"
+          },
+          "SymbolFont.Height": 221,
+          "SymbolFont.Name": "Wingdings",
+          "SymbolFont.Style": [
+           "fsBold"
+          ],
+          "Captions.Strings": [
+           "Securely Delete Files"
+          ],
+          "Comments.Strings": [
+           "use context menu for options..."
+          ],
+          "Gradient.FromColor": {
+           "ident": "clHighlight"
+          },
+          "Gradient.ToColor": {
+           "ident": "clWindow"
+          },
+          "Gradient.Active": true,
+          "Gradient.Orientation": {
+           "ident": "fgdVertical"
+          },
+          "BufferedDraw": false
+         },
+         "children": []
+        },
+        {
+         "class": "TListView",
+         "name": "ListView1",
+         "props": {
+          "Left": 0,
+          "Top": 60,
+          "Width": 342,
+          "Height": 186,
+          "Hint": "Add files by drag and drop or context menu",
+          "Align": {
+           "ident": "alClient"
+          },
+          "Columns": [
+           {
+            "Caption": "Filename(s)",
+            "Width": 150
+           }
+          ],
+          "ReadOnly": true,
+          "ParentShowHint": false,
+          "PopupMenu": {
+           "ident": "PopupMenu1"
+          },
+          "ShowHint": true,
+          "TabOrder": 0,
+          "ViewStyle": {
+           "ident": "vsReport"
+          }
+         },
+         "children": []
+        },
+        {
+         "class": "TPanel",
+         "name": "Panel2",
+         "props": {
+          "Left": 0,
+          "Top": 246,
+          "Width": 342,
+          "Height": 33,
+          "Align": {
+           "ident": "alBottom"
+          },
+          "BevelInner": {
+           "ident": "bvLowered"
+          },
+          "BevelOuter": {
+           "ident": "bvNone"
+          },
+          "TabOrder": 1
+         },
+         "children": [
+          {
+           "class": "TLabel",
+           "name": "Label2",
+           "props": {
+            "Left": 8,
+            "Top": 12,
+            "Width": 88,
+            "Height": 13,
+            "Caption": "Number of Shreds:"
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "Button1",
+           "props": {
+            "Left": 176,
+            "Top": 8,
+            "Width": 161,
+            "Caption": "&Shred!",
+            "TabOrder": 0,
+            "OnClick": {
+             "ident": "Button1Click"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TSpinEdit",
+           "name": "SpinEdit2",
+           "props": {
+            "Left": 104,
+            "Top": 8,
+            "Width": 65,
+            "Height": 22,
+            "MaxLength": 20,
+            "MaxValue": 25,
+            "MinValue": 2,
+            "TabOrder": 1,
+            "Value": 2
+           },
+           "children": []
+          }
+         ]
+        },
+        {
+         "class": "TStatusBar",
+         "name": "StatusBar1",
+         "props": {
+          "Left": 0,
+          "Top": 279,
+          "Width": 342,
+          "Height": 19,
+          "Panels": [],
+          "SizeGrip": false
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "TTabSheet",
+     "name": "TabHelp",
+     "props": {
+      "Caption": "TabHelp",
+      "ImageIndex": 3,
+      "TabVisible": false
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "JvXPContainer3",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 342,
+        "Height": 298,
+        "BoundColor": {
+         "ident": "clWhite"
+        },
+        "Caption": "JvXPContainer3",
+        "Color": {
+         "ident": "clWhite"
+        },
+        "ParentColor": false,
+        "Align": {
+         "ident": "alClient"
+        }
+       },
+       "children": [
+        {
+         "class": "TJvScrollBox",
+         "name": "JvScrollBox2",
+         "props": {
+          "Left": 0,
+          "Top": 0,
+          "Width": 342,
+          "Height": 298,
+          "Align": {
+           "ident": "alClient"
+          },
+          "TabOrder": 0
+         },
+         "children": [
+          {
+           "class": "TJvLinkLabel",
+           "name": "JvLinkLabel1",
+           "props": {
+            "Left": 8,
+            "Top": 8,
+            "Width": 265,
+            "Height": 1066,
+            "Caption": "<p><b>ABOUT:</b>\r\n<p><b>Omziff</b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael (also known as AES/Rijndael), and Twofish</b>. \r\n<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies.\r\n<p><b>ENCRYPTION USAGE:</b>\r\n<p>Simply choose both an algorithm and an input file to generate an encrypted output file from, and then process the resulting output file. Omziff also generates random passhrases as well.\r\n<br>\r\n1) Simply choose the algorithm that you wish to use in generating an encrypted output file.\r\n<br>\r\n2) Then select the file to use to generate the encrypted output from, as well as the filename and location of your new, decrypted output file.\r\n<br>\r\n3) If you choose to use a passphrase, use the passphrase generator to create a random one for you. Use the save button to save it as a textfile.\r\n<br>\r\n4) Take care to remember which algorithm you used to encrypt your data!\r\n<p><b>PASSWORD GENERATOR USAGE:</b>\r\n<p>Use the password generator to create a random password for added security between 3 and 20 characters in length.\r\n<p><b>FILE SHREDDER USAGE:</b>\r\n<p>Securely delete single or multiple files according to Department Of Defense Standards!\r\n<p><b>FILE SPLITTER USAGE:</b>\r\n<p>Split larger files into smaller segments for various purposes: to store on floppy disks, email, etc. The files are split into segements which you specify the size of, and then the output is portioned off into files with an .oss extension. The main file, which contains the rejoin details, has an .omf extension. Do not modify or delete it!\r\n<p><b>FILE APPEND:</b>\r\n<p>For convenience, append the contents of one file to the end of another. This is useful for hiding encrypted, sensitive files at the end of other ones.\r\n<p><b>MAKE DECOY FILES:</b>\r\n<p>Creating a directory full of useless files to obfuscate a hidden, sensitive file, can be a helpful practice. These \"dummy\" files look like binary files, and might do a good job at throwing others off the trail of your real hidden files.\r\n<p><b>CRYPTOGRAPHICALLY SECURE RANDOM NUMBER GENERATOR:</b>\r\n<p>Cryptographically secure random number generator, which creates secure random numbers with irreproduceable patterns.\r\n<p><b>For contact details or more free software, please visit:</b> <link>xtort.net</link>\r\n<p>\r\n<p>\r\n<p>\r\n\r\n\r\n",
+            "Text.Strings": [
+             "<p><b>ABOUT:</b>\r\n<p><b>Omziff</b> is a straightforward encryption utility that uses various cryptographic algorithms to encrypt and decrypt textual files. These algorithms include: <b>Blowfish, Cast128, Gost, IDEA, Misty1, Rijndael (also known as AES/Rijndael), and Twofish</b>. \r\n<p>Omziff also generates random passwords, splits files, and offers simple file shredding according to Department Of Defense Standards. It is freeware, comes in a standalone executable file with no dependencies.\r\n<p><b>ENCRYPTION USAGE:</b>\r\n<p>Simply choose both an algorithm and an input file to generate an encrypted output file from, and then process the resulting output file. Omziff also generates random passhrases as well.\r\n<br>\r\n1) Simply choose the algorithm that you wish to use in generating an encrypted output file.\r\n<br>\r\n2) Then select the file to use to generate the encrypted output from, as well as the filename and location of your new, decrypted output file.\r\n<br>\r\n3) If you choose to use a passphrase, use the passphrase generator to create a random one for you. Use the save button to save it as a textfile.\r\n<br>\r\n4) Take care to remember which algorithm you used to encrypt your data!\r\n<p><b>PASSWORD GENERATOR USAGE:</b>\r\n<p>Use the password generator to create a random password for added security between 3 and 20 characters in length.\r\n<p><b>FILE SHREDDER USAGE:</b>\r\n<p>Securely delete single or multiple files according to Department Of Defense Standards!\r\n<p><b>FILE SPLITTER USAGE:</b>\r\n<p>Split larger files into smaller segments for various purposes: to store on floppy disks, email, etc. The files are split into segements which you specify the size of, and then the output is portioned off into files with an .oss extension. The main file, which contains the rejoin details, has an .omf extension. Do not modify or delete it!\r\n<p><b>FILE APPEND:</b>\r\n<p>For convenience, append the contents of one file to the end of another. This is useful for hiding encrypted, sensitive files at the end of other ones.\r\n<p><b>MAKE DECOY FILES:</b>\r\n<p>Creating a directory full of useless files to obfuscate a hidden, sensitive file, can be a helpful practice. These \"dummy\" files look like binary files, and might do a good job at throwing others off the trail of your real hidden files.\r\n<p><b>CRYPTOGRAPHICALLY SECURE RANDOM NUMBER GENERATOR:</b>\r\n<p>Cryptographically secure random number generator, which creates secure random numbers with irreproduceable patterns.\r\n<p><b>For contact details or more free software, please visit:</b> <link>xtort.net</link>\r\n<p>\r\n<p>\r\n<p>\r\n\r\n\r\n"
+            ],
+            "OnLinkClick": {
+             "ident": "JvLinkLabel1LinkClick"
+            }
+           },
+           "children": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "TTabSheet",
+     "name": "TabUtils",
+     "props": {
+      "Caption": "TabUtils",
+      "ImageIndex": 4,
+      "TabVisible": false
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "JvXPContainer7",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 342,
+        "Height": 298,
+        "Caption": "JvXPContainer7",
+        "Color": {
+         "ident": "clWhite"
+        },
+        "ParentColor": false,
+        "Align": {
+         "ident": "alClient"
+        }
+       },
+       "children": [
+        {
+         "class": "TJvgWizardHeader",
+         "name": "JvgWizardHeader4",
+         "props": {
+          "Left": 0,
+          "Top": 0,
+          "Width": 342,
+          "Height": 60,
+          "CaptionFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CaptionFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CaptionFont.Height": 245,
+          "CaptionFont.Name": "MS Sans Serif",
+          "CaptionFont.Style": [
+           "fsBold"
+          ],
+          "CommentFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CommentFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CommentFont.Height": 245,
+          "CommentFont.Name": "MS Sans Serif",
+          "CommentFont.Style": [],
+          "SymbolFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "SymbolFont.Color": {
+           "ident": "clHighlightText"
+          },
+          "SymbolFont.Height": 221,
+          "SymbolFont.Name": "Wingdings",
+          "SymbolFont.Style": [
+           "fsBold"
+          ],
+          "Captions.Strings": [
+           "Utilities"
+          ],
+          "Comments.Strings": [
+           "some useful tools..."
+          ],
+          "Gradient.FromColor": {
+           "ident": "clHighlight"
+          },
+          "Gradient.ToColor": {
+           "ident": "clWindow"
+          },
+          "Gradient.Active": true,
+          "Gradient.Orientation": {
+           "ident": "fgdVertical"
+          },
+          "BufferedDraw": false
+         },
+         "children": []
+        },
+        {
+         "class": "TJvArrowButton",
+         "name": "JvArrowButton1",
+         "props": {
+          "Left": 96,
+          "Top": 224,
+          "Width": 113,
+          "Height": 25,
+          "DropDown": {
+           "ident": "JvPopupMenu1"
+          },
+          "Caption": "&Tools",
+          "Flat": true,
+          "FillFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "FillFont.Color": {
+           "ident": "clWindowText"
+          },
+          "FillFont.Height": 245,
+          "FillFont.Name": "MS Sans Serif",
+          "FillFont.Style": [],
+          "Glyph.Data": {
+           "binary": 250
+          }
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "Label5",
+         "props": {
+          "Left": 8,
+          "Top": 232,
+          "Width": 67,
+          "Height": 13,
+          "Caption": "Various Tools "
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "Label6",
+         "props": {
+          "Left": 8,
+          "Top": 192,
+          "Width": 103,
+          "Height": 13,
+          "Caption": "Random Number Gen"
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "Label3",
+         "props": {
+          "Left": 8,
+          "Top": 144,
+          "Width": 108,
+          "Height": 13,
+          "Caption": "Maximum No. of Bytes:"
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "Label7",
+         "props": {
+          "Left": 8,
+          "Top": 128,
+          "Width": 85,
+          "Height": 13,
+          "Caption": "Make Decoy Files"
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "Label8",
+         "props": {
+          "Left": 8,
+          "Top": 64,
+          "Width": 59,
+          "Height": 13,
+          "Caption": "File Append "
+         },
+         "children": []
+        },
+        {
+         "class": "TEdit",
+         "name": "RandomEdit",
+         "props": {
+          "Left": 128,
+          "Top": 192,
+          "Width": 105,
+          "Height": 21,
+          "TabOrder": 0
+         },
+         "children": []
+        },
+        {
+         "class": "TJvXPButton",
+         "name": "SecureRandomBtn",
+         "props": {
+          "Left": 238,
+          "Top": 192,
+          "Caption": "&Create",
+          "TabOrder": 1,
+          "OnClick": {
+           "ident": "SecureRandomBtnClick"
+          }
+         },
+         "children": []
+        },
+        {
+         "class": "TEdit",
+         "name": "DecoyEdit",
+         "props": {
+          "Left": 128,
+          "Top": 144,
+          "Width": 105,
+          "Height": 21,
+          "TabOrder": 2,
+          "Text": "100000"
+         },
+         "children": []
+        },
+        {
+         "class": "TJvXPButton",
+         "name": "BtnDecoy",
+         "props": {
+          "Left": 238,
+          "Top": 144,
+          "Caption": "&Create!",
+          "TabOrder": 3,
+          "OnClick": {
+           "ident": "BtnDecoyClick"
+          }
+         },
+         "children": []
+        },
+        {
+         "class": "TJvFilenameEdit",
+         "name": "JvFilenameEdit2",
+         "props": {
+          "Left": 8,
+          "Top": 88,
+          "Width": 121,
+          "Height": 21,
+          "AddQuotes": false,
+          "TabOrder": 4,
+          "Text": "Append This File"
+         },
+         "children": []
+        },
+        {
+         "class": "TJvFilenameEdit",
+         "name": "JvFilenameEdit1",
+         "props": {
+          "Left": 134,
+          "Top": 88,
+          "Width": 145,
+          "Height": 21,
+          "AddQuotes": false,
+          "TabOrder": 5,
+          "Text": "To The End Of This File"
+         },
+         "children": []
+        },
+        {
+         "class": "TJvXPButton",
+         "name": "Button3",
+         "props": {
+          "Left": 282,
+          "Top": 88,
+          "Width": 35,
+          "Caption": "&Go!",
+          "TabOrder": 6,
+          "OnClick": {
+           "ident": "Button3Click"
+          }
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "TTabSheet",
+     "name": "TabSplit",
+     "props": {
+      "Caption": "TabSplit",
+      "ImageIndex": 5,
+      "TabVisible": false
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "FSJvXPContainer1",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 342,
+        "Height": 298,
+        "BoundColor": {
+         "ident": "clWhite"
+        },
+        "Caption": "FSJvXPContainer1",
+        "Color": {
+         "ident": "clWhite"
+        },
+        "ParentColor": false,
+        "Align": {
+         "ident": "alClient"
+        }
+       },
+       "children": [
+        {
+         "class": "TSpeedButton",
+         "name": "FileSpltBrowseBtn",
+         "props": {
+          "Left": 272,
+          "Top": 184,
+          "Width": 21,
+          "Height": 21,
+          "Flat": true,
+          "Glyph.Data": {
+           "binary": 250
+          },
+          "OnClick": {
+           "ident": "FileSpltBrowseBtnClick"
+          }
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "FSLabel1",
+         "props": {
+          "Left": 56,
+          "Top": 168,
+          "Width": 50,
+          "Height": 13,
+          "Caption": "File Name:"
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "FSLabel2",
+         "props": {
+          "Left": 204,
+          "Top": 116,
+          "Width": 87,
+          "Height": 13,
+          "Caption": "File Segment Size:"
+         },
+         "children": []
+        },
+        {
+         "class": "TLabel",
+         "name": "FSLabel3",
+         "props": {
+          "Left": 288,
+          "Top": 140,
+          "Width": 14,
+          "Height": 13,
+          "Caption": "KB"
+         },
+         "children": []
+        },
+        {
+         "class": "TJvgWizardHeader",
+         "name": "JvgWizardHeader5",
+         "props": {
+          "Left": 0,
+          "Top": 0,
+          "Width": 342,
+          "Height": 60,
+          "CaptionFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CaptionFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CaptionFont.Height": 245,
+          "CaptionFont.Name": "MS Sans Serif",
+          "CaptionFont.Style": [
+           "fsBold"
+          ],
+          "CommentFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CommentFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CommentFont.Height": 245,
+          "CommentFont.Name": "MS Sans Serif",
+          "CommentFont.Style": [],
+          "SymbolFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "SymbolFont.Color": {
+           "ident": "clHighlightText"
+          },
+          "SymbolFont.Height": 221,
+          "SymbolFont.Name": "Wingdings",
+          "SymbolFont.Style": [
+           "fsBold"
+          ],
+          "Captions.Strings": [
+           "Split and Rejoin Files"
+          ],
+          "Comments.Strings": [
+           "Split Files To Span Several Floppy Disks..."
+          ],
+          "Gradient.FromColor": {
+           "ident": "clHighlight"
+          },
+          "Gradient.ToColor": {
+           "ident": "clWindow"
+          },
+          "Gradient.Active": true,
+          "Gradient.Orientation": {
+           "ident": "fgdVertical"
+          },
+          "BufferedDraw": false
+         },
+         "children": []
+        },
+        {
+         "class": "TProgressBar",
+         "name": "FSProgressBar1",
+         "props": {
+          "Left": 56,
+          "Top": 248,
+          "Width": 213,
+          "Height": 16,
+          "Smooth": true,
+          "TabOrder": 0
+         },
+         "children": []
+        },
+        {
+         "class": "TEdit",
+         "name": "FSEdit",
+         "props": {
+          "Left": 56,
+          "Top": 184,
+          "Width": 213,
+          "Height": 21,
+          "TabOrder": 1
+         },
+         "children": []
+        },
+        {
+         "class": "TRadioGroup",
+         "name": "FSRadioGroup1",
+         "props": {
+          "Left": 56,
+          "Top": 72,
+          "Width": 137,
+          "Height": 85,
+          "Caption": "Options:",
+          "ItemIndex": 0,
+          "Items.Strings": [
+           "Split File",
+           "Rejoin Files"
+          ],
+          "TabOrder": 2
+         },
+         "children": []
+        },
+        {
+         "class": "TJvXPButton",
+         "name": "FileSplitBtn",
+         "props": {
+          "Left": 128,
+          "Top": 216,
+          "Caption": "Go",
+          "TabOrder": 3,
+          "OnClick": {
+           "ident": "FileSplitBtnClick"
+          }
+         },
+         "children": []
+        },
+        {
+         "class": "TEdit",
+         "name": "Edit2",
+         "props": {
+          "Left": 204,
+          "Top": 136,
+          "Width": 80,
+          "Height": 21,
+          "TabOrder": 4,
+          "Text": "1000"
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "class": "TTabSheet",
+     "name": "TabHash",
+     "props": {
+      "Caption": "TabHash",
+      "ImageIndex": 6,
+      "TabVisible": false
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "JvXPContainer8",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 342,
+        "Height": 298,
+        "Caption": "JvXPContainer8",
+        "Color": {
+         "ident": "clWhite"
+        },
+        "ParentColor": false,
+        "Align": {
+         "ident": "alClient"
+        }
+       },
+       "children": [
+        {
+         "class": "TJvgWizardHeader",
+         "name": "JvgWizardHeader6",
+         "props": {
+          "Left": 0,
+          "Top": 0,
+          "Width": 342,
+          "Height": 60,
+          "CaptionFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CaptionFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CaptionFont.Height": 245,
+          "CaptionFont.Name": "MS Sans Serif",
+          "CaptionFont.Style": [
+           "fsBold"
+          ],
+          "CommentFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "CommentFont.Color": {
+           "ident": "clWindowText"
+          },
+          "CommentFont.Height": 245,
+          "CommentFont.Name": "MS Sans Serif",
+          "CommentFont.Style": [],
+          "SymbolFont.Charset": {
+           "ident": "DEFAULT_CHARSET"
+          },
+          "SymbolFont.Color": {
+           "ident": "clHighlightText"
+          },
+          "SymbolFont.Height": 221,
+          "SymbolFont.Name": "Wingdings",
+          "SymbolFont.Style": [
+           "fsBold"
+          ],
+          "Captions.Strings": [
+           "Create File Hash"
+          ],
+          "Comments.Strings": [
+           "choose from several algos"
+          ],
+          "Gradient.FromColor": {
+           "ident": "clHighlight"
+          },
+          "Gradient.ToColor": {
+           "ident": "clWindow"
+          },
+          "Gradient.Active": true,
+          "Gradient.Orientation": {
+           "ident": "fgdVertical"
+          },
+          "BufferedDraw": false
+         },
+         "children": []
+        },
+        {
+         "class": "TGroupBox",
+         "name": "HashGrp",
+         "props": {
+          "Left": 0,
+          "Top": 60,
+          "Width": 342,
+          "Height": 238,
+          "Align": {
+           "ident": "alClient"
+          },
+          "Caption": "Create File Hash ",
+          "TabOrder": 0
+         },
+         "children": [
+          {
+           "class": "TSpeedButton",
+           "name": "HInBrowseBtn",
+           "props": {
+            "Left": 288,
+            "Top": 48,
+            "Width": 21,
+            "Height": 21,
+            "Flat": true,
+            "Glyph.Data": {
+             "binary": 1094
+            },
+            "NumGlyphs": 2,
+            "OnClick": {
+             "ident": "HInBrowseBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TLabel",
+           "name": "HInFileLbl",
+           "props": {
+            "Left": 176,
+            "Top": 32,
+            "Width": 31,
+            "Height": 13,
+            "Caption": "In File:"
+           },
+           "children": []
+          },
+          {
+           "class": "TLabel",
+           "name": "HAlgorithmLbl",
+           "props": {
+            "Left": 24,
+            "Top": 32,
+            "Width": 46,
+            "Height": 13,
+            "Caption": "Algorithm:"
+           },
+           "children": []
+          },
+          {
+           "class": "TLabel",
+           "name": "HOutputLbl",
+           "props": {
+            "Left": 24,
+            "Top": 88,
+            "Width": 35,
+            "Height": 13,
+            "Caption": "Output:"
+           },
+           "children": []
+          },
+          {
+           "class": "TEdit",
+           "name": "HInFileBox",
+           "props": {
+            "Left": 176,
+            "Top": 48,
+            "Width": 105,
+            "Height": 21,
+            "TabOrder": 0
+           },
+           "children": []
+          },
+          {
+           "class": "TComboBox",
+           "name": "HAlgorithmCBx",
+           "props": {
+            "Left": 24,
+            "Top": 48,
+            "Width": 145,
+            "Height": 21,
+            "Style": {
+             "ident": "csDropDownList"
+            },
+            "ItemHeight": 0,
+            "Sorted": true,
+            "TabOrder": 1
+           },
+           "children": []
+          },
+          {
+           "class": "TEdit",
+           "name": "HOutputBox",
+           "props": {
+            "Left": 24,
+            "Top": 104,
+            "Width": 289,
+            "Height": 21,
+            "ReadOnly": true,
+            "TabOrder": 2
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "HHashBtn",
+           "props": {
+            "Left": 88,
+            "Top": 144,
+            "Caption": "&Hash",
+            "TabOrder": 3,
+            "OnClick": {
+             "ident": "HHashBtnClick"
+            }
+           },
+           "children": []
+          },
+          {
+           "class": "TJvXPButton",
+           "name": "JvXPButton2",
+           "props": {
+            "Left": 176,
+            "Top": 144,
+            "Caption": "&Copy",
+            "TabOrder": 4,
+            "OnClick": {
+             "ident": "JvXPButton2Click"
+            }
+           },
+           "children": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "TJvXPContainer",
+   "name": "JvXPContainer1",
+   "props": {
+    "Left": 0,
+    "Top": 0,
+    "Width": 185,
+    "Height": 308,
+    "Caption": "JvXPContainer1",
+    "Align": {
+     "ident": "alLeft"
+    }
+   },
+   "children": [
+    {
+     "class": "TJvScrollBox",
+     "name": "JvScrollBox1",
+     "props": {
+      "Left": 0,
+      "Top": 0,
+      "Width": 185,
+      "Height": 308,
+      "Align": {
+       "ident": "alClient"
+      },
+      "Color": 14985086,
+      "ParentColor": false,
+      "TabOrder": 0
+     },
+     "children": [
+      {
+       "class": "TJvXPContainer",
+       "name": "JvXPContainer6",
+       "props": {
+        "Left": 0,
+        "Top": 0,
+        "Width": 181,
+        "Height": 241,
+        "BorderWidth": 4,
+        "Caption": "JvXPContainer2",
+        "Spacing": 0,
+        "Align": {
+         "ident": "alTop"
+        }
+       },
+       "children": [
+        {
+         "class": "TJvXPBar",
+         "name": "JvXPBar2",
+         "props": {
+          "Left": 4,
+          "Top": 4,
+          "Width": 173,
+          "Height": 223,
+          "Caption": "Tools",
+          "Items": [
+           {
+            "Caption": "Encrypt File",
+            "ImageIndex": 0,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Encrypt",
+            "OnClick": {
+             "ident": "JvXPBar2Items0Click"
+            }
+           },
+           {
+            "Caption": "Generate Password",
+            "ImageIndex": 1,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Password",
+            "OnClick": {
+             "ident": "JvXPBar2Items1Click"
+            }
+           },
+           {
+            "Caption": "Shred File",
+            "ImageIndex": 5,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Shred",
+            "OnClick": {
+             "ident": "JvXPBar2Items2Click"
+            }
+           },
+           {
+            "Caption": "Split File",
+            "ImageIndex": 3,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Split",
+            "OnClick": {
+             "ident": "JvXPBar2Items3Click"
+            }
+           },
+           {
+            "Caption": "Create File Hash",
+            "ImageIndex": 9,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Hash",
+            "OnClick": {
+             "ident": "JvXPBar2Items4Click"
+            }
+           },
+           {
+            "Caption": "Utilities",
+            "ImageIndex": 2,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Utilities",
+            "OnClick": {
+             "ident": "JvXPBar2Items5Click"
+            }
+           },
+           {
+            "Caption": "Help",
+            "ImageIndex": 6,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Help",
+            "OnClick": {
+             "ident": "JvXPBar2Items6Click"
+            }
+           },
+           {
+            "Caption": "About",
+            "ImageIndex": 7,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "About",
+            "OnClick": {
+             "ident": "JvXPBar2Items7Click"
+            }
+           },
+           {
+            "Caption": "Exit",
+            "ImageIndex": 8,
+            "ImageList": {
+             "ident": "imlWinXPBar"
+            },
+            "Name": "Exit",
+            "OnClick": {
+             "ident": "JvXPBar2Items8Click"
+            }
+           }
+          ],
+          "OwnerDraw": false,
+          "Icon.Data": {
+           "binary": 2238
+          },
+          "ImageList": {
+           "ident": "imlWinXPBar"
+          },
+          "RollDelay": 15,
+          "ShowItemFrame": false,
+          "RoundedItemFrame": 0,
+          "Align": {
+           "ident": "alClient"
+          }
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "class": "TDCP_sha1",
+   "name": "DCP_sha11",
+   "props": {
+    "Algorithm": "SHA1",
+    "HashSize": 160,
+    "Left": 37,
+    "Top": 294
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_cast128",
+   "name": "DCP_cast1281",
+   "props": {
+    "Algorithm": "Cast128",
+    "BlockSize": 64,
+    "MaxKeySize": 128,
+    "Left": 16,
+    "Top": 288
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_haval",
+   "name": "DCP_haval1",
+   "props": {
+    "Algorithm": "Haval",
+    "HashSize": 256,
+    "Left": 32,
+    "Top": 280
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_rijndael",
+   "name": "DCP_rijndael1",
+   "props": {
+    "Algorithm": "Rijndael",
+    "BlockSize": 128,
+    "MaxKeySize": 256,
+    "Left": 48,
+    "Top": 288
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_rmd160",
+   "name": "DCP_rmd1601",
+   "props": {
+    "Algorithm": "RipeMD-160",
+    "HashSize": 160,
+    "Left": 8,
+    "Top": 288
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_gost",
+   "name": "DCP_gost1",
+   "props": {
+    "Algorithm": "Gost",
+    "BlockSize": 64,
+    "MaxKeySize": 256,
+    "Left": 57,
+    "Top": 296
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_misty1",
+   "name": "DCP_misty11",
+   "props": {
+    "Algorithm": "Misty1",
+    "BlockSize": 64,
+    "MaxKeySize": 128,
+    "Left": 40,
+    "Top": 304
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_twofish",
+   "name": "DCP_twofish1",
+   "props": {
+    "Algorithm": "Twofish",
+    "BlockSize": 128,
+    "MaxKeySize": 256,
+    "Left": 48,
+    "Top": 304
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_idea",
+   "name": "DCP_idea1",
+   "props": {
+    "Algorithm": "IDEA",
+    "BlockSize": 64,
+    "MaxKeySize": 128,
+    "Left": 24,
+    "Top": 296
+   },
+   "children": []
+  },
+  {
+   "class": "TDCP_blowfish",
+   "name": "DCP_blowfish1",
+   "props": {
+    "Algorithm": "Blowfish",
+    "BlockSize": 64,
+    "MaxKeySize": 448,
+    "Left": 48,
+    "Top": 288
+   },
+   "children": []
+  },
+  {
+   "class": "TOpenDialog",
+   "name": "OpenDlg",
+   "props": {
+    "Filter": "All Files (*.*)|*.*",
+    "Left": 8,
+    "Top": 256
+   },
+   "children": []
+  },
+  {
+   "class": "TOpenDialog",
+   "name": "OpenDialog1",
+   "props": {
+    "Filter": "All Files (*.*)|*.*",
+    "Options": [
+     "ofHideReadOnly",
+     "ofAllowMultiSelect",
+     "ofFileMustExist",
+     "ofEnableSizing"
+    ],
+    "Title": "Select Single or Multiple Files",
+    "Left": 32,
+    "Top": 256
+   },
+   "children": []
+  },
+  {
+   "class": "TJvRunDialog",
+   "name": "JvRunDialog1",
+   "props": {
+    "Caption": "Omziff",
+    "Icon.Data": {
+     "binary": 2238
+    },
+    "Left": 128,
+    "Top": 248
+   },
+   "children": []
+  },
+  {
+   "class": "TPopupMenu",
+   "name": "PopupMenu1",
+   "props": {
+    "Left": 104,
+    "Top": 280
+   },
+   "children": [
+    {
+     "class": "TMenuItem",
+     "name": "Addfiles1",
+     "props": {
+      "Caption": "&Add Files",
+      "OnClick": {
+       "ident": "Addfiles1Click"
+      }
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "Clearlist1",
+     "props": {
+      "Caption": "&Remove Files From List",
+      "OnClick": {
+       "ident": "Clearlist1Click"
+      }
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "ShowErrorMessages1",
+     "props": {
+      "AutoCheck": true,
+      "Caption": "Show &Error Messages"
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "N1",
+     "props": {
+      "Caption": "-"
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "EmptyRecycleBin1",
+     "props": {
+      "Caption": "Empty &Recycle Bin",
+      "OnClick": {
+       "ident": "EmptyRecycleBin1Click"
+      }
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "OpenRecycleBin1",
+     "props": {
+      "Caption": "&Open Recycle Bin",
+      "OnClick": {
+       "ident": "OpenRecycleBin1Click"
+      }
+     },
+     "children": []
+    }
+   ]
+  },
+  {
+   "class": "TSaveDialog",
+   "name": "SaveDialog1",
+   "props": {
+    "DefaultExt": "txt",
+    "Filter": "Text Files (*.txt)|*.txt",
+    "Left": 73,
+    "Top": 256
+   },
+   "children": []
+  },
+  {
+   "class": "TSaveDialog",
+   "name": "SaveDlg",
+   "props": {
+    "Filter": "All Files (*.*)|*.*",
+    "Left": 104,
+    "Top": 248
+   },
+   "children": []
+  },
+  {
+   "class": "TPJWdwState",
+   "name": "PJWdwState1",
+   "props": {
+    "AutoSaveRestore": true,
+    "Section": "settings",
+    "Left": 88,
+    "Top": 312
+   },
+   "children": []
+  },
+  {
+   "class": "TImageList",
+   "name": "imlWinXPBar",
+   "props": {
+    "Left": 152,
+    "Top": 256,
+    "Bitmap": {
+     "binary": 17062
+    }
+   },
+   "children": []
+  },
+  {
+   "class": "TXPManifest",
+   "name": "XPManifest1",
+   "props": {
+    "Left": 120,
+    "Top": 312
+   },
+   "children": []
+  },
+  {
+   "class": "TOpenDialog",
+   "name": "FSOpenDialog1",
+   "props": {
+    "Filter": "Omziff Main File|*.omf|Exe File|*.exe",
+    "Left": 52,
+    "Top": 260
+   },
+   "children": []
+  },
+  {
+   "class": "TJvPopupMenu",
+   "name": "JvPopupMenu1",
+   "props": {
+    "Style": {
+     "ident": "msOffice"
+    },
+    "ImageMargin.Left": 0,
+    "ImageMargin.Top": 0,
+    "ImageMargin.Right": 0,
+    "ImageMargin.Bottom": 0,
+    "ImageSize.Height": 0,
+    "ImageSize.Width": 0,
+    "Left": 133,
+    "Top": 278
+   },
+   "children": [
+    {
+     "class": "TMenuItem",
+     "name": "ViewClipboard1",
+     "props": {
+      "Caption": "&View Clipboard",
+      "OnClick": {
+       "ident": "ViewClipboard1Click"
+      }
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "EmptyClipboard1",
+     "props": {
+      "Caption": "&Empty Clipboard",
+      "OnClick": {
+       "ident": "EmptyClipboard1Click"
+      }
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "SaveClipboard1",
+     "props": {
+      "Caption": "&Save Clipboard",
+      "OnClick": {
+       "ident": "SaveClipboard1Click"
+      }
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "N2",
+     "props": {
+      "Caption": "-"
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "LaunchFile1",
+     "props": {
+      "Caption": "&Launch File",
+      "OnClick": {
+       "ident": "LaunchFile1Click"
+      }
+     },
+     "children": []
+    },
+    {
+     "class": "TMenuItem",
+     "name": "CommandPrompt1",
+     "props": {
+      "Caption": "&Command Prompt",
+      "OnClick": {
+       "ident": "CommandPrompt1Click"
+      }
+     },
+     "children": []
+    }
+   ]
+  }
+ ]
+}

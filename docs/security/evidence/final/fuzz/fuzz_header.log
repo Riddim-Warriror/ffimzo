@@ -1,0 +1,25 @@
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.16s
+    Finished `release` profile [optimized + debuginfo] target(s) in 0.12s
+     Running `fuzz/target/aarch64-unknown-linux-gnu/release/fuzz_header -artifact_prefix=<repo>/fuzz/artifacts/fuzz_header/ -max_total_time=60 -print_final_stats=1 -rss_limit_mb=1536 <repo>/fuzz/corpus/fuzz_header`
+WARNING: Failed to find function "__sanitizer_acquire_crash_state".
+WARNING: Failed to find function "__sanitizer_print_stack_trace".
+WARNING: Failed to find function "__sanitizer_set_death_callback".
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 3432991758
+INFO: Loaded 1 modules   (1919 inline 8-bit counters): 1919 [0x55740c1200, 0x55740c197f), 
+INFO: Loaded 1 PC tables (1919 PCs): 1919 [0x55740c1980,0x55740c9170), 
+INFO:       25 files found in <repo>/fuzz/corpus/fuzz_header
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4204 bytes
+INFO: seed corpus: files: 25 min: 1b max: 4204b total: 9577b rss: 29Mb
+#26	INITED cov: 84 ft: 103 corp: 22/1105b exec/s: 0 rss: 29Mb
+#1048576	pulse  cov: 84 ft: 103 corp: 22/1105b lim: 4204 exec/s: 349525 rss: 29Mb
+#2097152	pulse  cov: 84 ft: 103 corp: 22/1105b lim: 4204 exec/s: 299593 rss: 29Mb
+#4194304	pulse  cov: 84 ft: 103 corp: 22/1105b lim: 4204 exec/s: 279620 rss: 29Mb
+#8388608	pulse  cov: 84 ft: 103 corp: 22/1105b lim: 4204 exec/s: 279620 rss: 29Mb
+#16757151	DONE   cov: 84 ft: 103 corp: 22/1105b lim: 4204 exec/s: 274707 rss: 29Mb
+Done 16757151 runs in 61 second(s)
+stat::number_of_executed_units: 16757151
+stat::average_exec_per_sec:     274707
+stat::new_units_added:          0
+stat::slowest_unit_time_sec:    0
+stat::peak_rss_mb:              29
